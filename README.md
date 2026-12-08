@@ -17,6 +17,10 @@ The project builds a controlled benchmark that tests whether a vision–language
 | `pilot/checks/overview_v3.html` | browsable overview of all final scenes, physics data and correct answers | 4 |
 | `pilot/cloud/` | scripts used to run the experiment on a rented cloud GPU (the API key is read from the `LAMBDA_API_KEY` environment variable; rental metadata is not included) | 4.6 |
 
+### Note on the literature screening
+
+Abstract screening was done in two stages, as specified in `literature/protocol/search_protocol.md`. A script first excluded obvious noise by keyword rules (`triaged_by = script` in `literature/data/triage.csv`). The remaining records were classified from their abstracts by a large language model assistant (Claude, Anthropic) against the pre-registered inclusion criteria of the protocol (`triaged_by = claude`); this step was done interactively, not by a standalone script, so there is no screening program in `literature/scripts/`. The decisions are recorded record by record, and their reliability was checked against the author's own blind coding on random samples (`literature/data/review_sample_*` and `validation_sample_*`).
+
 ## Reproducing the analysis
 
 The scoring and analysis scripts run on the included outputs; no model call is needed.
