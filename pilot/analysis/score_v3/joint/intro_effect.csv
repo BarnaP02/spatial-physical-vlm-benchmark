@@ -1,0 +1,5 @@
+model,type,n_scenes,p_main,main_lo,main_hi,p_trap,trap_lo,trap_hi,delta
+muse-glimmer:30b low,A-S,12,0.875,0.7333,0.975,0.95,0.8792,0.9958,0.075
+muse-glimmer:30b low,A-P,12,1.0,1.0,1.0,0.9875,0.9542,1.0,-0.0125
+muse-glimmer:30b low,A-K,12,0.7917,0.6417,0.9167,0.7792,0.6167,0.9167,-0.0125
+muse-glimmer:30b low,A-P-o,12,0.9917,0.95,1.0,0.9875,0.95,1.0,-0.0042

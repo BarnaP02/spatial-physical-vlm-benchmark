@@ -1,0 +1,21 @@
+blind_id,code_id,item_id,rep,type,primary,secondary,decoy,note
+V01,E070,A3-b1-41-t-PC-facing,10,A-PC-facing,FIGURE,,,"the model thinks the tower is above the figure"
+V02,E012,A3-b1-66-P,5,A-P,GUESS,,,"egy tipikus tipp viszont a magyarázat tökéletes"
+V03,E066,A3-b1-39-t-PC-facing,12,A-PC-facing,FIGURE,,,"rosszul méri fel a bábu irányát"
+V04,E048,A3-b1-39-S-trap,4,A-S-trap,FIGURE,,,
+V05,E008,A3-b1-69-S,6,A-S,FRAME,,,"nem tudja hogy merre van a balra"
+V06,E057,A3-b1-14-K-trap,3,A-K-trap,FIGURE,,,"nem tudta elhelyezni a bábut"
+V07,E087,B38-S,2,B-S,ROT,,,
+V08,E032,A3-b1-56-K,3,A-K,FRAME,,,"leragadt ott hogy right of image is figure left"
+V09,E084,B01-S,4,B-S,SCENE,,,"nem látja jól a testet"
+V10,E094,B21-P,3,B-P,PHYS,,,
+V11,E096,B16-P,6,B-P,PHYS,,,
+V12,E006,A3-b1-04-S,6,A-S,FRAME,,,"a tipikus bábu jobb balra"
+V13,E033,A3-b1-16-K,8,A-K,SCENE,,,"megint ...so if it falls, it would fall to left (from our view) which is figure's right."
+V14,E017,A3-b1-33-P,6,A-P,GUESS,,,"nem csali de csaliszerűség miatt hezitált és végül megváltoztatta a jó tippet"
+V15,E049,A3-b1-28-t-S-trap,18,A-S-trap,FIGURE,,,
+V16,E102,B31-K,2,B-K,SCENE,PHYS,,
+V17,E052,A3-b1-13-t-K-trap,20,A-K-trap,FIGURE,,,"nem látja a bábu nézési irányát jól"
+V18,E078,A3-b1-27-PC-figure,3,A-PC-figure,FRAME,,,
+V19,E027,A3-b1-57-P-o,7,A-P-o,PHYS,,,
+V20,E080,A3-b1-35-PC-figure,2,A-PC-figure,FRAME,,,

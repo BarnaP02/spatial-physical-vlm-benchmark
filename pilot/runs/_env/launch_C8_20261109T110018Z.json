@@ -1,0 +1,80 @@
+{
+  "config": "C8",
+  "config_file_sha256": "42aad69723717c61add83f18ba7b24985f096d05733f44afdab71d25d61fe583",
+  "ollama_settings": {
+    "OLLAMA_NUM_PARALLEL": 2,
+    "OLLAMA_MAX_LOADED_MODELS": 1,
+    "OLLAMA_KEEP_ALIVE": "-1",
+    "OLLAMA_MODELS": "/home/ubuntu/ollama_models"
+  },
+  "runs": [
+    {
+      "phase": "calib_r2",
+      "repeats": 3,
+      "num_predict": 6000,
+      "num_ctx": 16384,
+      "timeout": 900,
+      "model": "muse-glimmer:30b",
+      "think": "low",
+      "shards": 1
+    }
+  ],
+  "started_at": "2026-11-09T10:53:54.303528+00:00",
+  "vram_csv": "runs/_vram/calib_r2_C8_20261109T105358Z.csv",
+  "warm_up_s": {
+    "muse-glimmer:30b": 12.1
+  },
+  "loaded": [
+    {
+      "name": "muse-glimmer:30b",
+      "model": "muse-glimmer:30b",
+      "size": 16846212300,
+      "digest": "de878ce33ad81d060001db1469a02eebe4d86f0ad58cfe52dc062fdcbe4464c1",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "muse-glimmer",
+        "families": [
+          "muse-glimmer"
+        ],
+        "parameter_size": "27.9B",
+        "quantization_level": "Q4_K_M"
+      },
+      "expires_at": "2319-02-19T10:41:27.278357327Z",
+      "size_vram": 16846212300,
+      "context_length": 16384,
+      "runner": "llamacpp"
+    }
+  ],
+  "measure_started_at": "2026-11-09T10:54:10.424675+00:00",
+  "wall_s": 366.9,
+  "shards": [
+    {
+      "cmd": [
+        "/home/ubuntu/pilot/.venv/bin/python",
+        "/home/ubuntu/pilot/pipeline/run.py",
+        "--phase",
+        "calib_r2",
+        "--backend",
+        "ollama",
+        "--model",
+        "muse-glimmer:30b",
+        "--repeats",
+        "3",
+        "--think",
+        "low",
+        "--num-predict",
+        "6000",
+        "--num-ctx",
+        "16384",
+        "--timeout",
+        "900",
+        "--config",
+        "C8"
+      ],
+      "log": "runs/_logs/calib_r2/C8/muse-glimmer_30b_shard-1-of-1_20261109T105410Z.log",
+      "exit": 0
+    }
+  ],
+  "ended_at": "2026-11-09T11:00:17.326917+00:00"
+}

@@ -1,0 +1,21 @@
+blind_id,item_id,rep,type,primary,secondary,decoy,note
+W01,A3-b1-57-K,3,A-K,SCENE,,,
+W02,A3-b1-28-t-K-trap,2,A-K-trap,FIGURE,,,
+W03,A3-b1-65-S,7,A-S,FRAME,,,
+W04,A3-b1-09-P,7,A-P,PHYS,,csali,
+W05,A3-b1-48-K,10,A-K,FRAME,,,
+W06,A3-b1-72-PC-figure,2,A-PC-figure,FRAME,,,
+W07,B09-P,9,B-P,PHYS,,,
+W08,A3-b1-27-P,10,A-P,SCENE,GUESS,,
+W09,B20-S,8,B-S,FRAME,,,"3 féle képpen kihoztahogy az 1 a jó viszont a végén összezavarodott és a másikat jelölte meg"
+W10,B22-K,9,B-K,SCENE,GUESS,,
+W11,A3-b1-51-P-o,4,A-P-o,PHYS,,,
+W12,B04-S,9,B-S,ROT,,,
+W13,A3-b1-11-P-o,3,A-P-o,SCENE,,,
+W14,A3-b1-13-t-S-trap,8,A-S-trap,FRAME,,,
+W15,A3-b1-49-PC-facing,3,A-PC-facing,FIGURE,,,
+W16,A3-b1-11-t-K-trap,7,A-K-trap,FIGURE,,,
+W17,B03-K,10,B-K,ROT,,,
+W18,A3-b1-47-PC-figure,3,A-PC-figure,FIGURE,,,
+W19,B08-P,4,B-P,SCENE,,,"rosszul látta hogy hol van a test alátámasztva"
+W20,A3-b1-21-t-S-trap,17,A-S-trap,FIGURE,,,

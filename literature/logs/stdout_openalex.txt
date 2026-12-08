@@ -1,0 +1,210 @@
+[openalex] A01
+  A01 openalex p0: 100 (új 22) / össz 1079
+  A01 openalex p1: 100 (új 16) / össz 1079
+  A01 openalex p2: 100 (új 17) / össz 1079
+  A01 openalex p3: 100 (új 25) / össz 1079
+  A01 openalex p4: 100 (új 21) / össz 1079
+  A01 openalex p5: 100 (új 14) / össz 1079
+  A01 openalex p6: 100 (új 12) / össz 1079
+  A01 openalex p7: 100 (új 22) / össz 1079
+  A01 openalex p8: 100 (új 23) / össz 1079
+  A01 openalex p9: 100 (új 20) / össz 1079
+  A01 openalex p10: 77 (új 18) / össz 1079
+[openalex] A02
+  A02 openalex p0: 100 (új 5) / össz 334
+  A02 openalex p1: 100 (új 7) / össz 334
+  A02 openalex p2: 100 (új 6) / össz 334
+  A02 openalex p3: 35 (új 2) / össz 334
+[openalex] A03
+  A03 openalex p0: 100 (új 24) / össz 585
+  A03 openalex p1: 100 (új 17) / össz 585
+  A03 openalex p2: 100 (új 13) / össz 585
+  A03 openalex p3: 100 (új 17) / össz 585
+  A03 openalex p4: 100 (új 19) / össz 585
+  A03 openalex p5: 85 (új 21) / össz 585
+[openalex] A05
+  A05 openalex p0: 100 (új 13) / össz 457
+  A05 openalex p1: 100 (új 7) / össz 457
+  A05 openalex p2: 100 (új 16) / össz 457
+  A05 openalex p3: 100 (új 10) / össz 457
+  A05 openalex p4: 56 (új 12) / össz 457
+[openalex] A06
+  A06 openalex p0: 100 (új 15) / össz 524
+  A06 openalex p1: 100 (új 17) / össz 524
+  A06 openalex p2: 100 (új 22) / össz 524
+  A06 openalex p3: 100 (új 17) / össz 524
+  A06 openalex p4: 100 (új 35) / össz 524
+  A06 openalex p5: 25 (új 12) / össz 524
+[openalex] A07
+  A07 openalex p0: 100 (új 26) / össz 1361
+  A07 openalex p1: 100 (új 30) / össz 1361
+  A07 openalex p2: 100 (új 23) / össz 1361
+  A07 openalex p3: 100 (új 37) / össz 1361
+  A07 openalex p4: 100 (új 30) / össz 1361
+  A07 openalex p5: 100 (új 27) / össz 1361
+  A07 openalex p6: 100 (új 28) / össz 1361
+  A07 openalex p7: 100 (új 19) / össz 1361
+  A07 openalex p8: 100 (új 24) / össz 1361
+  A07 openalex p9: 100 (új 24) / össz 1361
+  A07 openalex p10: 100 (új 21) / össz 1361
+  A07 openalex p11: 100 (új 31) / össz 1361
+  A07 openalex p12: 100 (új 48) / össz 1361
+  A07 openalex p13: 62 (új 26) / össz 1361
+[openalex] A08
+  A08 openalex p0: 100 (új 6) / össz 359
+  A08 openalex p1: 100 (új 6) / össz 359
+  A08 openalex p2: 100 (új 8) / össz 359
+  A08 openalex p3: 60 (új 8) / össz 359
+[openalex] A09
+  A09 openalex p0: 100 (új 8) / össz 118
+  A09 openalex p1: 18 (új 5) / össz 118
+[openalex] A10
+  A10 openalex p0: 100 (új 9) / össz 430
+  A10 openalex p1: 100 (új 9) / össz 430
+  A10 openalex p2: 100 (új 5) / össz 430
+  A10 openalex p3: 100 (új 10) / össz 430
+  A10 openalex p4: 30 (új 5) / össz 430
+[openalex] A11
+  A11 openalex p0: 50 (új 5) / össz 50
+[openalex] A12
+  A12 openalex p0: 37 (új 2) / össz 37
+[openalex] B01
+  B01 openalex p0: 100 (új 13) / össz 119
+  B01 openalex p1: 19 (új 3) / össz 119
+[openalex] B02
+  B02 openalex p0: 15 (új 1) / össz 15
+[openalex] B03
+  B03 openalex p0: 19 (új 2) / össz 19
+[openalex] B04
+  B04 openalex p0: 100 (új 11) / össz 283
+  B04 openalex p1: 100 (új 11) / össz 283
+  B04 openalex p2: 82 (új 10) / össz 283
+[openalex] B05
+  B05 openalex p0: 100 (új 18) / össz 117
+  B05 openalex p1: 17 (új 4) / össz 117
+[openalex] B06
+  B06 openalex p0: 50 (új 1) / össz 50
+[openalex] B07
+  B07 openalex p0: 100 (új 42) / össz 1066
+  B07 openalex p1: 100 (új 37) / össz 1066
+  B07 openalex p2: 100 (új 57) / össz 1066
+  B07 openalex p3: 100 (új 42) / össz 1066
+  B07 openalex p4: 100 (új 73) / össz 1066
+  B07 openalex p5: 100 (új 39) / össz 1066
+  B07 openalex p6: 100 (új 39) / össz 1066
+  B07 openalex p7: 100 (új 50) / össz 1066
+  B07 openalex p8: 100 (új 48) / össz 1066
+  B07 openalex p9: 100 (új 59) / össz 1066
+  B07 openalex p10: 66 (új 48) / össz 1066
+[openalex] B08
+  B08 openalex p0: 100 (új 18) / össz 311
+  B08 openalex p1: 100 (új 19) / össz 311
+  B08 openalex p2: 100 (új 21) / össz 311
+  B08 openalex p3: 13 (új 4) / össz 311
+[openalex] B09
+  B09 openalex p0: 100 (új 54) / össz 1369
+  B09 openalex p1: 100 (új 40) / össz 1369
+  B09 openalex p2: 100 (új 57) / össz 1369
+  B09 openalex p3: 100 (új 51) / össz 1369
+  B09 openalex p4: 100 (új 53) / össz 1369
+  B09 openalex p5: 100 (új 63) / össz 1369
+  B09 openalex p6: 100 (új 51) / össz 1369
+  B09 openalex p7: 100 (új 38) / össz 1369
+  B09 openalex p8: 100 (új 34) / össz 1369
+  B09 openalex p9: 100 (új 47) / össz 1369
+  B09 openalex p10: 100 (új 55) / össz 1369
+  B09 openalex p11: 100 (új 57) / össz 1369
+  B09 openalex p12: 100 (új 49) / össz 1369
+  B09 openalex p13: 70 (új 32) / össz 1369
+[openalex] B10
+  B10 openalex p0: 100 (új 10) / össz 185
+  B10 openalex p1: 86 (új 5) / össz 185
+[openalex] B11
+  B11 openalex p0: 100 (új 35) / össz 190
+  B11 openalex p1: 91 (új 34) / össz 190
+[openalex] C01
+  C01 openalex p0: 100 (új 18) / össz 357
+  C01 openalex p1: 100 (új 20) / össz 357
+  C01 openalex p2: 100 (új 18) / össz 357
+  C01 openalex p3: 58 (új 16) / össz 357
+[openalex] C02
+  C02 openalex p0: 56 (új 0) / össz 56
+[openalex] C03
+  C03 openalex p0: 68 (új 6) / össz 68
+[openalex] C04
+  C04 openalex p0: 18 (új 2) / össz 18
+[openalex] C05
+  C05 openalex p0: 15 (új 4) / össz 15
+[openalex] C06
+  C06 openalex p0: 100 (új 27) / össz 425
+  C06 openalex p1: 100 (új 17) / össz 425
+  C06 openalex p2: 100 (új 27) / össz 425
+  C06 openalex p3: 100 (új 11) / össz 425
+  C06 openalex p4: 25 (új 6) / össz 425
+[openalex] C07
+  C07 openalex p0: 58 (új 6) / össz 58
+[openalex] D01
+  D01 openalex p0: 20 (új 0) / össz 20
+[openalex] D02
+  D02 openalex p0: 70 (új 0) / össz 70
+[openalex] D03
+  D03 openalex p0: 39 (új 0) / össz 39
+[openalex] D04
+  D04 openalex p0: 45 (új 4) / össz 45
+[openalex] D05
+  D05 openalex p0: 100 (új 12) / össz 442
+  D05 openalex p1: 100 (új 9) / össz 442
+  D05 openalex p2: 100 (új 5) / össz 442
+  D05 openalex p3: 100 (új 14) / össz 442
+  D05 openalex p4: 44 (új 3) / össz 442
+[openalex] D06
+  D06 openalex p0: 100 (új 73) / össz 2032
+  D06 openalex p1: 100 (új 89) / össz 2032
+  D06 openalex p2: 100 (új 70) / össz 2032
+  D06 openalex p3: 100 (új 63) / össz 2032
+  D06 openalex p4: 100 (új 81) / össz 2032
+  D06 openalex p5: 100 (új 86) / össz 2032
+  D06 openalex p6: 100 (új 80) / össz 2032
+  D06 openalex p7: 100 (új 80) / össz 2032
+  D06 openalex p8: 100 (új 86) / össz 2032
+  D06 openalex p9: 100 (új 79) / össz 2032
+  D06 openalex p10: 100 (új 79) / össz 2032
+  D06 openalex p11: 100 (új 74) / össz 2032
+  D06 openalex p12: 100 (új 83) / össz 2032
+  D06 openalex p13: 100 (új 73) / össz 2032
+  D06 openalex p14: 100 (új 75) / össz 2032
+  D06 openalex p15: 100 (új 82) / össz 2032
+  D06 openalex p16: 100 (új 80) / össz 2032
+  D06 openalex p17: 100 (új 85) / össz 2032
+  D06 openalex p18: 100 (új 86) / össz 2032
+  D06 openalex p19: 100 (új 86) / össz 2032
+  D06 openalex p20: 34 (új 32) / össz 2032
+[openalex] D07
+  D07 openalex p0: 100 (új 1) / össz 135
+  D07 openalex p1: 35 (új 0) / össz 135
+[openalex] E01
+  E01 openalex p0: 100 (új 15) / össz 291
+  E01 openalex p1: 100 (új 12) / össz 291
+  E01 openalex p2: 92 (új 19) / össz 291
+[openalex] E02
+  E02 openalex p0: 100 (új 9) / össz 151
+  E02 openalex p1: 53 (új 4) / össz 151
+[openalex] E03
+  E03 openalex p0: 100 (új 20) / össz 1472
+  E03 openalex p1: 100 (új 15) / össz 1472
+  E03 openalex p2: 100 (új 9) / össz 1472
+  E03 openalex p3: 100 (új 23) / össz 1472
+  E03 openalex p4: 100 (új 13) / össz 1472
+  E03 openalex p5: 100 (új 18) / össz 1472
+  E03 openalex p6: 100 (új 19) / össz 1472
+  E03 openalex p7: 100 (új 11) / össz 1472
+  E03 openalex p8: 100 (új 18) / össz 1472
+  E03 openalex p9: 100 (új 19) / össz 1472
+  E03 openalex p10: 100 (új 14) / össz 1472
+  E03 openalex p11: 100 (új 24) / össz 1472
+  E03 openalex p12: 100 (új 26) / össz 1472
+  E03 openalex p13: 100 (új 28) / össz 1472
+  E03 openalex p14: 71 (új 26) / össz 1472
+  SB1_2503_19707_fwd p0: 0 / össz 0
+  SB1_2501_16411_fwd p0: 3 / össz 3
+  SB1_2306_13549_fwd p0: 88 / össz 88

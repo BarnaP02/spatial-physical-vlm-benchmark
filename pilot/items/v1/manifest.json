@@ -1,0 +1,188 @@
+{
+  "a_seed": 1,
+  "b_seed": 1,
+  "questions": "questions_v1.json",
+  "plan": "docs/PILOT_01_impl_plan_v1.md",
+  "constants": {
+    "A": {
+      "margin": 0.15,
+      "max_margin": 0.4,
+      "w_range": [
+        0.6,
+        1.4
+      ],
+      "h_range": [
+        0.3,
+        0.5
+      ],
+      "easy_blocks": 2,
+      "k_quota": {
+        "easy": [
+          8,
+          2
+        ],
+        "hard": [
+          7,
+          3
+        ]
+      },
+      "figure_offset_max": 15.0
+    },
+    "B": {
+      "margin": 0.15,
+      "max_margin": 0.4,
+      "grid": 5,
+      "pc1_square": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ]
+    }
+  },
+  "counts": {
+    "items": 370,
+    "by_type": {
+      "A-K": 20,
+      "A-P": 40,
+      "A-P-o": 40,
+      "A-PC-cube": 40,
+      "A-PC-figure": 40,
+      "A-S": 40,
+      "B-K": 20,
+      "B-P": 40,
+      "B-PC-1": 10,
+      "B-PC-2": 40,
+      "B-S": 40
+    },
+    "scenes": {
+      "A": 40,
+      "B": 150
+    }
+  },
+  "answer_counts": {
+    "A": {
+      "K=left": 10,
+      "K=right": 10,
+      "P-o=blue": 20,
+      "P-o=red": 20,
+      "P=left": 20,
+      "P=right": 20,
+      "PC-cube=left": 20,
+      "PC-cube=right": 20,
+      "PC-figure=away": 10,
+      "PC-figure=toward": 30,
+      "S=left": 20,
+      "S=right": 20
+    },
+    "B": {
+      "K=falls": 10,
+      "K=stays": 10,
+      "P=falls": 20,
+      "P=stays": 20,
+      "PC-1=1": 5,
+      "PC-1=2": 5,
+      "PC-2=1": 20,
+      "PC-2=2": 20,
+      "S=1": 20,
+      "S=2": 20
+    }
+  },
+  "rejects": {
+    "A": {
+      "2": {
+        "wrong_direction": 156,
+        "borderline": 128,
+        "stable": 294,
+        "margin_too_large": 150
+      },
+      "3": {
+        "borderline": 189,
+        "stable": 105,
+        "wrong_direction": 79,
+        "multiple_unstable": 131,
+        "margin_too_large": 69,
+        "no_contact": 2
+      },
+      "4": {
+        "borderline": 962,
+        "multiple_unstable": 796,
+        "margin_too_large": 116,
+        "wrong_direction": 165,
+        "stable": 143
+      }
+    },
+    "B": {
+      "6": {
+        "margin_too_large": 15,
+        "wrong_outcome": 86,
+        "achiral": 127,
+        "borderline": 18,
+        "original_not_stable": 51,
+        "duplicate": 7
+      },
+      "7": {
+        "wrong_outcome": 7,
+        "original_not_stable": 9,
+        "achiral": 3,
+        "borderline": 4,
+        "margin_too_large": 5
+      },
+      "8": {
+        "wrong_outcome": 19,
+        "achiral": 27,
+        "borderline": 8,
+        "original_not_stable": 15,
+        "margin_too_large": 3
+      },
+      "9": {
+        "achiral": 4,
+        "wrong_outcome": 11,
+        "original_not_stable": 8,
+        "margin_too_large": 5
+      },
+      "10": {
+        "margin_too_large": 1,
+        "wrong_outcome": 18,
+        "original_not_stable": 8,
+        "achiral": 3,
+        "borderline": 4
+      },
+      "pc1": {
+        "has_2x2": 341
+      }
+    }
+  }
+}

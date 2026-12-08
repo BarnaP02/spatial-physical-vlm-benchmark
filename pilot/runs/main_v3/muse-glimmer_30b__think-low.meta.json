@@ -1,0 +1,40 @@
+{
+  "phase": "main_v3",
+  "types": null,
+  "backend": "ollama",
+  "model": "muse-glimmer:30b",
+  "backend_version": "0.40.0",
+  "model_digest": "de878ce33ad81d060001db1469a02eebe4d86f0ad58cfe52dc062fdcbe4464c1",
+  "host": "http://localhost:11434",
+  "repeats": 10,
+  "alt_repeats": 10,
+  "seed_scheme": "sha256(v3|item_id|variant|rep), első 8 hex → int, & 0x7fffffff",
+  "temperature": 0.7,
+  "num_predict": 6000,
+  "think": "low",
+  "num_ctx": 8192,
+  "config": null,
+  "shard": null,
+  "timeout": 600,
+  "timeout_rule": "T-a: az időtúllépés újrapróba nélkül rossz válasz (docs/PILOT_02_cloud_plan_v1.md, 6. pont)",
+  "options": {},
+  "order_file": "run_order_main_v3.jsonl",
+  "order_sha256": "8dd6c9b416d6b6044300466b99905d4e299d59983c1e81e606ce64eec79b9d94",
+  "items_sha256": "760327c6f3c7d329fe8c047f5fa898799e397ea171eb4efb3bd20bd86c89bf13",
+  "questions_sha256": "78406f98a74eead95f6e01289d609d7d479f90c211f965df3a3e2eedfe410fa2",
+  "images_sha256": {
+    "render_manifest.json": "9d707e0b036df4fc3151521064143014481f36d241491fc7aeb04be5637cb7d4"
+  },
+  "system": "You are taking a visual reasoning test. Each question refers to one image of a rendered 3D scene. Follow the answer format exactly.",
+  "format": "Reply in exactly two lines.\nLine 1: \"Answer: \" followed by exactly one of: {options}.\nLine 2: \"Explanation: \" followed by 1-3 sentences explaining your answer.",
+  "created_at": "2026-11-22T23:18:36+00:00",
+  "plan": "docs/PILOT_02_generator_plan_v6.md; run_log 2026-11-22 (szakaszok, R, alt (a))",
+  "stops": [
+    {
+      "at": "2026-11-23T10:32:44+00:00",
+      "pass": "main",
+      "reason": "kész",
+      "written": 3120
+    }
+  ]
+}

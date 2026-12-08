@@ -1,0 +1,16 @@
+{
+ "script_sha256": "2ffbcf28f90abf1faa3cdccece9bf1cbeb0f12b2fb8bfcca069ec0bb94ada1b2",
+ "boot_n": 10000,
+ "boot_seed": 1,
+ "floor_k": 0.2,
+ "inputs": {
+  "A": {
+   "path": "analysis/score_v3/main_v3/calls.csv",
+   "sha256": "6f94f34143c2ee847c0484e155e085277008fcfd3b746156aa0ed4bac2109928"
+  },
+  "B": {
+   "path": "analysis/score_v3/b_main_v3/calls.csv",
+   "sha256": "68d13c273ade68054e99922035c75ed1ab532e07ae9d732b82edc65383466a98"
+  }
+ }
+}

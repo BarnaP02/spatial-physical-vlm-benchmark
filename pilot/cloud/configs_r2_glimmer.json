@@ -1,0 +1,20 @@
+{
+  "plan": "Glimmer-mérés a mostani itemeken, R = 3 (run_log 2026-11-14 és 2026-11-16): PC, alt (mindhárom kapuzó típus), fő futás; a beállítások a kalibrációból (num_ctx 8192, timeout 600 s, calib plan 9. pont); 1 szelet (calib plan 11. pont)",
+  "defaults": {
+    "repeats": 3,
+    "num_predict": 6000,
+    "num_ctx": 8192,
+    "timeout": 600,
+    "model": "muse-glimmer:30b",
+    "think": "low",
+    "shards": 1
+  },
+  "configs": [
+    {"name": "GP", "ollama": {"OLLAMA_NUM_PARALLEL": 1, "OLLAMA_MAX_LOADED_MODELS": 1},
+     "runs": [{"phase": "pc_r2"}]},
+    {"name": "GA", "ollama": {"OLLAMA_NUM_PARALLEL": 1, "OLLAMA_MAX_LOADED_MODELS": 1},
+     "runs": [{"phase": "pc_alt_r2", "types": ["A-PC-cube", "A-PC-figure", "B-PC-2"]}]},
+    {"name": "GM", "ollama": {"OLLAMA_NUM_PARALLEL": 1, "OLLAMA_MAX_LOADED_MODELS": 1},
+     "runs": [{"phase": "main_r2"}]}
+  ]
+}

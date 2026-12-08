@@ -1,0 +1,20 @@
+mutató,érték
+egyedi rekord (dedup után),12427
+címváltozat-duplikátum,41
+vizsgált rekord,12386
+kizárva: script,5114
+absztrakt alapú szűrés,7272
+kint (absztrakt),4763
+talán,1783
+bent,726
+út: keresés,9946
+út: snowball,2245
+út: awesome,780
+út: gap,224
+út: scholar,3
+script-ok: gyenge témajel,1850
+script-ok: nincs vizuális/multimodális jel,1241
+script-ok: nincs térbeli/fizikai/affordance jel,909
+script-ok: nincs absztrakt és címjel,851
+"script-ok: se vizuális, se témajel",221
+script-ok: időablakon kívül,42

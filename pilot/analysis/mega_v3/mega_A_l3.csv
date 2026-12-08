@@ -1,0 +1,18 @@
+Bábuhely,,0° (közel),0° (közel),0° (közel),0° (közel),0° (közel),0° (közel),0° (közel),0° (közel),0° (közel),0° (közel),0° (közel),0° (közel),0° (közel),0° (közel),0° (közel),0° (közel),0° (közel),0° (közel),0° (közel),0° (közel),180° (túloldal),180° (túloldal),180° (túloldal),180° (túloldal),180° (túloldal),180° (túloldal),180° (túloldal),180° (túloldal),180° (túloldal),180° (túloldal),180° (túloldal),180° (túloldal),180° (túloldal),180° (túloldal),180° (túloldal),180° (túloldal),180° (túloldal),180° (túloldal)
+Dőlésirány (a képen),,balra,balra,balra,balra,balra,balra,balra,balra,jobbra,jobbra,jobbra,jobbra,jobbra,jobbra,jobbra,jobbra,jobbra,jobbra,jobbra,jobbra,balra,balra,balra,balra,balra,balra,balra,balra,jobbra,jobbra,jobbra,jobbra,jobbra,jobbra,jobbra,jobbra,jobbra,jobbra
+Leesés helye,,low (1. szint),low (1. szint),low (1. szint),low (1. szint),low (1. szint),low (1. szint),high (feljebb),high (feljebb),low (1. szint),low (1. szint),low (1. szint),low (1. szint),low (1. szint),low (1. szint),low (1. szint),low (1. szint),high (feljebb),high (feljebb),high (feljebb),high (feljebb),low (1. szint),low (1. szint),low (1. szint),low (1. szint),high (feljebb),high (feljebb),high (feljebb),high (feljebb),low (1. szint),low (1. szint),low (1. szint),low (1. szint),high (feljebb),high (feljebb),high (feljebb),high (feljebb),high (feljebb),high (feljebb)
+Csali szintek,,0,0,1,1,2,2,0,0,0,0,0,0,1,1,1,1,0,0,1,1,0,0,1,1,0,0,0,0,0,0,2,2,0,0,0,0,1,1
+Piros kocka,,jobbra,jobbra,balra,balra,jobbra,jobbra,balra,balra,balra,balra,jobbra,jobbra,balra,balra,jobbra,jobbra,jobbra,jobbra,balra,balra,jobbra,jobbra,jobbra,jobbra,balra,balra,jobbra,jobbra,jobbra,jobbra,balra,balra,balra,balra,jobbra,jobbra,balra,balra
+Jelenetek száma,,2,,1,,1,,2,,1,,1,,1,,1,,1,,1,,1,,1,,3,,1,,1,,1,,1,,2,,1,
+Kérdéstípus,Szöveg,jó,össz,jó,össz,jó,össz,jó,össz,jó,össz,jó,össz,jó,össz,jó,össz,jó,össz,jó,össz,jó,össz,jó,össz,jó,össz,jó,össz,jó,össz,jó,össz,jó,össz,jó,össz,jó,össz
+A-S,fő,16,20,9,10,5,10,20,20,9,10,8,10,10,10,9,10,8,10,10,10,10,10,10,10,30,30,10,10,10,10,9,10,10,10,20,20,10,10
+A-P,fő,13,20,10,10,9,10,19,20,4,10,9,10,9,10,10,10,9,10,0,10,10,10,4,10,30,30,10,10,10,10,1,10,10,10,19,20,0,10
+A-P-o,fő,19,20,10,10,10,10,20,20,5,10,9,10,10,10,10,10,10,10,1,10,10,10,9,10,29,30,9,10,9,10,2,10,10,10,20,20,0,10
+A-K,fő,7,20,6,10,6,10,10,20,5,10,7,10,7,10,5,10,6,10,4,10,10,10,7,10,28,30,6,10,10,10,2,10,10,10,20,20,0,10
+A-PC-cube,fő,6,6,3,3,3,3,6,6,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,9,9,3,3,3,3,3,3,3,3,6,6,3,3
+A-PC-figure,fő,6,6,3,3,3,3,6,6,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,6,9,0,3,2,3,2,3,3,3,4,6,3,3
+A-S,alt,,,,,10,10,9,10,,,,,,,,,,,,,,,,,,,,,,,,,,,,,9,10
+A-P,alt,,,10,10,,,,,,,,,,,,,,,,,,,10,10,,,,,,,,,,,,,0,10
+A-K,alt,,,,,,,,,,,8,10,,,,,,,,,,,,,,,,,,,,,9,10,,,,
+A-PC-cube,alt,6,6,3,3,3,3,6,6,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,9,9,3,3,3,3,3,3,3,3,6,6,3,3
+A-PC-figure,alt,6,6,3,3,3,3,6,6,3,3,3,3,3,3,3,3,3,3,3,3,2,3,3,3,5,9,2,3,2,3,3,3,3,3,5,6,2,3

@@ -1,0 +1,26 @@
+{
+  "jobs": "../gen/v3_b1/stage1/jobs.jsonl",
+  "jobs_sha256": "62e14efc34be85c688ebcf120100c7a113b47037ee11388e357e3b47933a6add",
+  "n_jobs": 240,
+  "frictions": [
+    0.4,
+    0.5,
+    0.6
+  ],
+  "blender": "5.2.2 LTS",
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "script_sha256": "b37717ec96559284eaf8624a8854d9d7c0929f2333773f420f8b36808724f6fb",
+  "render_after_sha256": "97ebfbfa86ad6b10c908ff7d58ec1d55b7dfb1a8dd5b0013b723a92131ee02e5",
+  "render_v3_sha256": "f734e529d9108d6222e6380964337589d5fe0cdd8861792e1a00938f9ac721e1",
+  "settings": {
+    "restitution": 0.0,
+    "sim_seconds": 3.0,
+    "fps": 24,
+    "substeps": 60,
+    "solver_iterations": 50,
+    "margin": 0.001,
+    "collision_shape": "BOX",
+    "mass": "w*h*BLOCK_DEPTH"
+  },
+  "sim_results_sha256": "082289c3cb708578d621ca17b127e977e828694fe3c28e2a84a96477f6afc875"
+}

@@ -1,0 +1,80 @@
+{
+  "config": "C7",
+  "config_file_sha256": "42aad69723717c61add83f18ba7b24985f096d05733f44afdab71d25d61fe583",
+  "ollama_settings": {
+    "OLLAMA_NUM_PARALLEL": 2,
+    "OLLAMA_MAX_LOADED_MODELS": 1,
+    "OLLAMA_KEEP_ALIVE": "-1",
+    "OLLAMA_MODELS": "/home/ubuntu/ollama_models"
+  },
+  "runs": [
+    {
+      "phase": "calib_r2",
+      "repeats": 3,
+      "num_predict": 6000,
+      "num_ctx": 16384,
+      "timeout": 900,
+      "model": "ornith-1.5:35b",
+      "think": "true",
+      "shards": 1
+    }
+  ],
+  "started_at": "2026-11-09T10:39:47.913625+00:00",
+  "vram_csv": "runs/_vram/calib_r2_C7_20261109T103951Z.csv",
+  "warm_up_s": {
+    "ornith-1.5:35b": 66.1
+  },
+  "loaded": [
+    {
+      "name": "ornith-1.5:35b",
+      "model": "ornith-1.5:35b",
+      "size": 21777780570,
+      "digest": "9f3b89b2521908dd2e6f7a11fa368e62c8f89e1075f22604e4d1a76dd1240fcc",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "qwen35moe",
+        "families": [
+          "qwen35moe"
+        ],
+        "parameter_size": "35.5B",
+        "quantization_level": "Q4_K_M"
+      },
+      "expires_at": "2319-02-19T10:28:14.885447177Z",
+      "size_vram": 21777780570,
+      "context_length": 16384,
+      "runner": "llamacpp"
+    }
+  ],
+  "measure_started_at": "2026-11-09T10:40:58.032039+00:00",
+  "wall_s": 775.1,
+  "shards": [
+    {
+      "cmd": [
+        "/home/ubuntu/pilot/.venv/bin/python",
+        "/home/ubuntu/pilot/pipeline/run.py",
+        "--phase",
+        "calib_r2",
+        "--backend",
+        "ollama",
+        "--model",
+        "ornith-1.5:35b",
+        "--repeats",
+        "3",
+        "--think",
+        "true",
+        "--num-predict",
+        "6000",
+        "--num-ctx",
+        "16384",
+        "--timeout",
+        "900",
+        "--config",
+        "C7"
+      ],
+      "log": "runs/_logs/calib_r2/C7/ornith-1.5_35b_shard-1-of-1_20261109T104058Z.log",
+      "exit": 0
+    }
+  ],
+  "ended_at": "2026-11-09T10:53:53.124080+00:00"
+}

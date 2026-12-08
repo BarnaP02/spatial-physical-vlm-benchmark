@@ -1,0 +1,21 @@
+{
+  "script_sha256": "d3c9601e93a2feb3332ba42b94ef206d444f18190651e813256a55cf0fba9e29",
+  "inputs": {
+    "main_v3/calls.csv": "6f94f34143c2ee847c0484e155e085277008fcfd3b746156aa0ed4bac2109928",
+    "pc_v3/calls.csv": "f508418d29b86ca4688b91b6048e52905a8a6095885cfde7f8558e2613bafee6",
+    "pc_alt_v3/calls.csv": "fb6ea574f912ba1acb7bb60ea347b9136cc73be43db37776e721a7149afb1132",
+    "main_v3/items.csv": "69b3bdd44292e52968b6268ac0bab39bbbe1e813b1d0e1fe98c18ec18d5b3f3a"
+  },
+  "leaf_columns": {
+    "easy": 8,
+    "hard": 20,
+    "l3": 19
+  },
+  "files": {
+    "mega_A.xlsx": "34984987d5fa16399662f488d07f1bfdefeeaadf50e328ca5f071b965d8fb92a",
+    "mega_A_easy.csv": "b7a25b910e6e2266b51d8065d08a9d2f3d63602a4a015169c939c122d6a7273d",
+    "mega_A_hard.csv": "e3bd9ef8a73bf0be6569d22ef479414836034ae2318b611067c479c5814c9aea",
+    "mega_A_l3.csv": "b26367a6b4247de1b5044637d83b0a9e02bf303cb586b24446344bcb630d5214",
+    "mega_A_long.csv": "0d32a566f82cfaa815e5783b8de854abe51624bee8288331b13c6f82f411f933"
+  }
+}

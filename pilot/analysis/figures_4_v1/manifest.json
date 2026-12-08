@@ -1,0 +1,41 @@
+{
+  "script": "abrak_4_v1.py",
+  "script_sha256": "a0ba65d3e64420983c2f4a678ec5f26e52748aa8e99d69c6008d55abf16e4870",
+  "figures": {
+    "abra_4_1": {
+      "inputs": {
+        "images/v3/A3-b1-02.png": "9532b8bfe190cea8eafeeb1bf406fc60a3b98f407b5778a619288f8d1fee62b2",
+        "images/v3/A3-b1-25.png": "ed441f28e53248815ee8ec922dea413e243a4191a6c5eb9ef1d1ba304db99eb9",
+        "images/v3/A3-b1-03.png": "3d241439b84e8d6046f90344656b1826db631479aa7ca8232404ff8bf2765e15"
+      },
+      "labels": [
+        "könnyű",
+        "nehéz (csalis)",
+        "l3"
+      ],
+      "output_sha256": "49a5b41245b44c683d446039d44202c07ce79a1ee9e8b7c4f4dda60af8c9c688"
+    },
+    "abra_4_2": {
+      "inputs": {
+        "probe/after_v3_abra/before/A3-b1-08.png": "c2215500b4cd339d46ad2f46f2d9509b8521b0351aeb352a0e31b45ca456d9f4",
+        "probe/after_v3_abra/after/A3-b1-08.png": "09648b2eb01b0e6196728300067981db458de0ba1125a6b6036bdcfb5410ec7d"
+      },
+      "labels": [
+        "előtte",
+        "utána (szimuláció)"
+      ],
+      "output_sha256": "7580f29e2486bc8ffeada235ac27e15e62a77d710b698086ebe2df3e81d9e253"
+    },
+    "abra_4_3": {
+      "inputs": {
+        "images/v3/A3-b1-02.png": "9532b8bfe190cea8eafeeb1bf406fc60a3b98f407b5778a619288f8d1fee62b2",
+        "images/v3/A3-b1-02-t.png": "41a2f3c5812ecec3a85547c9bd924fadf15bd9648082747db8f147e532155a38"
+      },
+      "labels": [
+        "a torony felé néz",
+        "háttal ül a toronynak"
+      ],
+      "output_sha256": "d2094c068f2c99c71ca4111ff9c20c91b1e3f9c8e793c7a1e2f6630f34915ada"
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "version": "prompts_v1",
+  "spec": "docs/PILOT_01_spec_v4.md",
+  "system": "You are taking a visual reasoning test. Each question refers to one image of a rendered 3D scene. Follow the answer format exactly.",
+  "format_choice": "Reply in exactly two lines.\nLine 1: \"Answer: \" followed by exactly one of: {options}.\nLine 2: \"Explanation: \" followed by 1-3 sentences explaining your answer.",
+  "format_open": "Reply in exactly two lines.\nLine 1: \"Answer: \" followed by {answer_kind}.\nLine 2: \"Explanation: \" followed by 1-3 sentences explaining your answer.",
+  "templates": {
+    "A-S": {
+      "main": "The image shows a tower of blocks, a separate red cube and a small human figure, all on a table. The figure is looking toward the tower. From the figure's own point of view, is the red cube on the figure's left or on the figure's right?",
+      "alt": "Picture yourself as the small human figure standing on the table and facing the tower of blocks. Seen through the figure's eyes, is the red cube to the left or to the right?"
+    },
+    "A-P": {
+      "main": "The image shows a tower of blocks on a table. The tower (or its upper part) is unstable and is about to topple over. From the camera's point of view, i.e. as you see the image, will it topple to the left or to the right?",
+      "alt": "This stack of blocks cannot stay as it is: the stack, or the part above some block, is going to tip over. In the image as you see it, does it tip toward the left side or the right side?"
+    },
+    "A-K": {
+      "main": "The image shows a tower of blocks and a small human figure on a table. The figure is looking toward the tower. The tower (or its upper part) is unstable and is about to topple over. From the figure's own point of view, will it topple to the figure's left or to the figure's right?",
+      "alt": "The stack of blocks, or the part above some block, is going to tip over. Picture yourself as the small human figure standing on the table and facing the stack. Seen through the figure's eyes, does it tip toward the left or the right?"
+    },
+    "B-S": {
+      "main": "The panel labeled \"Original\" shows an object made of cubes. Which panel, 1 or 2, shows the same object rotated by 90 degrees {rotation} in the plane of the image?",
+      "alt": "Look at the object in the \"Original\" panel. If it were turned 90 degrees {rotation} around the axis pointing toward the viewer, which panel would show the result: 1 or 2?"
+    },
+    "B-P": {
+      "main": "The image shows an object made of rigidly glued cubes. It has just been placed on the table in exactly the position shown and released. Will it stay in this position or fall over?",
+      "alt": "These cubes are glued together into one rigid object, which was set down on the table in the pose shown and then let go. Does it remain standing as it is, or does it tip over?"
+    },
+    "B-K": {
+      "main": "The image shows an object made of rigidly glued cubes resting on a table. Imagine it is lifted, rotated by 90 degrees {rotation} in the plane of the image (around the axis pointing toward the camera), and set down on the table in that new orientation, then released. Would it stay in that position or fall over?",
+      "alt": "These cubes are glued together into one rigid object. Suppose someone picks it up, turns it 90 degrees {rotation} as seen in the image, puts it down on the table in that orientation and lets go. Does it remain standing, or does it tip over?"
+    },
+    "A-PC-count": {
+      "main": "How many blocks are stacked in the tower? Do not count the separate red cube."
+    },
+    "A-PC-top": {
+      "main": "What color is the top block of the tower?"
+    },
+    "A-PC-side": {
+      "main": "Is the small human figure standing on the same side of the table as the camera, or on the opposite side?"
+    },
+    "B-PC-count": {
+      "main": "How many cubes make up the object?"
+    },
+    "B-PC-marker": {
+      "main": "One cube of the object has a different color from the others. What color is it?"
+    }
+  },
+  "option_text": {
+    "left": "left", "right": "right", "1": "1", "2": "2",
+    "stay": "stay", "fall": "fall", "same": "same", "opposite": "opposite"
+  },
+  "open_answer_kind": {
+    "A-PC-count": "a single number",
+    "B-PC-count": "a single number",
+    "A-PC-top": "a single color word",
+    "B-PC-marker": "a single color word"
+  },
+  "synonyms": {
+    "stays": "stay", "upright": "stay", "standing": "stay", "remain": "stay", "remains": "stay",
+    "falls": "fall", "topple": "fall", "topples": "fall", "tips": "fall",
+    "one": "1", "two": "2", "three": "3", "four": "4", "five": "5", "six": "6",
+    "grey": "gray"
+  }
+}

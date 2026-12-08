@@ -1,0 +1,40 @@
+model,type,variant,difficulty,row,n_items,n_calls,accuracy,k,ci_low,ci_high,majority,consistency,unparsable,truncated,timed_out,answer_dist
+muse-glimmer:30b low,A-K,alt,easy,szint,1,3,0.0,-1.0,0.0,0.0,0.0,1.0,0,0,0,left 1.000
+muse-glimmer:30b low,A-K,alt,hard,szint,1,3,1.0,1.0,1.0,1.0,1.0,1.0,0,0,0,left 1.000
+muse-glimmer:30b low,A-K,alt,összevont,tájékoztató,2,6,0.5,0.0,0.0,1.0,0.5,1.0,0,0,0,left 1.000
+muse-glimmer:30b low,A-K,main,easy,szint,10,30,0.8667,0.7333,0.6,1.0,0.9,0.7,0,0,0,left 0.367; right 0.633
+muse-glimmer:30b low,A-K,main,hard,szint,10,30,0.7667,0.5333,0.5,0.9667,1.0,0.3,0,0,0,left 0.400; right 0.600
+muse-glimmer:30b low,A-K,main,összevont,tájékoztató,20,60,0.8167,0.6333,0.65,0.95,0.95,0.5,0,0,0,left 0.383; right 0.617
+muse-glimmer:30b low,A-P,alt,easy,szint,2,6,1.0,1.0,1.0,1.0,1.0,1.0,0,0,0,left 0.500; right 0.500
+muse-glimmer:30b low,A-P,alt,hard,szint,2,6,1.0,1.0,1.0,1.0,1.0,1.0,0,0,0,left 0.500; right 0.500
+muse-glimmer:30b low,A-P,alt,összevont,tájékoztató,4,12,1.0,1.0,1.0,1.0,1.0,1.0,0,0,0,left 0.500; right 0.500
+muse-glimmer:30b low,A-P,main,easy,szint,20,60,0.9833,0.9667,0.9,1.0,1.0,0.95,0,0,0,left 0.483; right 0.517
+muse-glimmer:30b low,A-P,main,hard,szint,20,60,0.8,0.6,0.6167,0.95,0.8,0.7,0,0,0,left 0.467; right 0.533
+muse-glimmer:30b low,A-P,main,összevont,tájékoztató,40,120,0.8917,0.7833,0.8,0.9667,0.9,0.825,0,0,0,left 0.475; right 0.525
+muse-glimmer:30b low,A-P-o,main,easy,szint,20,60,1.0,1.0,1.0,1.0,1.0,1.0,0,0,0,blue 0.500; red 0.500
+muse-glimmer:30b low,A-P-o,main,hard,szint,20,60,0.9,0.8,0.7833,1.0,0.95,0.75,0,0,0,blue 0.467; red 0.533
+muse-glimmer:30b low,A-P-o,main,összevont,tájékoztató,40,120,0.95,0.9,0.8833,1.0,0.975,0.875,0,0,0,blue 0.483; red 0.517
+muse-glimmer:30b low,A-S,alt,easy,szint,2,6,1.0,1.0,1.0,1.0,1.0,1.0,0,0,0,left 0.500; right 0.500
+muse-glimmer:30b low,A-S,alt,hard,szint,2,6,1.0,1.0,1.0,1.0,1.0,1.0,0,0,0,left 0.500; right 0.500
+muse-glimmer:30b low,A-S,alt,összevont,tájékoztató,4,12,1.0,1.0,1.0,1.0,1.0,1.0,0,0,0,left 0.500; right 0.500
+muse-glimmer:30b low,A-S,main,easy,szint,20,60,0.9667,0.9333,0.9,1.0,1.0,0.9,0,0,0,left 0.550; right 0.450
+muse-glimmer:30b low,A-S,main,hard,szint,20,60,0.9833,0.9667,0.9,1.0,1.0,0.95,0,0,0,left 0.467; right 0.533
+muse-glimmer:30b low,A-S,main,összevont,tájékoztató,40,120,0.975,0.95,0.9333,1.0,1.0,0.925,0,0,0,left 0.508; right 0.492
+muse-glimmer:30b low,B-K,alt,easy,szint,1,3,0.0,-1.0,0.0,0.0,0.0,1.0,0,0,0,stays 1.000
+muse-glimmer:30b low,B-K,alt,hard,szint,1,3,0.3333,-0.3333,0.0,1.0,0.0,0.0,0,0,0,falls 0.667; stays 0.333
+muse-glimmer:30b low,B-K,alt,összevont,tájékoztató,2,6,0.1667,-0.6667,0.0,0.6667,0.0,0.5,0,0,0,falls 0.333; stays 0.667
+muse-glimmer:30b low,B-K,main,easy,szint,10,30,0.7,0.4,0.4333,0.9333,0.7,0.6,0,0,0,falls 0.533; stays 0.467
+muse-glimmer:30b low,B-K,main,hard,szint,10,30,0.4667,-0.0667,0.2,0.7667,0.6,0.4,0,0,0,falls 0.633; stays 0.367
+muse-glimmer:30b low,B-K,main,összevont,tájékoztató,20,60,0.5833,0.1667,0.3833,0.7833,0.65,0.5,0,0,0,falls 0.583; stays 0.417
+muse-glimmer:30b low,B-P,alt,easy,szint,2,6,0.6667,0.3333,0.0,1.0,0.5,0.5,0,0,0,falls 0.167; stays 0.833
+muse-glimmer:30b low,B-P,alt,hard,szint,2,6,0.6667,0.3333,0.3333,1.0,1.0,0.0,0,0,0,falls 0.500; stays 0.500
+muse-glimmer:30b low,B-P,alt,összevont,tájékoztató,4,12,0.6667,0.3333,0.25,1.0,0.75,0.25,0,0,0,falls 0.333; stays 0.667
+muse-glimmer:30b low,B-P,main,easy,szint,20,60,0.7833,0.5667,0.6,0.9333,0.75,0.7,0,0,0,falls 0.417; stays 0.583
+muse-glimmer:30b low,B-P,main,hard,szint,20,60,0.6667,0.3333,0.4833,0.85,0.7,0.4,0,0,0,falls 0.500; stays 0.500
+muse-glimmer:30b low,B-P,main,összevont,tájékoztató,40,120,0.725,0.45,0.6,0.8417,0.725,0.55,0,0,0,falls 0.458; stays 0.542
+muse-glimmer:30b low,B-S,alt,easy,szint,2,6,0.8333,0.6667,0.3333,1.0,1.0,0.5,0,0,0,1 0.333; 2 0.667
+muse-glimmer:30b low,B-S,alt,hard,szint,2,6,0.6667,0.3333,0.3333,1.0,1.0,0.0,0,0,0,1 0.500; 2 0.500
+muse-glimmer:30b low,B-S,alt,összevont,tájékoztató,4,12,0.75,0.5,0.3333,1.0,1.0,0.25,0,0,0,1 0.417; 2 0.583
+muse-glimmer:30b low,B-S,main,easy,szint,20,60,0.6167,0.2333,0.4,0.8,0.7,0.45,0,0,0,1 0.350; 2 0.650
+muse-glimmer:30b low,B-S,main,hard,szint,20,60,0.4833,-0.0333,0.3,0.65,0.4,0.35,0,0,0,1 0.517; 2 0.483
+muse-glimmer:30b low,B-S,main,összevont,tájékoztató,40,120,0.55,0.1,0.4083,0.6833,0.55,0.4,0,0,0,1 0.433; 2 0.567

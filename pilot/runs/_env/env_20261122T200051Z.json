@@ -1,0 +1,33 @@
+{
+  "os": "Ubuntu 24.04.5 LTS",
+  "kernel": "6.8.0-1064-nvidia",
+  "hostname": "192-222-53-88",
+  "gpu": "NVIDIA RTX A6000, 580.105.08, 46068 MiB",
+  "cuda": "13.0",
+  "ollama_version": "0.40.0",
+  "python": "3.14.8",
+  "requests": "2.34.2",
+  "at": "2026-11-22T20:00:51.042156+00:00",
+  "uv": "0.13.1",
+  "install_sh_sha256": "eb510679f45de4a914d99953cd3deaada5dc73f9d585014df99d704449dd7dcc",
+  "manifest": "cloud/out/manifest_20261122T193416Z.sha256",
+  "manifest_sha256": "314d6007385b75d2a78004e7e4d072ca573f41fcf5473bc030c6f43660369ae7",
+  "models_ref": "cloud/out/models_ref_20261122T193409Z.json",
+  "models_ref_sha256": "b4f49c91543da98a45b7057a1085eefe0fd38074f5278bacfd0adbc2f86f39c1",
+  "models": {
+    "muse-glimmer:30b": {
+      "status": "egyezik",
+      "diff": [],
+      "current": {
+        "digest": "de878ce33ad81d060001db1469a02eebe4d86f0ad58cfe52dc062fdcbe4464c1",
+        "blobs": [
+          "71b5c9c9abbc2a9e7c13550b6f9fe1f062650117a24490b15a310cbd7de03f8b",
+          "f48b452316f9b213758e8659444029b961a24a07f99a1abb2a9f88b06f7c00c6"
+        ],
+        "template_sha256": "b507b9c2f6ca642bffcd06665ea7c91f235fd32daeefdf875a0f938db05fb315",
+        "parameters": "temperature                    1\ntop_k                          64\ntop_p                          0.95"
+      }
+    }
+  },
+  "ok": true
+}

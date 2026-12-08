@@ -1,0 +1,14 @@
+Nehézség,,easy,easy,easy,easy,easy,easy,easy,easy,easy,easy,easy,easy,easy,easy,easy,easy,easy,easy,easy,easy,easy,easy,easy,easy,hard,hard,hard,hard,hard,hard,hard,hard,hard,hard,hard,hard,hard,hard,hard,hard,hard,hard,hard,hard,hard,hard,hard,hard,–,–,–,–,–,–,–,–
+Forgatás iránya,,cw,cw,cw,cw,cw,cw,cw,cw,ccw,ccw,ccw,ccw,ccw,ccw,ccw,ccw,–,–,–,–,–,–,–,–,cw,cw,cw,cw,cw,cw,cw,cw,ccw,ccw,ccw,ccw,ccw,ccw,ccw,ccw,–,–,–,–,–,–,–,–,cw,cw,cw,cw,ccw,ccw,ccw,ccw
+Helyes válasz,,1,1,2,2,stays,stays,falls,falls,1,1,2,2,stays,stays,falls,falls,1,1,2,2,stays,stays,falls,falls,1,1,2,2,stays,stays,falls,falls,1,1,2,2,stays,stays,falls,falls,1,1,2,2,stays,stays,falls,falls,1,1,2,2,1,1,2,2
+Itemek száma,,5,,5,,2,,3,,5,,5,,3,,2,,10,,10,,10,,10,,5,,5,,3,,2,,5,,5,,2,,3,,10,,10,,10,,10,,3,,2,,2,,3,
+Kérdéstípus,Szöveg,jó,össz,jó,össz,jó,össz,jó,össz,jó,össz,jó,össz,jó,össz,jó,össz,jó,össz,jó,össz,jó,össz,jó,össz,jó,össz,jó,össz,jó,össz,jó,össz,jó,össz,jó,össz,jó,össz,jó,össz,jó,össz,jó,össz,jó,össz,jó,össz,jó,össz,jó,össz,jó,össz,jó,össz
+B-S,fő,29,50,29,50,,,,,27,50,37,50,,,,,,,,,,,,,20,50,22,50,,,,,30,50,37,50,,,,,,,,,,,,,,,,,,,,
+B-P,fő,,,,,,,,,,,,,,,,,,,,,81,100,60,100,,,,,,,,,,,,,,,,,,,,,68,100,61,100,,,,,,,,
+B-K,fő,,,,,11,20,13,30,,,,,21,30,5,20,,,,,,,,,,,,,9,30,10,20,,,,,9,20,27,30,,,,,,,,,,,,,,,,
+B-PC-2,fő,,,,,,,,,,,,,,,,,30,30,30,30,,,,,,,,,,,,,,,,,,,,,30,30,30,30,,,,,,,,,,,,
+B-PC-1,fő,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,9,9,6,6,6,6,8,9
+B-S,alt,7,10,,,,,,,,,10,10,,,,,,,,,,,,,,,6,10,,,,,7,10,,,,,,,,,,,,,,,,,,,,,,
+B-P,alt,,,,,,,,,,,,,,,,,,,,,10,10,6,10,,,,,,,,,,,,,,,,,,,,,8,10,9,10,,,,,,,,
+B-K,alt,,,,,,,,,,,,,,,3,10,,,,,,,,,,,,,1,10,,,,,,,,,,,,,,,,,,,,,,,,,,
+B-PC-2,alt,,,,,,,,,,,,,,,,,30,30,30,30,,,,,,,,,,,,,,,,,,,,,30,30,30,30,,,,,,,,,,,,

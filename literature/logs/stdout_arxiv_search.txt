@@ -1,0 +1,103 @@
+[arxiv] A01
+  A01 arxiv p0: 200 (új 199) / össz 750
+  A01 arxiv p1: 200 (új 195) / össz 750
+  A01 arxiv p2: 200 (új 196) / össz 750
+  A01 arxiv p3: 150 (új 149) / össz 750
+[arxiv] A02
+  A02 arxiv p0: 200 (új 106) / össz 248
+  A02 arxiv p1: 48 (új 29) / össz 248
+[arxiv] A03
+  A03 arxiv p0: 200 (új 124) / össz 376
+  A03 arxiv p1: 176 (új 111) / össz 376
+[arxiv] A05
+  A05 arxiv p0: 200 (új 150) / össz 330
+  A05 arxiv p1: 130 (új 108) / össz 330
+[arxiv] A06
+  A06 arxiv p0: 200 (új 114) / össz 326
+  A06 arxiv p1: 126 (új 87) / össz 326
+[arxiv] A07
+  A07 arxiv p0: 200 (új 151) / össz 901
+  A07 arxiv p1: 200 (új 154) / össz 901
+  A07 arxiv p2: 200 (új 160) / össz 901
+  A07 arxiv p3: 200 (új 155) / össz 901
+  A07 arxiv p4: 101 (új 84) / össz 901
+[arxiv] A08
+  A08 arxiv p0: 200 (új 64) / össz 252
+  A08 arxiv p1: 52 (új 28) / össz 252
+[arxiv] A09
+  A09 arxiv p0: 82 (új 16) / össz 82
+[arxiv] A10
+  A10 arxiv p0: 200 (új 48) / össz 291
+  A10 arxiv p1: 91 (új 36) / össz 291
+[arxiv] A11
+  A11 arxiv p0: 37 (új 17) / össz 37
+[arxiv] A12
+  A12 arxiv p0: 35 (új 5) / össz 35
+[arxiv] B01
+  B01 arxiv p0: 84 (új 73) / össz 84
+[arxiv] B02
+  B02 arxiv p0: 16 (új 11) / össz 16
+[arxiv] B03
+  B03 arxiv p0: 15 (új 7) / össz 15
+[arxiv] B04
+  B04 arxiv p0: 195 (új 108) / össz 195
+[arxiv] B05
+  B05 arxiv p0: 71 (új 40) / össz 71
+[arxiv] B06
+  B06 arxiv p0: 54 (új 27) / össz 54
+[arxiv] B07
+  B07 arxiv p0: 200 (új 178) / össz 522
+  B07 arxiv p1: 200 (új 171) / össz 522
+  B07 arxiv p2: 122 (új 110) / össz 522
+[arxiv] B08
+  B08 arxiv p0: 179 (új 99) / össz 179
+[arxiv] B09
+  B09 arxiv p0: 200 (új 157) / össz 338
+  B09 arxiv p1: 138 (új 111) / össz 338
+[arxiv] B10
+  B10 arxiv p0: 144 (új 58) / össz 144
+[arxiv] B11
+  B11 arxiv p0: 91 (új 33) / össz 91
+[arxiv] C01
+  C01 arxiv p0: 197 (új 108) / össz 197
+[arxiv] C02
+  C02 arxiv p0: 34 (új 0) / össz 34
+[arxiv] C03
+  C03 arxiv p0: 60 (új 22) / össz 60
+[arxiv] C04
+  C04 arxiv p0: 15 (új 4) / össz 15
+[arxiv] C05
+  C05 arxiv p0: 18 (új 14) / össz 18
+[arxiv] C06
+  C06 arxiv p0: 200 (új 101) / össz 232
+  C06 arxiv p1: 32 (új 24) / össz 232
+[arxiv] C07
+  C07 arxiv p0: 42 (új 16) / össz 42
+[arxiv] D01
+  D01 arxiv p0: 23 (új 5) / össz 23
+[arxiv] D02
+  D02 arxiv p0: 56 (új 0) / össz 56
+[arxiv] D03
+  D03 arxiv p0: 27 (új 0) / össz 27
+[arxiv] D04
+  D04 arxiv p0: 36 (új 5) / össz 36
+[arxiv] D05
+  D05 arxiv p0: 200 (új 37) / össz 301
+  D05 arxiv p1: 101 (új 10) / össz 301
+[arxiv] D06
+  D06 arxiv p0: 178 (új 129) / össz 178
+[arxiv] D07
+  D07 arxiv p0: 105 (új 0) / össz 105
+[arxiv] E01
+  E01 arxiv p0: 169 (új 74) / össz 169
+[arxiv] E02
+  E02 arxiv p0: 103 (új 35) / össz 103
+[arxiv] E03
+  E03 arxiv p0: 200 (új 81) / össz 1474
+  E03 arxiv p1: 200 (új 81) / össz 1474
+  E03 arxiv p2: 200 (új 72) / össz 1474
+  E03 arxiv p3: 200 (új 76) / össz 1474
+  E03 arxiv p4: 200 (új 80) / össz 1474
+  E03 arxiv p5: 200 (új 68) / össz 1474
+  E03 arxiv p6: 200 (új 80) / össz 1474
+  E03 arxiv p7: 74 (új 31) / össz 1474

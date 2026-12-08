@@ -1,0 +1,12 @@
+  SB1_2306_13549_nsr_back p0: 45
+  SB1_2306_13549_nsr_back p1: 50
+  SB1_2306_13549_nsr_back p2: 5
+  SB1_2306_13549_nsr_back p3: 0
+  SB1_2306_13549_nsr_fwd p0: 100 / össz 748
+  SB1_2306_13549_nsr_fwd p1: 100 / össz 748
+  SB1_2306_13549_nsr_fwd p2: 100 / össz 748
+  SB1_2306_13549_nsr_fwd p3: 100 / össz 748
+  SB1_2306_13549_nsr_fwd p4: 100 / össz 748
+  SB1_2306_13549_nsr_fwd p5: 100 / össz 748
+  SB1_2306_13549_nsr_fwd p6: 100 / össz 748
+  SB1_2306_13549_nsr_fwd p7: 48 / össz 748

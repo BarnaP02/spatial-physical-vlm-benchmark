@@ -1,0 +1,9 @@
+model,type,variant,difficulty,row,n_items,n_calls,accuracy,k,ci_low,ci_high,majority,consistency,unparsable,truncated,timed_out,answer_dist
+muse-glimmer:30b low,A-PC-cube,main,easy,szint,24,72,1.0,1.0,1.0,1.0,1.0,1.0,0,0,0,left 0.500; right 0.500
+muse-glimmer:30b low,A-PC-cube,main,hard,szint,24,72,1.0,1.0,1.0,1.0,1.0,1.0,0,0,0,left 0.500; right 0.500
+muse-glimmer:30b low,A-PC-cube,main,l3,szint,24,72,1.0,1.0,1.0,1.0,1.0,1.0,0,0,0,left 0.500; right 0.500
+muse-glimmer:30b low,A-PC-cube,main,összevont,tájékoztató,72,216,1.0,1.0,1.0,1.0,1.0,1.0,0,0,0,left 0.500; right 0.500
+muse-glimmer:30b low,A-PC-figure,main,easy,szint,24,72,0.9444,0.8889,0.8611,1.0,0.9583,0.875,0,0,0,away 0.556; toward 0.444
+muse-glimmer:30b low,A-PC-figure,main,hard,szint,24,72,0.9306,0.8611,0.8333,1.0,1.0,0.7917,0,0,0,away 0.569; toward 0.431
+muse-glimmer:30b low,A-PC-figure,main,l3,szint,24,72,0.8611,0.7222,0.7083,0.9722,0.9167,0.75,0,0,0,away 0.639; toward 0.361
+muse-glimmer:30b low,A-PC-figure,main,összevont,tájékoztató,72,216,0.912,0.8241,0.8565,0.963,0.9583,0.8056,0,0,0,away 0.588; toward 0.412

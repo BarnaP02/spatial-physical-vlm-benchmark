@@ -1,0 +1,41 @@
+{
+  "items": "../items/v2",
+  "scenes_sha256": "27c013e8f5714aa8e6798c784aa786858007ce71257c19c2f6475be126b2b264",
+  "physics_sha256": "3b1e180cd2bc8126d49f717f9d0995a808301a22ca7981e0648e32f5388c4c76",
+  "only": null,
+  "blender": "5.2.2 LTS",
+  "settings": {
+    "friction": 0.6,
+    "restitution": 0.0,
+    "density": 1.0,
+    "damping": {
+      "linear": 0.04,
+      "angular": 0.1
+    },
+    "collision_margin": 0.001,
+    "fps": 24,
+    "substeps": 10,
+    "iterations": 20,
+    "duration_s": 3.0,
+    "moved": {
+      "dist": 0.05,
+      "angle_deg": 5.0
+    },
+    "block_depth": 0.6,
+    "side_cube": {
+      "x": 2.5,
+      "size": 0.4
+    },
+    "cube": 0.4,
+    "object_shape": "CONVEX_HULL"
+  },
+  "counts": {
+    "tower": {
+      "ok": 30,
+      "jelzés": 10
+    },
+    "object": {
+      "ok": 80
+    }
+  }
+}

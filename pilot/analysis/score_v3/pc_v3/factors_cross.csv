@@ -1,0 +1,13 @@
+model,type,variant,factor,value,n_items,n_scenes,accuracy,k,ci_low,ci_high
+muse-glimmer:30b low,A-PC-cube,main,difficulty × figure_base × facing,easy × 0 × toward,12,12,1.0,1.0,1.0,1.0
+muse-glimmer:30b low,A-PC-cube,main,difficulty × figure_base × facing,easy × 180 × toward,12,12,1.0,1.0,1.0,1.0
+muse-glimmer:30b low,A-PC-cube,main,difficulty × figure_base × facing,hard × 0 × toward,12,12,1.0,1.0,1.0,1.0
+muse-glimmer:30b low,A-PC-cube,main,difficulty × figure_base × facing,hard × 180 × toward,12,12,1.0,1.0,1.0,1.0
+muse-glimmer:30b low,A-PC-cube,main,difficulty × figure_base × facing,l3 × 0 × toward,12,12,1.0,1.0,1.0,1.0
+muse-glimmer:30b low,A-PC-cube,main,difficulty × figure_base × facing,l3 × 180 × toward,12,12,1.0,1.0,1.0,1.0
+muse-glimmer:30b low,A-PC-figure,main,difficulty × figure_base × facing,easy × 0 × toward,12,12,1.0,1.0,1.0,1.0
+muse-glimmer:30b low,A-PC-figure,main,difficulty × figure_base × facing,easy × 180 × toward,12,12,0.8889,0.7778,0.7222,1.0
+muse-glimmer:30b low,A-PC-figure,main,difficulty × figure_base × facing,hard × 0 × toward,12,12,1.0,1.0,1.0,1.0
+muse-glimmer:30b low,A-PC-figure,main,difficulty × figure_base × facing,hard × 180 × toward,12,12,0.8611,0.7222,0.6944,1.0
+muse-glimmer:30b low,A-PC-figure,main,difficulty × figure_base × facing,l3 × 0 × toward,12,12,1.0,1.0,1.0,1.0
+muse-glimmer:30b low,A-PC-figure,main,difficulty × figure_base × facing,l3 × 180 × toward,12,12,0.7222,0.4444,0.4722,0.9167

@@ -1,0 +1,4 @@
+model,type,variant,difficulty,row,n_items,n_calls,accuracy,k,ci_low,ci_high,majority,consistency,unparsable,truncated,timed_out,answer_dist
+muse-glimmer:30b low,B-PC-2,alt,easy,szint,20,60,1.0,1.0,1.0,1.0,1.0,1.0,0,0,0,1 0.500; 2 0.500
+muse-glimmer:30b low,B-PC-2,alt,hard,szint,20,60,1.0,1.0,1.0,1.0,1.0,1.0,0,0,0,1 0.500; 2 0.500
+muse-glimmer:30b low,B-PC-2,alt,összevont,tájékoztató,40,120,1.0,1.0,1.0,1.0,1.0,1.0,0,0,0,1 0.500; 2 0.500

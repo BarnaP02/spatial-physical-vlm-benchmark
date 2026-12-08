@@ -1,0 +1,44 @@
+{
+  "a_seed": 3,
+  "batches": [
+    1
+  ],
+  "questions": "questions_v3.json",
+  "direction": "A",
+  "plan": "docs/PILOT_02_generator_plan_v6.md",
+  "b_items": "items/v2 (változatlan)",
+  "inputs": {
+    "stage1": "../gen/v3_b1/stage1",
+    "select": "../gen/v3_b1/selected",
+    "candidates_manifest_sha256": "d0dc527ae3f7d21d8334b0e17faf86d54880388409c382b7ff5c8278b2b66394",
+    "select_manifest_sha256": "e7c7b1c721ddeccb73bd3bad09a6ae06b23320c6141a9000c404fc6b98b59528"
+  },
+  "script_sha256": "c3a6d33c7ceea9bc84287e7613880323b751534ed54e75b8b4633a357f6245ab",
+  "counts": {
+    "scenes": 84,
+    "items": 552,
+    "by_type": {
+      "main:K": 72,
+      "main:P": 72,
+      "main:P-o": 72,
+      "main:PC-cube": 72,
+      "main:PC-figure": 72,
+      "main:S": 72,
+      "trap:K-trap": 24,
+      "trap:P-o-trap": 24,
+      "trap:P-trap": 24,
+      "trap:PC-facing": 24,
+      "trap:S-trap": 24
+    },
+    "pairs": 36,
+    "trap_pairs": 12
+  },
+  "files": {
+    "scenes.jsonl": "98ac185efbf4c33e08014f33c6316efac6a4baaab8b6fbc78cd570cf3dbbe930",
+    "physics.jsonl": "0a8af896e359da9d8e2c140b46723911e1ef8783eb45aca0c10ab978b242fe36",
+    "items.jsonl": "760327c6f3c7d329fe8c047f5fa898799e397ea171eb4efb3bd20bd86c89bf13",
+    "pairs.jsonl": "977633813ef9cb868fd501f614d5966197446506f2a3acc34c5fe4dc43967bfa",
+    "trap_pairs.jsonl": "ff8c04b226117766c0666c8a82183658a36ac6124bf753ac59af54483ecd00ae",
+    "questions.json": "78406f98a74eead95f6e01289d609d7d479f90c211f965df3a3e2eedfe410fa2"
+  }
+}

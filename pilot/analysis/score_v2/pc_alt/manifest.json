@@ -1,0 +1,19 @@
+{
+  "phase": "pc_alt",
+  "boot_n": 10000,
+  "boot_seed": 1,
+  "prereg_sha256": "da6d24f115697dd3ed6fa33e9f391942ccf5544bf143d10af9f152d99aa8fcd1",
+  "score_py_sha256": "61c75f5c307af7a933d77a764aa9d8724a4fffc2d579597dcae5f76ba980d783",
+  "items_sha256": "38cde6abfb418bfd23fea4a24591cce45b8a166665d9c74792e9276173a19129",
+  "questions_sha256": "750b2edacb2c57c6bef69c34f0b54b5633c8db0f6750923d4e34c13eff662be2",
+  "raw": {
+    "minicpm-v4.5:8b": {
+      "jsonl": "15e3f7decf26a185532751d3ee02ffdcff221992b647debe4ceab6270bbb5534",
+      "meta": "07eb795883e0e964e4db1c46ed65103727f237ce3c27453614008f76ad2741aa"
+    },
+    "ornith-1.5:9b": {
+      "jsonl": "02c897f60617f572d0c2c0281453a11756dbf7837deb219e1a3d5cbc118edd69",
+      "meta": "098b456d5beac2633d51f68e2748daf1a5483c51b288f948140ece216601f2de"
+    }
+  }
+}

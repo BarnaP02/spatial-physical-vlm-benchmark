@@ -1,0 +1,112 @@
+  [arxiv] HTTP 429  -> vár 5s (1/6)
+  [arxiv] HTTP 429  -> vár 10s (2/6)
+  [arxiv] HTTP 429  -> vár 20s (3/6)
+  [arxiv] HTTP 429  -> vár 40s (4/6)
+  [arxiv] HTTP 429  -> vár 80s (5/6)
+  [arxiv] HTTP 429  -> vár 160s (6/6)
+SB1_2501_16411_pdfarx: arXiv API hiba; a mag eredménye NEM íródott ki
+  [arxiv] HTTP 429  -> vár 5s (1/6)
+  [arxiv] HTTP 429  -> vár 10s (2/6)
+  [arxiv] HTTP 429  -> vár 20s (3/6)
+  [arxiv] HTTP 429  -> vár 40s (4/6)
+  [arxiv] HTTP 429  -> vár 80s (5/6)
+  [arxiv] HTTP 429  -> vár 160s (6/6)
+SB2_2506_21876_pdfarx: arXiv API hiba; a mag eredménye NEM íródott ki
+  [arxiv] HTTP 429  -> vár 5s (1/6)
+  [arxiv] HTTP 429  -> vár 10s (2/6)
+  [arxiv] HTTP 429  -> vár 20s (3/6)
+  [arxiv] HTTP 429  -> vár 40s (4/6)
+  [arxiv] HTTP 429  -> vár 80s (5/6)
+  [arxiv] HTTP 429  -> vár 160s (6/6)
+SB2_2604_17385_pdfarx: arXiv API hiba; a mag eredménye NEM íródott ki
+  [arxiv] HTTP None ReadTimeout: HTTPSConnectionPool(host='export.arxiv.org', port=443): Read timed out. (read timeout=60) -> vár 5s (1/6)
+SB2_2311_09048_pdfarx: tételek 37 {'arxiv-cím': 6, 'szűrve (nincs témajel)': 22, 'függő-openalex': 7, 'arxiv-id': 2}
+SB2_2402_16836_pdfarx: tételek 94 {'arxiv-id': 11, 'szűrve (nincs témajel)': 54, 'függő-openalex': 12, 'arxiv-cím': 15, 'korpuszban': 2}
+SB2_2406_00622_pdfarx: tételek 44 {'szűrve (nincs témajel)': 21, 'függő-openalex': 11, 'arxiv-id': 7, 'arxiv-cím': 5}
+SB2_2407_13811_pdfarx: tételek 22 {'arxiv-id': 1, 'arxiv-cím': 5, 'szűrve (nincs témajel)': 13, 'függő-openalex': 3}
+SB2_2409_10488_pdfarx: tételek 18 {'szűrve (nincs témajel)': 15, 'korpuszban': 1, 'arxiv-cím': 2}
+SB2_2410_00318_pdfarx: tételek 84 {'szűrve (nincs témajel)': 72, 'arxiv-cím': 3, 'függő-openalex': 7, 'korpuszban': 2}
+SB2_2502_15678_pdfarx: tételek 64 {'szűrve (nincs témajel)': 50, 'függő-openalex': 11, 'arxiv-id': 3}
+SB2_2503_15558_pdfarx: tételek 59 {'szűrve (nincs témajel)': 46, 'arxiv-cím': 7, 'korpuszban': 4, 'arxiv-id': 1, 'függő-openalex': 1}
+SB2_2503_19355_pdfarx: tételek 38 {'szűrve (nincs témajel)': 30, 'korpuszban': 4, 'arxiv-id': 2, 'függő-openalex': 1, 'arxiv-cím': 1}
+SB2_2503_23062_pdfarx: tételek 61 {'szűrve (nincs témajel)': 48, 'arxiv-cím': 6, 'korpuszban': 1, 'arxiv-id': 3, 'függő-openalex': 3}
+SB2_2505_24182_pdfarx: tételek 88 {'függő-openalex': 2, 'szűrve (nincs témajel)': 65, 'korpuszban': 10, 'arxiv-id': 9, 'arxiv-cím': 2}
+SB2_2506_06006_pdfarx: tételek 50 {'szűrve (nincs témajel)': 40, 'arxiv-id': 2, 'függő-openalex': 6, 'korpuszban': 2}
+SB2_2506_08708_pdfarx: tételek 61 {'szűrve (nincs témajel)': 42, 'arxiv-cím': 6, 'függő-openalex': 3, 'arxiv-id': 7, 'korpuszban': 3}
+SB2_2506_23725_pdfarx: tételek 37 {'szűrve (nincs témajel)': 23, 'arxiv-cím': 3, 'korpuszban': 5, 'függő-openalex': 6}
+SB2_2507_16572_pdfarx: tételek 42 {'szűrve (nincs témajel)': 28, 'korpuszban': 4, 'függő-openalex': 8, 'arxiv-id': 2}
+SB2_2508_05405_pdfarx: tételek 44 {'szűrve (nincs témajel)': 23, 'arxiv-cím': 10, 'arxiv-id': 5, 'korpuszban': 3, 'függő-openalex': 3}
+SB2_2508_10770_pdfarx: már kész
+SB2_2508_10956_pdfarx: tételek 86 {'szűrve (nincs témajel)': 78, 'arxiv-id': 3, 'arxiv-cím': 3, 'függő-openalex': 2}
+SB2_2509_08270_pdfarx: tételek 28 {'szűrve (nincs témajel)': 21, 'arxiv-cím': 1, 'függő-openalex': 6}
+SB2_2509_12263_pdfarx: tételek 96 {'szűrve (nincs témajel)': 67, 'függő-openalex': 7, 'arxiv-cím': 12, 'arxiv-id': 6, 'korpuszban': 4}
+SB2_2510_00855_pdfarx: tételek 55 {'szűrve (nincs témajel)': 39, 'arxiv-id': 8, 'korpuszban': 7, 'függő-openalex': 1}
+SB2_2510_02311_pdfarx: tételek 57 {'szűrve (nincs témajel)': 36, 'arxiv-cím': 10, 'függő-openalex': 4, 'arxiv-id': 6, 'korpuszban': 1}
+SB2_2510_06251_pdfarx: tételek 8 {'szűrve (nincs témajel)': 5, 'arxiv-id': 2, 'arxiv-cím': 1}
+SB2_2510_09507_pdfarx: tételek 42 {'szűrve (nincs témajel)': 36, 'korpuszban': 4, 'függő-openalex': 1, 'arxiv-id': 1}
+SB2_2510_16924_pdfarx: tételek 72 {'szűrve (nincs témajel)': 61, 'függő-openalex': 6, 'arxiv-id': 5}
+SB2_2510_21111_pdfarx: tételek 52 {'szűrve (nincs témajel)': 31, 'arxiv-id': 6, 'korpuszban': 7, 'arxiv-cím': 6, 'függő-openalex': 2}
+SB2_2511_00110_pdfarx: tételek 40 {'függő-openalex': 14, 'szűrve (nincs témajel)': 24, 'korpuszban': 1, 'arxiv-id': 1}
+SB2_2511_10946_pdfarx: tételek 33 {'arxiv-cím': 6, 'szűrve (nincs témajel)': 15, 'korpuszban': 7, 'arxiv-id': 1, 'függő-openalex': 4}
+SB2_2511_16857_pdfarx: tételek 66 {'arxiv-cím': 10, 'szűrve (nincs témajel)': 33, 'arxiv-id': 1, 'korpuszban': 17, 'függő-openalex': 5}
+SB2_2511_18373_pdfarx: tételek 70 {'arxiv-id': 7, 'szűrve (nincs témajel)': 51, 'korpuszban': 9, 'arxiv-cím': 3}
+SB2_2511_19526_pdfarx: tételek 55 {'szűrve (nincs témajel)': 39, 'arxiv-cím': 4, 'korpuszban': 9, 'arxiv-id': 2, 'függő-openalex': 1}
+SB2_2511_20272_pdfarx: tételek 9 {'arxiv-id': 3, 'szűrve (nincs témajel)': 4, 'korpuszban': 2}
+SB2_2511_20937_pdfarx: tételek 84 {'arxiv-id': 10, 'szűrve (nincs témajel)': 57, 'korpuszban': 6, 'arxiv-cím': 8, 'függő-openalex': 3}
+SB2_2512_01989_pdfarx: tételek 46 {'arxiv-id': 9, 'szűrve (nincs témajel)': 28, 'korpuszban': 8, 'függő-openalex': 1}
+SB2_2512_16793_pdfarx: tételek 75 {'szűrve (nincs témajel)': 53, 'függő-openalex': 5, 'korpuszban': 7, 'arxiv-cím': 6, 'arxiv-id': 4}
+SB2_2512_19526_pdfarx: tételek 43 {'arxiv-cím': 3, 'szűrve (nincs témajel)': 30, 'korpuszban': 5, 'függő-openalex': 2, 'arxiv-id': 3}
+SB2_2601_01547_pdfarx: tételek 31 {'szűrve (nincs témajel)': 28, 'függő-openalex': 3}
+SB2_2601_13304_pdfarx: tételek 66 {'szűrve (nincs témajel)': 40, 'korpuszban': 10, 'függő-openalex': 8, 'arxiv-id': 8}
+SB2_2601_16007_pdfarx: tételek 48 {'arxiv-cím': 4, 'szűrve (nincs témajel)': 33, 'korpuszban': 5, 'arxiv-id': 5, 'függő-openalex': 1}
+SB2_2601_16471_pdfarx: tételek 93 {'szűrve (nincs témajel)': 68, 'arxiv-cím': 10, 'arxiv-id': 9, 'függő-openalex': 3, 'korpuszban': 3}
+SB2_2602_06033_pdfarx: tételek 80 {'szűrve (nincs témajel)': 56, 'függő-openalex': 12, 'korpuszban': 8, 'arxiv-id': 4}
+SB2_2602_13294_pdfarx: tételek 67 {'arxiv-id': 12, 'szűrve (nincs témajel)': 42, 'arxiv-cím': 8, 'korpuszban': 4, 'függő-openalex': 1}
+SB2_2602_20323_pdfarx: tételek 68 {'arxiv-id': 6, 'arxiv-cím': 9, 'szűrve (nincs témajel)': 49, 'korpuszban': 2, 'függő-openalex': 2}
+SB2_2603_05591_pdfarx: tételek 45 {'szűrve (nincs témajel)': 24, 'arxiv-cím': 1, 'függő-openalex': 15, 'korpuszban': 5}
+SB2_2603_07109_pdfarx: tételek 115 {'szűrve (nincs témajel)': 87, 'arxiv-id': 7, 'függő-openalex': 10, 'korpuszban': 11}
+SB2_2603_12746_pdfarx: tételek 60 {'szűrve (nincs témajel)': 37, 'korpuszban': 16, 'arxiv-id': 2, 'arxiv-cím': 4, 'függő-openalex': 1}
+SB2_2603_13295_pdfarx: tételek 51 {'arxiv-cím': 9, 'arxiv-id': 2, 'szűrve (nincs témajel)': 36, 'korpuszban': 2, 'függő-openalex': 2}
+SB2_2603_16958_pdfarx: tételek 37 {'szűrve (nincs témajel)': 11, 'függő-openalex': 2, 'arxiv-id': 2, 'korpuszban': 10, 'arxiv-cím': 12}
+SB2_2604_03302_pdfarx: tételek 56 {'korpuszban': 5, 'szűrve (nincs témajel)': 42, 'arxiv-cím': 6, 'függő-openalex': 2, 'arxiv-id': 1}
+SB2_2604_13993_pdfarx: tételek 22 {'szűrve (nincs témajel)': 19, 'arxiv-cím': 2, 'függő-openalex': 1}
+SB2_2604_18484_pdfarx: tételek 17 {'arxiv-id': 4, 'szűrve (nincs témajel)': 7, 'korpuszban': 3, 'függő-openalex': 3}
+SB2_2604_22851_pdfarx: tételek 23 {'szűrve (nincs témajel)': 16, 'függő-openalex': 7}
+SB2_2604_24443_pdfarx: tételek 25 {'szűrve (nincs témajel)': 16, 'korpuszban': 2, 'arxiv-cím': 4, 'arxiv-id': 3}
+SB2_2605_02130_pdfarx: tételek 92 {'szűrve (nincs témajel)': 63, 'korpuszban': 17, 'függő-openalex': 5, 'arxiv-cím': 2, 'arxiv-id': 5}
+SB2_2605_05997_pdfarx: tételek 50 {'szűrve (nincs témajel)': 26, 'korpuszban': 16, 'függő-openalex': 2, 'arxiv-cím': 1, 'arxiv-id': 5}
+SB2_2605_08452_pdfarx: tételek 35 {'szűrve (nincs témajel)': 27, 'arxiv-id': 1, 'korpuszban': 4, 'arxiv-cím': 2, 'függő-openalex': 1}
+SB2_2605_18746_pdfarx: tételek 9 {'korpuszban': 6, 'szűrve (nincs témajel)': 2, 'függő-openalex': 1}
+SB2_2605_22558_pdfarx: tételek 66 {'szűrve (nincs témajel)': 31, 'korpuszban': 24, 'arxiv-id': 5, 'arxiv-cím': 4, 'függő-openalex': 2}
+SB2_2605_26396_pdfarx: tételek 45 {'szűrve (nincs témajel)': 34, 'függő-openalex': 4, 'arxiv-cím': 3, 'arxiv-id': 2, 'korpuszban': 2}
+SB2_2605_29585_pdfarx: tételek 36 {'szűrve (nincs témajel)': 26, 'korpuszban': 3, 'arxiv-id': 2, 'arxiv-cím': 1, 'függő-openalex': 4}
+SB2_2605_30900_pdfarx: tételek 44 {'szűrve (nincs témajel)': 24, 'arxiv-id': 16, 'arxiv-cím': 1, 'korpuszban': 3}
+SB2_2605_31196_pdfarx: tételek 45 {'korpuszban': 8, 'szűrve (nincs témajel)': 25, 'arxiv-id': 5, 'arxiv-cím': 4, 'függő-openalex': 3}
+SB2_2606_03986_pdfarx: tételek 66 {'függő-openalex': 9, 'szűrve (nincs témajel)': 38, 'arxiv-cím': 13, 'korpuszban': 3, 'arxiv-id': 3}
+SB2_2606_07602_pdfarx: tételek 65 {'szűrve (nincs témajel)': 49, 'függő-openalex': 6, 'arxiv-id': 7, 'arxiv-cím': 1, 'korpuszban': 2}
+SB2_2606_07962_pdfarx: tételek 56 {'szűrve (nincs témajel)': 33, 'függő-openalex': 4, 'korpuszban': 6, 'arxiv-id': 9, 'arxiv-cím': 4}
+SB2_2606_10803_pdfarx: tételek 21 {'szűrve (nincs témajel)': 16, 'korpuszban': 4, 'arxiv-id': 1}
+SB2_2606_11568_pdfarx: tételek 66 {'arxiv-cím': 11, 'szűrve (nincs témajel)': 42, 'függő-openalex': 4, 'korpuszban': 8, 'arxiv-id': 1}
+SB2_2606_17639_pdfarx: tételek 38 {'arxiv-id': 4, 'szűrve (nincs témajel)': 20, 'arxiv-cím': 8, 'függő-openalex': 3, 'korpuszban': 3}
+SB2_2606_18586_pdfarx: tételek 43 {'szűrve (nincs témajel)': 25, 'arxiv-cím': 7, 'függő-openalex': 4, 'korpuszban': 3, 'arxiv-id': 4}
+SB2_2607_00020_pdfarx: tételek 44 {'szűrve (nincs témajel)': 24, 'arxiv-cím': 6, 'korpuszban': 11, 'függő-openalex': 3}
+SB2_2607_00491_pdfarx: tételek 31 {'szűrve (nincs témajel)': 7, 'függő-openalex': 10, 'korpuszban': 6, 'arxiv-id': 8}
+SB2_2607_06522_pdfarx: tételek 51 {'arxiv-id': 5, 'arxiv-cím': 8, 'szűrve (nincs témajel)': 34, 'korpuszban': 4}
+SB2_2607_10190_pdfarx: tételek 18 {'szűrve (nincs témajel)': 10, 'korpuszban': 6, 'függő-openalex': 2}
+SB2_2607_11044_pdfarx: tételek 48 {'szűrve (nincs témajel)': 33, 'arxiv-id': 5, 'korpuszban': 9, 'függő-openalex': 1}
+SB2_2608_01899_pdfarx: tételek 74 {'szűrve (nincs témajel)': 39, 'függő-openalex': 8, 'korpuszban': 22, 'arxiv-id': 5}
+SB2_2608_04575_pdfarx: tételek 49 {'szűrve (nincs témajel)': 21, 'korpuszban': 9, 'arxiv-cím': 10, 'arxiv-id': 5, 'függő-openalex': 4}
+SB2_2608_17129_pdfarx: tételek 37 {'szűrve (nincs témajel)': 23, 'korpuszban': 5, 'arxiv-id': 1, 'arxiv-cím': 4, 'függő-openalex': 4}
+SB2_2608_19807_pdfarx: tételek 21 {'arxiv-id': 2, 'korpuszban': 2, 'szűrve (nincs témajel)': 15, 'függő-openalex': 1, 'arxiv-cím': 1}
+SB2_2608_22126_pdfarx: tételek 49 {'szűrve (nincs témajel)': 35, 'arxiv-id': 8, 'függő-openalex': 5, 'korpuszban': 1}
+SB2_2608_27549_pdfarx: tételek 117 {'arxiv-cím': 10, 'szűrve (nincs témajel)': 84, 'arxiv-id': 12, 'korpuszban': 9, 'függő-openalex': 2}
+SB2_2609_00658_pdfarx: tételek 20 {'szűrve (nincs témajel)': 9, 'korpuszban': 5, 'függő-openalex': 1, 'arxiv-id': 3, 'arxiv-cím': 2}
+SB2_2609_01059_pdfarx: tételek 34 {'szűrve (nincs témajel)': 21, 'arxiv-cím': 7, 'korpuszban': 2, 'arxiv-id': 1, 'függő-openalex': 3}
+SB2_2609_10895_pdfarx: tételek 30 {'arxiv-cím': 8, 'szűrve (nincs témajel)': 13, 'korpuszban': 2, 'függő-openalex': 4, 'arxiv-id': 3}
+SB2_2609_11022_pdfarx: tételek 88 {'szűrve (nincs témajel)': 70, 'arxiv-cím': 8, 'korpuszban': 3, 'arxiv-id': 3, 'függő-openalex': 4}
+SB2_2609_16233_pdfarx: tételek 42 {'függő-openalex': 6, 'arxiv-cím': 16, 'szűrve (nincs témajel)': 11, 'korpuszban': 8, 'arxiv-id': 1}
+SB2_2609_21493_pdfarx: tételek 31 {'arxiv-cím': 9, 'korpuszban': 7, 'szűrve (nincs témajel)': 11, 'arxiv-id': 1, 'függő-openalex': 3}
+SB2_2609_23038_pdfarx: tételek 50 {'szűrve (nincs témajel)': 15, 'korpuszban': 22, 'függő-openalex': 8, 'arxiv-id': 4, 'arxiv-cím': 1}
+SB1_2501_16411_pdfarx: tételek 230 {'arxiv-cím': 128, 'függő-openalex': 64, 'korpuszban': 37, 'arxiv-id': 1}
+SB2_2506_21876_pdfarx: tételek 147 {'szűrve (nincs témajel)': 117, 'függő-openalex': 12, 'arxiv-id': 16, 'korpuszban': 2}
+SB2_2604_17385_pdfarx: tételek 57 {'függő-openalex': 8, 'szűrve (nincs témajel)': 30, 'arxiv-cím': 2, 'korpuszban': 14, 'arxiv-id': 3}

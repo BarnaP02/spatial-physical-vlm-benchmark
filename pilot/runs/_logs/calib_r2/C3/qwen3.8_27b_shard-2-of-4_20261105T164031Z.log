@@ -1,0 +1,10 @@
+qwen3.8:27b / calib_r2 / C3 / szelet 2/4: 8 hívás hátra (0 kész)
+[1/8] 1 A01-S main r2: 27.838 s
+[2/8] 2 A08-S main r3: 20.281 s
+[3/8] 4 A03-P main r1: 24.962 s
+[4/8] 5 A01-K main r2: 42.552 s
+[5/8] 6 B01-S main r3: 92.275 s
+[6/8] 8 B01-P main r1: 81.248 s
+[7/8] 9 B02-P main r2: 94.899 s
+[8/8] 10 B01-K main r3: 79.974 s
+Megállt: kész; 8 új sor.

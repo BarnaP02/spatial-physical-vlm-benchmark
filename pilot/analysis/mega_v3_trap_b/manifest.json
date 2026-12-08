@@ -1,0 +1,24 @@
+{
+  "script_sha256": "8d8a3e0325ae5cc134e7297c5e66c59859ed1edd8d0deea132cbcf61ca97c4f3",
+  "inputs": {
+    "trap_v3/calls.csv": "68d93fa0756418b51362f05a7212957440f2ef5105e52f071cf387ae5eb1e151",
+    "trap_v3/items.csv": "3ecc38af0dba3be0c7510888d1d354f6887ef7f6c752658e35ded3286d8b1b04",
+    "b_pc_v3/calls.csv": "df8b03717637ee8dc4af08b1537caf515beba366b921887fe435bdfd28e78b1b",
+    "b_pc_v3/items.csv": "93bded10f10cb35805fce55f51e488780b43aba96983d54ab3cd60d31b257384",
+    "b_pc_alt_v3/calls.csv": "e694c794737dae3bb393e186ff69477cd8bc2883e60947c2355a36e50a1f4e62",
+    "b_pc_alt_v3/items.csv": "4c0f462da40fe4d83d2d558139640a8803075a7fa82a8e233d0c43222bf2a335",
+    "b_main_v3/calls.csv": "68d13c273ade68054e99922035c75ed1ab532e07ae9d732b82edc65383466a98",
+    "b_main_v3/items.csv": "5857ebfeff49d05d5e90aef5b621db18b32b8ada74b0b756b1b44f03715d02ce",
+    "items/v2/items.jsonl": "38cde6abfb418bfd23fea4a24591cce45b8a166665d9c74792e9276173a19129"
+  },
+  "leaf_columns": {
+    "csapda": 16,
+    "B": 28
+  },
+  "files": {
+    "mega_B.csv": "018b55f4f9ac78852bc6f2a546eacad50d7b0180faeeba8f7ab766c1e0699d2e",
+    "mega_trap.csv": "9c65f285840f15522d60ae438394c31c0fbaf867ec7504684dea8cf971d4a76b",
+    "mega_trap_B.xlsx": "46e1213e0b5b5ef4a2bf4a93fb3e4033cd180a8fe7e43d7e50f735357059f502",
+    "mega_trap_B_long.csv": "a4b53b50212606b9315b256ab79a48ac8cec9bc740b402758bade44a92fe8c93"
+  }
+}

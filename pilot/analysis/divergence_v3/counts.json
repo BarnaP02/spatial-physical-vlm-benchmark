@@ -1,0 +1,76 @@
+{
+ "b_main_v3": {
+  "same": 1086,
+  "unsure": 208,
+  "waver": 7,
+  "none": 5,
+  "differ": 2
+ },
+ "b_pc_alt_v3": {
+  "same": 120,
+  "unsure": 3
+ },
+ "b_pc_v3": {
+  "same": 148,
+  "unsure": 14,
+  "waver": 2
+ },
+ "main_v3__A-K": {
+  "same": 765,
+  "unsure": 148,
+  "waver": 14,
+  "none": 1
+ },
+ "main_v3__A-P-o": {
+  "same": 714,
+  "unsure": 142,
+  "waver": 6
+ },
+ "main_v3__A-P": {
+  "same": 804,
+  "unsure": 121,
+  "waver": 6
+ },
+ "main_v3__A-S": {
+  "same": 809,
+  "unsure": 0,
+  "waver": 1
+ },
+ "pc_alt_v3": {
+  "same": 420,
+  "unsure": 22,
+  "none": 11,
+  "waver": 1
+ },
+ "pc_v3": {
+  "same": 426,
+  "unsure": 20,
+  "none": 5,
+  "waver": 1
+ },
+ "trap_v3__A-K-trap": {
+  "same": 595,
+  "unsure": 116,
+  "waver": 5
+ },
+ "trap_v3__A-P-o-trap": {
+  "same": 479,
+  "unsure": 50,
+  "none": 1
+ },
+ "trap_v3__A-P-trap": {
+  "same": 480,
+  "unsure": 41
+ },
+ "trap_v3__A-PC-facing": {
+  "same": 478,
+  "unsure": 136,
+  "none": 1,
+  "waver": 1
+ },
+ "trap_v3__A-S-trap": {
+  "same": 599,
+  "unsure": 72,
+  "waver": 1
+ }
+}

@@ -1,0 +1,299 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="365.94pt" height="424.656pt" viewBox="0 0 365.94 424.656" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 424.656 
+L 365.94 424.656 
+L 365.94 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 10.7154 84.49251 
+L 179.4546 84.49251 
+Q 182.97 84.49251 182.97 80.38995 
+L 182.97 11.30256 
+Q 182.97 7.2 179.4546 7.2 
+L 10.7154 7.2 
+Q 7.2 7.2 7.2 11.30256 
+L 7.2 80.38995 
+Q 7.2 84.49251 10.7154 84.49251 
+z
+" clip-path="url(#p45de9d91e4)" style="fill: #ffffff; stroke: #666666; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 10.7154 140.29782 
+L 179.4546 140.29782 
+Q 182.97 140.29782 182.97 136.19526 
+L 182.97 109.10787 
+Q 182.97 105.00531 179.4546 105.00531 
+L 10.7154 105.00531 
+Q 7.2 105.00531 7.2 109.10787 
+L 7.2 136.19526 
+Q 7.2 140.29782 10.7154 140.29782 
+z
+" clip-path="url(#p45de9d91e4)" style="fill: #ffffff; stroke: #666666; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 204.0624 140.29782 
+L 355.2246 140.29782 
+Q 358.74 140.29782 358.74 136.19526 
+L 358.74 109.10787 
+Q 358.74 105.00531 355.2246 105.00531 
+L 204.0624 105.00531 
+Q 200.547 105.00531 200.547 109.10787 
+L 200.547 136.19526 
+Q 200.547 140.29782 204.0624 140.29782 
+z
+" clip-path="url(#p45de9d91e4)" style="fill: #ffffff; stroke: #666666; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 10.7154 196.103129 
+L 179.4546 196.103129 
+Q 182.97 196.103129 182.97 192.000569 
+L 182.97 164.91318 
+Q 182.97 160.81062 179.4546 160.81062 
+L 10.7154 160.81062 
+Q 7.2 160.81062 7.2 164.91318 
+L 7.2 192.000569 
+Q 7.2 196.103129 10.7154 196.103129 
+z
+" clip-path="url(#p45de9d91e4)" style="fill: #ffffff; stroke: #666666; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 204.0624 248.603129 
+L 355.2246 248.603129 
+Q 358.74 248.603129 358.74 244.500569 
+L 358.74 164.91318 
+Q 358.74 160.81062 355.2246 160.81062 
+L 204.0624 160.81062 
+Q 200.547 160.81062 200.547 164.91318 
+L 200.547 244.500569 
+Q 200.547 248.603129 204.0624 248.603129 
+z
+" clip-path="url(#p45de9d91e4)" style="fill: #ffffff; stroke: #666666; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 10.7154 314.908439 
+L 179.4546 314.908439 
+Q 182.97 314.908439 182.97 310.805879 
+L 182.97 273.218489 
+Q 182.97 269.115929 179.4546 269.115929 
+L 10.7154 269.115929 
+Q 7.2 269.115929 7.2 273.218489 
+L 7.2 310.805879 
+Q 7.2 314.908439 10.7154 314.908439 
+z
+" clip-path="url(#p45de9d91e4)" style="fill: #ffffff; stroke: #666666; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 204.0624 289.805879 
+L 355.2246 289.805879 
+Q 358.74 289.805879 358.74 285.703319 
+L 358.74 273.218489 
+Q 358.74 269.115929 355.2246 269.115929 
+L 204.0624 269.115929 
+Q 200.547 269.115929 200.547 273.218489 
+L 200.547 285.703319 
+Q 200.547 289.805879 204.0624 289.805879 
+z
+" clip-path="url(#p45de9d91e4)" style="fill: #ffffff; stroke: #666666; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 10.7154 370.713749 
+L 88.0542 370.713749 
+Q 91.5696 370.713749 91.5696 366.611189 
+L 91.5696 339.523799 
+Q 91.5696 335.421239 88.0542 335.421239 
+L 10.7154 335.421239 
+Q 7.2 335.421239 7.2 339.523799 
+L 7.2 366.611189 
+Q 7.2 370.713749 10.7154 370.713749 
+z
+" clip-path="url(#p45de9d91e4)" style="fill: #e8f1fc; stroke: #666666; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 102.1158 370.713749 
+L 179.4546 370.713749 
+Q 182.97 370.713749 182.97 366.611189 
+L 182.97 339.523799 
+Q 182.97 335.421239 179.4546 335.421239 
+L 102.1158 335.421239 
+Q 98.6004 335.421239 98.6004 339.523799 
+L 98.6004 366.611189 
+Q 98.6004 370.713749 102.1158 370.713749 
+z
+" clip-path="url(#p45de9d91e4)" style="fill: #ffffff; stroke: #666666; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 7.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #191919" x="12.82464" y="19.762924" transform="rotate(-0 12.82464 19.762924)">Azonosítás (megtalálási út*)</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #191919" transform="translate(12.82464 32.897945)">kulcsszó-keresés (arXiv, OpenAlex): 9 946</text>
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #191919" transform="translate(12.82464 43.683297)">hivatkozáskövetés (2 kör): 2 245</text>
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #191919" transform="translate(12.82464 54.183297)">Awesome-listák (5): 780</text>
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #191919" transform="translate(12.82464 64.397945)">célzott hiány-keresések: 224</text>
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #191919" transform="translate(12.82464 74.897945)">Google Scholar-ellenőrzés: 3</text>
+   </g>
+   <g id="patch_11">
+    <path d="M 95.085 86.493209 
+Q 95.085 94.748178 95.085 102.108719 
+" style="fill: none; stroke: #666666; stroke-width: 0.8; stroke-linecap: round"/>
+    <path d="M 96.885 98.508719 
+L 95.085 102.108719 
+L 93.285 98.508719 
+z
+" style="fill: #666666; stroke: #666666; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 7.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #191919" x="12.82464" y="117.268234" transform="rotate(-0 12.82464 117.268234)">Egyedi rekord: 12 427</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #191919" x="12.82464" y="131.0472" transform="rotate(-0 12.82464 131.0472)">azonosító, DOI és normalizált cím szerint</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 7.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #191919" x="206.17164" y="117.568234" transform="rotate(-0 206.17164 117.568234)">Címváltozat-duplikátum: 41</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #191919" x="206.17164" y="131.429817" transform="rotate(-0 206.17164 131.429817)">kézi ellenőrzéssel eltávolítva</text>
+   </g>
+   <g id="patch_12">
+    <path d="M 184.974018 122.651565 
+Q 191.758683 122.651565 197.64892 122.651565 
+" style="fill: none; stroke: #666666; stroke-width: 0.8; stroke-linecap: round"/>
+    <path d="M 194.04892 120.851565 
+L 197.64892 122.651565 
+L 194.04892 124.451565 
+z
+" style="fill: #666666; stroke: #666666; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 95.085 142.298519 
+Q 95.085 150.553488 95.085 157.914029 
+" style="fill: none; stroke: #666666; stroke-width: 0.8; stroke-linecap: round"/>
+    <path d="M 96.885 154.314029 
+L 95.085 157.914029 
+L 93.285 154.314029 
+z
+" style="fill: #666666; stroke: #666666; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 7.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #191919" x="12.82464" y="173.373544" transform="rotate(-0 12.82464 173.373544)">Szabályalapú szűrés: 12 386</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #191919" x="12.82464" y="186.508565" transform="rotate(-0 12.82464 186.508565)">cím és absztrakt alapján, scripttel</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 7.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #191919" x="206.17164" y="173.373544" transform="rotate(-0 206.17164 173.373544)">Kizárva (script): 5 114</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #191919" transform="translate(206.17164 186.508565)">gyenge témajel: 1 850</text>
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #191919" transform="translate(206.17164 197.008565)">nincs vizuális/multimodális jel: 1 241</text>
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #191919" transform="translate(206.17164 207.508565)">nincs térbeli/fizikai/affordance jel: 909</text>
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #191919" transform="translate(206.17164 218.008565)">nincs absztrakt és címjel: 851</text>
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #191919" transform="translate(206.17164 228.508565)">se vizuális, se témajel: 221</text>
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #191919" transform="translate(206.17164 239.735127)">időablakon kívül: 42</text>
+   </g>
+   <g id="patch_14">
+    <path d="M 184.974018 178.456875 
+Q 191.758683 178.456875 197.64892 178.456875 
+" style="fill: none; stroke: #666666; stroke-width: 0.8; stroke-linecap: round"/>
+    <path d="M 194.04892 176.656875 
+L 197.64892 178.456875 
+L 194.04892 180.256875 
+z
+" style="fill: #666666; stroke: #666666; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 95.085 198.10403 
+Q 95.085 232.610941 95.085 266.223426 
+" style="fill: none; stroke: #666666; stroke-width: 0.8; stroke-linecap: round"/>
+    <path d="M 96.885 262.623426 
+L 95.085 266.223426 
+L 93.285 262.623426 
+z
+" style="fill: #666666; stroke: #666666; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 7.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #191919" x="12.82464" y="281.678854" transform="rotate(-0 12.82464 281.678854)">Absztrakt alapú szűrés: 7 272</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #191919" transform="translate(12.82464 294.663874)">nagy nyelvi modell (Claude),</text>
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #191919" transform="translate(12.82464 306.040437)">két vak mintán validálva</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 7.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #191919" x="206.17164" y="281.678854" transform="rotate(-0 206.17164 281.678854)">Kizárva (kint): 4 763</text>
+   </g>
+   <g id="patch_16">
+    <path d="M 184.974018 279.460904 
+Q 191.758683 279.460904 197.64892 279.460904 
+" style="fill: none; stroke: #666666; stroke-width: 0.8; stroke-linecap: round"/>
+    <path d="M 194.04892 277.660904 
+L 197.64892 279.460904 
+L 194.04892 281.260904 
+z
+" style="fill: #666666; stroke: #666666; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 51.1425 316.909138 
+Q 51.1425 325.164107 51.1425 332.524649 
+" style="fill: none; stroke: #666666; stroke-width: 0.8; stroke-linecap: round"/>
+    <path d="M 52.9425 328.924649 
+L 51.1425 332.524649 
+L 49.3425 328.924649 
+z
+" style="fill: #666666; stroke: #666666; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 139.0275 316.909138 
+Q 139.0275 325.164107 139.0275 332.524649 
+" style="fill: none; stroke: #666666; stroke-width: 0.8; stroke-linecap: round"/>
+    <path d="M 140.8275 328.924649 
+L 139.0275 332.524649 
+L 137.2275 328.924649 
+z
+" style="fill: #666666; stroke: #666666; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 7.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #191919" x="49.3848" y="347.984163" transform="rotate(-0 49.3848 347.984163)">Releváns (bent)</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #191919" x="49.3848" y="361.629536" transform="rotate(-0 49.3848 361.629536)">726</text>
+   </g>
+   <g id="text_16">
+    <text style="font-weight: 700; font-size: 7.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #191919" x="140.7852" y="347.984163" transform="rotate(-0 140.7852 347.984163)">Talán</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #191919" x="140.7852" y="361.629536" transform="rotate(-0 140.7852 361.629536)">1 783</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 7px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #666666" x="7.2" y="388.620335" transform="rotate(-0 7.2 388.620335)">* Egy rekordot több út is megtalálhatott, ezért a sorok összege több a rekordszámnál.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p45de9d91e4">
+   <rect x="7.2" y="7.2" width="351.54" height="410.256"/>
+  </clipPath>
+ </defs>
+</svg>

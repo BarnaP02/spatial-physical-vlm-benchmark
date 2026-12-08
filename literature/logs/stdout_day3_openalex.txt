@@ -1,0 +1,21 @@
+SB2_2609_23038_pdfoa: függő 8, feloldva 1
+[openalex] F01
+  F01 openalex p0: 100 (új 10) / össz 797
+  F01 openalex p1: 100 (új 7) / össz 797
+  F01 openalex p2: 100 (új 12) / össz 797
+  F01 openalex p3: 100 (új 15) / össz 797
+  F01 openalex p4: 100 (új 16) / össz 797
+  F01 openalex p5: 100 (új 18) / össz 797
+  F01 openalex p6: 100 (új 21) / össz 797
+  F01 openalex p7: 97 (új 26) / össz 797
+[openalex] F02
+  F02 openalex p0: 100 (új 12) / össz 271
+  F02 openalex p1: 100 (új 22) / össz 271
+  F02 openalex p2: 71 (új 18) / össz 271
+[openalex] F03
+  F03 openalex p0: 100 (új 23) / össz 184
+  F03 openalex p1: 84 (új 27) / össz 184
+[openalex] F04
+  F04 openalex p0: 67 (új 5) / össz 67
+[openalex] F05
+  F05 openalex p0: 28 (új 9) / össz 28

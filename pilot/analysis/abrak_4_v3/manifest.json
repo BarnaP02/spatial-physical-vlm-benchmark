@@ -1,0 +1,19 @@
+{
+  "script": "abrak_4_v3.py",
+  "script_sha256": "143ecdd708991e8dc5c5808a73f9077b473d2541f8087934fa34674e6081dbef",
+  "figures": {
+    "abra_4_1": {
+      "inputs": {
+        "images/v3/A3-b1-02.png": "9532b8bfe190cea8eafeeb1bf406fc60a3b98f407b5778a619288f8d1fee62b2",
+        "images/v3/A3-b1-25.png": "ed441f28e53248815ee8ec922dea413e243a4191a6c5eb9ef1d1ba304db99eb9",
+        "images/v3/A3-b1-03.png": "3d241439b84e8d6046f90344656b1826db631479aa7ca8232404ff8bf2765e15"
+      },
+      "labels": [
+        "könnyű",
+        "nehéz (becsapós)",
+        "elágazó"
+      ],
+      "output_sha256": "66857e52e252cde1a3b207f4afce1b4590609d94e90ec913772aaed30ef55898"
+    }
+  }
+}

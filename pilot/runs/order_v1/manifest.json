@@ -1,0 +1,59 @@
+{
+  "ps_seed": 1,
+  "order_seed": 1,
+  "inputs": {
+    "items.jsonl": "38cde6abfb418bfd23fea4a24591cce45b8a166665d9c74792e9276173a19129",
+    "scenes.jsonl": "27c013e8f5714aa8e6798c784aa786858007ce71257c19c2f6475be126b2b264",
+    "questions_v2.json": "750b2edacb2c57c6bef69c34f0b54b5633c8db0f6750923d4e34c13eff662be2"
+  },
+  "type_order": {
+    "pc": [
+      "A-PC-cube",
+      "A-PC-figure",
+      "B-PC-2",
+      "B-PC-1"
+    ],
+    "main": [
+      "A-S",
+      "A-P",
+      "A-P-o",
+      "A-K",
+      "B-S",
+      "B-P",
+      "B-K"
+    ],
+    "ps": [
+      "A-S",
+      "A-P",
+      "A-K",
+      "B-S",
+      "B-P",
+      "B-K"
+    ]
+  },
+  "counts": {
+    "pc": {
+      "A-PC-cube": 40,
+      "A-PC-figure": 40,
+      "B-PC-2": 40,
+      "B-PC-1": 10
+    },
+    "main": {
+      "A-S/main": 40,
+      "A-P/main": 40,
+      "A-P-o/main": 40,
+      "B-S/main": 40,
+      "B-P/main": 40,
+      "A-K/main": 20,
+      "B-K/main": 20,
+      "A-S/alt": 4,
+      "A-P/alt": 4,
+      "B-S/alt": 4,
+      "B-P/alt": 4,
+      "A-K/alt": 2,
+      "B-K/alt": 2
+    },
+    "probe": 20
+  },
+  "plan": "docs/PILOT_01_impl_plan_v1.md, 4.2, 4.3, 4.5"
+}

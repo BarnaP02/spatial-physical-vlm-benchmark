@@ -1,0 +1,4 @@
+model,type,variant,n_items,n_calls,accuracy,k,ci_low,ci_high,unparsable,answer_dist
+minicpm-v4.5:8b,A-PC-figure,alt,40,1200,0.3358,-0.3283,0.2175,0.4625,0,away 0.904; toward 0.096
+minicpm-v4.5:8b,B-PC-2,alt,40,1200,0.6758,0.3517,0.55,0.7925,0,1 0.306; 2 0.694
+ornith-1.5:9b,A-PC-figure,alt,40,1200,0.655,0.31,0.5983,0.71,0,away 0.378; toward 0.622

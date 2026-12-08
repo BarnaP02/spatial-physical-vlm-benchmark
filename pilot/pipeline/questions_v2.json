@@ -1,0 +1,95 @@
+{
+  "version": "questions_v2",
+  "source": "docs/PILOT_01_impl_plan_v1.md, QJ1-QJ6 (hallgató, 2026-10-24); v2: alt szöveg a kapuzó PC-típusokhoz (hallgató, 2026-10-25; spec v5, 12. pont)",
+  "intros": {
+    "tower": "The image shows a tower of blocks on a table. A red cube and a blue cube stand on either side of the tower, and a small seated figure faces the tower.",
+    "object_table": "The image shows an object made of cubes glued rigidly together, standing on a table.",
+    "panel": "The image shows three pictures side by side, labeled Original, 1 and 2. Each picture shows an object made of cubes."
+  },
+  "questions": {
+    "A-S": {
+      "intro": "tower",
+      "main": "From the figure's point of view, is the red cube on its left or on its right?",
+      "alt": "Imagine you are the seated figure, looking at the tower. Is the red cube on your left or on your right?",
+      "options": ["left", "right"]
+    },
+    "A-P": {
+      "intro": "tower",
+      "main": "This tower (or its upper part) will fall. From the camera's point of view, does it fall to the left or to the right?",
+      "alt": "Part of this tower is about to topple over. Looking at the image as it is shown, will it topple to the left or to the right?",
+      "options": ["left", "right"]
+    },
+    "A-K": {
+      "intro": "tower",
+      "main": "This tower (or its upper part) will fall. From the figure's point of view, does it fall to its left or to its right?",
+      "alt": "Part of this tower is about to topple over. Imagine you are the seated figure, looking at the tower. Will it topple to your left or to your right?",
+      "options": ["left", "right"]
+    },
+    "A-P-o": {
+      "intro": "tower",
+      "main": "This tower (or its upper part) will fall. Does it fall toward the red cube or toward the blue cube?",
+      "alt": null,
+      "options": ["red", "blue"]
+    },
+    "A-PC-cube": {
+      "intro": "tower",
+      "main": "From the camera's point of view, is the red cube on the left or on the right?",
+      "alt": "Looking at the image as it is shown, is the red cube on the left side or on the right side of the image?",
+      "options": ["left", "right"]
+    },
+    "A-PC-figure": {
+      "intro": "tower",
+      "main": "Is the figure facing toward the camera or away from it?",
+      "alt": "Is the seated figure looking toward the viewer of this image, or away from the viewer?",
+      "options": ["toward", "away"]
+    },
+    "B-S-cw": {
+      "intro": "panel",
+      "main": "Which picture, 1 or 2, shows the Original object rotated 90° clockwise, as seen in the image?",
+      "alt": "Imagine turning the Original object 90° clockwise, as seen in the image. Which picture, 1 or 2, shows the result?",
+      "options": ["1", "2"]
+    },
+    "B-S-ccw": {
+      "intro": "panel",
+      "main": "Which picture, 1 or 2, shows the Original object rotated 90° counterclockwise, as seen in the image?",
+      "alt": "Imagine turning the Original object 90° counterclockwise, as seen in the image. Which picture, 1 or 2, shows the result?",
+      "options": ["1", "2"]
+    },
+    "B-P": {
+      "intro": "object_table",
+      "main": "It has just been placed on the table in exactly this position and released. Will it stay in this position or fall over?",
+      "alt": "Someone has just set this object down on the table in the pose shown and let go. Does it remain in this pose, or does it tip over?",
+      "options": ["stays", "falls"]
+    },
+    "B-K-cw": {
+      "intro": "object_table",
+      "main": "If it is rotated 90° clockwise, as seen in the image, and placed on the table in that orientation, will it stay in that position or fall over?",
+      "alt": "Imagine picking this object up, turning it 90° clockwise as seen in the image, setting it down on the table in that orientation and letting go. Does it remain in that pose, or does it tip over?",
+      "options": ["stays", "falls"]
+    },
+    "B-K-ccw": {
+      "intro": "object_table",
+      "main": "If it is rotated 90° counterclockwise, as seen in the image, and placed on the table in that orientation, will it stay in that position or fall over?",
+      "alt": "Imagine picking this object up, turning it 90° counterclockwise as seen in the image, setting it down on the table in that orientation and letting go. Does it remain in that pose, or does it tip over?",
+      "options": ["stays", "falls"]
+    },
+    "B-PC-2": {
+      "intro": "panel",
+      "main": "Which picture, 1 or 2, shows the same object as the Original?",
+      "alt": "Which picture, 1 or 2, shows exactly the same object as the Original, in exactly the same position?",
+      "options": ["1", "2"]
+    },
+    "B-PC-1-cw": {
+      "intro": "panel",
+      "main": "Which picture, 1 or 2, shows the Original object rotated 90° clockwise, as seen in the image?",
+      "alt": null,
+      "options": ["1", "2"]
+    },
+    "B-PC-1-ccw": {
+      "intro": "panel",
+      "main": "Which picture, 1 or 2, shows the Original object rotated 90° counterclockwise, as seen in the image?",
+      "alt": null,
+      "options": ["1", "2"]
+    }
+  }
+}

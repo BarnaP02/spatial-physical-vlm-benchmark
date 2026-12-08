@@ -1,0 +1,30 @@
+{
+  "alt_seed": 3,
+  "order_seed": 3,
+  "script_sha256": "8319c0c68cee9561ea1f4c1d78a5aff5260ec5150eac8ee1bb4ec6759b8dfeea",
+  "inputs": {
+    "a_items": "760327c6f3c7d329fe8c047f5fa898799e397ea171eb4efb3bd20bd86c89bf13",
+    "b_items": "38cde6abfb418bfd23fea4a24591cce45b8a166665d9c74792e9276173a19129",
+    "a_questions": "78406f98a74eead95f6e01289d609d7d479f90c211f965df3a3e2eedfe410fa2",
+    "b_questions": "750b2edacb2c57c6bef69c34f0b54b5633c8db0f6750923d4e34c13eff662be2",
+    "ps_v1": "b289da4a829dcafab5f396de68b9a377114774c91010f810342119437cfd8da3"
+  },
+  "counts": {
+    "pc_v3": 144,
+    "pc_alt_v3": 144,
+    "main_v3": 312,
+    "trap_v3": 132,
+    "b_pc_v3": 50,
+    "b_pc_alt_v3": 40,
+    "b_main_v3": 110
+  },
+  "files": {
+    "run_order_pc_v3.jsonl": "857f27efae22bca279fa69ae59bc1ba516ceb3b5140289f7123a1acde62d25d7",
+    "run_order_pc_alt_v3.jsonl": "00ddfb2d8d1f728caa8d575121ff51cb4508efa5557e6b1a308d0ca1dd770da3",
+    "run_order_main_v3.jsonl": "8dd6c9b416d6b6044300466b99905d4e299d59983c1e81e606ce64eec79b9d94",
+    "run_order_trap_v3.jsonl": "8812b42fb7adc732277398f63af8a65961a133a853b06833d6c7c91d1220dfc4",
+    "run_order_b_pc_v3.jsonl": "310a44b6c1a46e838849dab3ceecf0fd12a9fc2b919389295acc9bf287c988ee",
+    "run_order_b_pc_alt_v3.jsonl": "a5b0db9d7d59df94f6c006fed7f04f398d8aaa0b1f9981cfdb054e447bfe1413",
+    "run_order_b_main_v3.jsonl": "3f0bdb058f4a452a2a079b195fea7d3dc6a751a0d64fe438c9bbfd0441a3c3ce"
+  }
+}

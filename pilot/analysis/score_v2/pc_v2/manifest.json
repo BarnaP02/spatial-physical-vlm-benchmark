@@ -1,0 +1,27 @@
+{
+  "phase": "pc_v2",
+  "boot_n": 10000,
+  "boot_seed": 1,
+  "prereg_sha256": "da6d24f115697dd3ed6fa33e9f391942ccf5544bf143d10af9f152d99aa8fcd1",
+  "score_py_sha256": "61c75f5c307af7a933d77a764aa9d8724a4fffc2d579597dcae5f76ba980d783",
+  "items_sha256": "38cde6abfb418bfd23fea4a24591cce45b8a166665d9c74792e9276173a19129",
+  "questions_sha256": "750b2edacb2c57c6bef69c34f0b54b5633c8db0f6750923d4e34c13eff662be2",
+  "raw": {
+    "claude-opus-5-5": {
+      "jsonl": "839ab7257cf95aee3d7e20cbf6e0317c921d6a1c9843947e4370e478e79b2489",
+      "meta": "068f9bb6f7234d8a3df67f0ff8713bd130c29636324e7ffb1d0c54d0dada4a68"
+    },
+    "minicpm-v4.5:8b": {
+      "jsonl": "e659db0f5b24f6aafc3b84fd21d3e84f98e78e80d3258282b473951197098a3c",
+      "meta": "87bba2e6fba41705e305235bb8af92b425ed150f7ad3a397048766a134d82859"
+    },
+    "ornith-1.5:9b": {
+      "jsonl": "a5afabaaf471440fe9754981ebb54a7c4dc39e2545fdc1e69dcc19b1f4d083c1",
+      "meta": "56a982b68d4b247e5b3e81ac55d9c51bf9e18c10e32ab8ccb9c05ae789152d5a"
+    },
+    "qwen3.8:27b": {
+      "jsonl": "750507f905ef57e72b1dfe913511a677927c6665fe730bb279d60c6295457117",
+      "meta": "aac7756832ac00639bb8d9792aecdac15faeaa31eefea3c270011773314e962d"
+    }
+  }
+}

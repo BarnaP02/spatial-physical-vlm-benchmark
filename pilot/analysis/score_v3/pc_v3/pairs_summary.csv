@@ -1,0 +1,9 @@
+model,type,expect,level,role,n_pairs,both_correct,both_correct_lo,both_correct_hi,relation_ok,relation_ok_lo,relation_ok_hi,stuck,stuck_lo,stuck_hi
+muse-glimmer:30b low,A-PC-cube,same,easy,kontroll,12,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0,0.0
+muse-glimmer:30b low,A-PC-cube,same,hard,kontroll,12,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0,0.0
+muse-glimmer:30b low,A-PC-cube,same,l3,kontroll,12,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0,0.0
+muse-glimmer:30b low,A-PC-cube,same,összevont,kontroll,36,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0,0.0
+muse-glimmer:30b low,A-PC-figure,flip,easy,fő,12,0.8889,0.75,1.0,0.8889,0.75,1.0,0.1667,0.0417,0.3333
+muse-glimmer:30b low,A-PC-figure,flip,hard,fő,12,0.8704,0.7593,0.9722,0.8796,0.7778,0.9722,0.125,0.0417,0.25
+muse-glimmer:30b low,A-PC-figure,flip,l3,fő,12,0.7222,0.5556,0.8889,0.7222,0.5556,0.8889,0.25,0.125,0.4166
+muse-glimmer:30b low,A-PC-figure,flip,összevont,fő,36,0.8272,0.7407,0.9012,0.8303,0.7469,0.9074,0.1805,0.0972,0.2778

@@ -1,0 +1,16 @@
+_env/env_20261109T103547Z.json
+_env/setup_console_20261109T103239Z.log
+_env/setup_ollama_20261109T103252Z.log
+_logs/launch_console_20261109T103947Z.log
+_logs/calib_r2/C7/ollama_20261109T103947Z.log
+_vram/calib_r2_C7_20261109T103951Z.csv
+_logs/calib_r2/C7/ornith-1.5_35b_shard-1-of-1_20261109T104058Z.log
+calib_r2/C7/ornith-1.5_35b__think-true.jsonl
+calib_r2/C7/ornith-1.5_35b__think-true.meta.json
+_env/launch_C7_20261109T105354Z.json
+_logs/calib_r2/C8/ollama_20261109T105354Z.log
+_logs/calib_r2/C8/muse-glimmer_30b_shard-1-of-1_20261109T105410Z.log
+_vram/calib_r2_C8_20261109T105358Z.csv
+calib_r2/C8/muse-glimmer_30b__think-low.jsonl
+calib_r2/C8/muse-glimmer_30b__think-low.meta.json
+_env/launch_C8_20261109T110018Z.json

@@ -1,0 +1,18 @@
+{
+  "stage1": "../gen/v3_b1/stage1",
+  "sim": "../gen/v3_b1/sim",
+  "onset_angle": 5.0,
+  "frictions": [
+    0.4,
+    0.5,
+    0.6
+  ],
+  "script_sha256": "e6950c6f05ffe6205a62ae99123b08ce255b7fe2438752b2160176211643becb",
+  "sim_results_sha256": "082289c3cb708578d621ca17b127e977e828694fe3c28e2a84a96477f6afc875",
+  "candidates_sha256": "627838344018bbb11b684a4b54f91d22f9dd2efc6164dc4f8cada80c62251876",
+  "files": {
+    "scenes.jsonl": "17c36e8c249ca4cd48885bcf766d2f8a046f6184e770d98838012ccd7a133a2b",
+    "physics.jsonl": "dc0fc3e985dfb2b0546562678c1292cb60198cafa7bc28e0c626ded366a88286",
+    "select_report.json": "99cef1fc5d7c7a0a69cbbdb4df54134bbf06eac6d156128226a199d06f05d01b"
+  }
+}

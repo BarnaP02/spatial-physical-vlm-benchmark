@@ -1,0 +1,29 @@
+model,type,variant,difficulty,row,n_items,n_calls,accuracy,k,ci_low,ci_high,majority,consistency,unparsable,truncated,timed_out,answer_dist
+muse-glimmer:30b low,A-K,alt,easy,szint,2,20,0.75,0.5,0.5,1.0,1.0,0.5,0,0,0,left 0.550; right 0.450
+muse-glimmer:30b low,A-K,alt,hard,szint,2,20,0.4,-0.2,0.1,0.7,0.25,0.0,0,0,0,left 0.600; right 0.400
+muse-glimmer:30b low,A-K,alt,l3,szint,2,20,0.85,0.7,0.6,1.0,1.0,1.0,0,0,0,left 0.550; right 0.450
+muse-glimmer:30b low,A-K,alt,összevont,tájékoztató,6,60,0.6667,0.3333,0.4333,0.8833,0.75,0.5,0,0,0,left 0.567; right 0.433
+muse-glimmer:30b low,A-K,main,easy,szint,24,240,0.7625,0.525,0.6417,0.8708,0.8333,0.5833,0,0,0,left 0.504; right 0.496
+muse-glimmer:30b low,A-K,main,hard,szint,24,240,0.6625,0.325,0.5458,0.7708,0.7292,0.3333,0,0,0,left 0.554; right 0.446
+muse-glimmer:30b low,A-K,main,l3,szint,24,240,0.65,0.3,0.5167,0.775,0.7292,0.4583,0,0,0,left 0.442; right 0.558
+muse-glimmer:30b low,A-K,main,összevont,tájékoztató,72,720,0.6917,0.3833,0.6208,0.7583,0.7639,0.4583,0,0,0,left 0.500; right 0.500
+muse-glimmer:30b low,A-P,alt,easy,szint,3,30,1.0,1.0,1.0,1.0,1.0,1.0,0,0,0,left 0.667; right 0.333
+muse-glimmer:30b low,A-P,alt,hard,szint,3,30,0.5667,0.1333,0.3,0.8,0.8333,0.0,0,0,0,left 0.500; right 0.500
+muse-glimmer:30b low,A-P,alt,l3,szint,3,30,0.6667,0.3333,0.0,1.0,0.6667,1.0,0,0,0,left 1.000
+muse-glimmer:30b low,A-P,alt,összevont,tájékoztató,9,90,0.7444,0.4889,0.4889,0.9556,0.8333,0.6667,0,0,0,left 0.722; right 0.278
+muse-glimmer:30b low,A-P,main,easy,szint,24,240,1.0,1.0,1.0,1.0,1.0,1.0,0,0,0,left 0.500; right 0.500
+muse-glimmer:30b low,A-P,main,hard,szint,24,240,0.7,0.4,0.5583,0.825,0.6458,0.5,0,0,0,left 0.433; right 0.567
+muse-glimmer:30b low,A-P,main,l3,szint,24,240,0.775,0.55,0.6167,0.9125,0.75,0.875,0,0,0,left 0.600; right 0.400
+muse-glimmer:30b low,A-P,main,összevont,tájékoztató,72,720,0.825,0.65,0.7486,0.8917,0.7986,0.7917,0,0,0,left 0.511; right 0.489
+muse-glimmer:30b low,A-P-o,main,easy,szint,24,240,0.9958,0.9917,0.975,1.0,1.0,1.0,0,0,0,blue 0.496; red 0.504
+muse-glimmer:30b low,A-P-o,main,hard,szint,24,240,0.6958,0.3917,0.55,0.825,0.6667,0.5833,0,0,0,blue 0.429; red 0.571
+muse-glimmer:30b low,A-P-o,main,l3,szint,24,240,0.8417,0.6833,0.7,0.95,0.8542,0.9583,0,0,0,blue 0.367; red 0.633
+muse-glimmer:30b low,A-P-o,main,összevont,tájékoztató,72,720,0.8444,0.6889,0.7708,0.9097,0.8403,0.8472,0,0,0,blue 0.431; red 0.569
+muse-glimmer:30b low,A-S,alt,easy,szint,3,30,1.0,1.0,1.0,1.0,1.0,1.0,0,0,0,left 0.333; right 0.667
+muse-glimmer:30b low,A-S,alt,hard,szint,3,30,0.9333,0.8667,0.8,1.0,1.0,1.0,0,0,0,left 0.400; right 0.600
+muse-glimmer:30b low,A-S,alt,l3,szint,3,30,0.9333,0.8667,0.8,1.0,1.0,1.0,0,0,0,left 0.333; right 0.667
+muse-glimmer:30b low,A-S,alt,összevont,tájékoztató,9,90,0.9556,0.9111,0.8778,1.0,1.0,1.0,0,0,0,left 0.356; right 0.644
+muse-glimmer:30b low,A-S,main,easy,szint,24,240,0.9,0.8,0.8125,0.9667,0.9583,0.875,0,0,0,left 0.542; right 0.458
+muse-glimmer:30b low,A-S,main,hard,szint,24,240,0.9375,0.875,0.8833,0.9792,1.0,0.9583,0,0,0,left 0.504; right 0.496
+muse-glimmer:30b low,A-S,main,l3,szint,24,240,0.9292,0.8583,0.8583,0.9792,0.9792,0.9167,0,0,0,left 0.554; right 0.446
+muse-glimmer:30b low,A-S,main,összevont,tájékoztató,72,720,0.9222,0.8444,0.8806,0.9569,0.9792,0.9167,0,0,0,left 0.533; right 0.467

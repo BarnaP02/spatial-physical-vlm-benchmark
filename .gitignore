@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+*.pdf
+pilot/cloud/out/rental_*.json
+literature/raw/

@@ -1,0 +1,16 @@
+{
+  "phase": "main_v3",
+  "boot_n": 10000,
+  "boot_seed": 1,
+  "sim_friction": "0.5",
+  "score_v3_sha256": "6f4f95d45be2d1a5c4377c6361207ad5f2129b43762bddc078996cf9a505c298",
+  "score_py_sha256": "b79bcc46e13c71fe7057bf19364a275c511e81f16e1c93dd73296937fecb2d8b",
+  "items_sha256": "760327c6f3c7d329fe8c047f5fa898799e397ea171eb4efb3bd20bd86c89bf13",
+  "questions_sha256": "78406f98a74eead95f6e01289d609d7d479f90c211f965df3a3e2eedfe410fa2",
+  "raw": {
+    "muse-glimmer:30b low": {
+      "jsonl": "7e475c9fd3623115d95d4b3120b8e167c44ccd2a7a07e57f6dc48e08c7ba3083",
+      "meta": "139ce63dc2e003290c02d15d16ace3fbecc0b567adc0dbaf2a6b8b209e48a2b6"
+    }
+  }
+}

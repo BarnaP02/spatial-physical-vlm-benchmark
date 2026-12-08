@@ -1,0 +1,15 @@
+{
+ "script": "pipeline/stats_v3.py",
+ "boot_n": 10000,
+ "boot_seed": 1,
+ "inputs": {
+  "analysis/score_v3/main_v3/calls.csv": "6f94f34143c2ee847c0484e155e085277008fcfd3b746156aa0ed4bac2109928",
+  "analysis/score_v3/b_main_v3/calls.csv": "68d13c273ade68054e99922035c75ed1ab532e07ae9d732b82edc65383466a98",
+  "analysis/score_v3/b_pc_v3/calls.csv": "df8b03717637ee8dc4af08b1537caf515beba366b921887fe435bdfd28e78b1b",
+  "analysis/score_v3/trap_v3/calls.csv": "68d93fa0756418b51362f05a7212957440f2ef5105e52f071cf387ae5eb1e151",
+  "analysis/score_v3/main_r2/calls.csv": "7ca9cbdd1baa8bda1a8ecf26d77b76727ab87ad6872c452fe90caed28aa240c7",
+  "analysis/score_v2/main/calls.csv": "e79a79c65a4806c48b71044ee6ccfc0a4a3ee34ac96241b9d4aa724f6a4dd347",
+  "runs/think_probe/qwen3.8_27b__think-low.jsonl": "e0a1985c24ae3f0ecd7073639d802622149ac08df60a63e8fb3021faf1225904",
+  "runs/main/qwen3.8_27b.jsonl": "abd189fd1e05c9860442b6b137c042f5e69704088984f27d241cd52f1e40beeb"
+ }
+}

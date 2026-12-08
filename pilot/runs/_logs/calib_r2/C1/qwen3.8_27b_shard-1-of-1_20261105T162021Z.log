@@ -1,0 +1,32 @@
+qwen3.8:27b / calib_r2 / C1: 30 hívás hátra (0 kész)
+[1/30] 1 A01-S main r1: 57.948 s
+[2/30] 1 A01-S main r2: 6.452 s
+[3/30] 1 A01-S main r3: 6.866 s
+[4/30] 2 A08-S main r1: 7.696 s
+[5/30] 2 A08-S main r2: 3.001 s
+[6/30] 2 A08-S main r3: 5.214 s
+[7/30] 3 A01-P main r1: 8.06 s
+[8/30] 3 A01-P main r2: 4.183 s
+[9/30] 3 A01-P main r3: 5.206 s
+[10/30] 4 A03-P main r1: 8.364 s
+[11/30] 4 A03-P main r2: 5.76 s
+[12/30] 4 A03-P main r3: 5.176 s
+[13/30] 5 A01-K main r1: 12.489 s
+[14/30] 5 A01-K main r2: 6.189 s
+[15/30] 5 A01-K main r3: 6.759 s
+[16/30] 6 B01-S main r1: 16.488 s
+[17/30] 6 B01-S main r2: 15.988 s
+[18/30] 6 B01-S main r3: 18.508 s
+[19/30] 7 B02-S main r1: 30.467 s
+[20/30] 7 B02-S main r2: 30.982 s
+[21/30] 7 B02-S main r3: 19.857 s
+[22/30] 8 B01-P main r1: 25.554 s
+[23/30] 8 B01-P main r2: 16.232 s
+[24/30] 8 B01-P main r3: 25.341 s
+[25/30] 9 B02-P main r1: 16.859 s
+[26/30] 9 B02-P main r2: 31.673 s
+[27/30] 9 B02-P main r3: 17.358 s
+[28/30] 10 B01-K main r1: 28.756 s
+[29/30] 10 B01-K main r2: 44.083 s
+[30/30] 10 B01-K main r3: 38.829 s
+Megállt: kész; 30 új sor.

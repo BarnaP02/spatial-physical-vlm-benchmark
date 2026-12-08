@@ -1,0 +1,8 @@
+model,type,variant,difficulty,row,n_items,n_calls,accuracy,k,ci_low,ci_high,majority,consistency,unparsable,truncated,timed_out,answer_dist
+muse-glimmer:30b low,A-K-trap,alt,easy,szint,6,120,0.525,0.05,0.2,0.8417,0.5,1.0,0,0,0,left 0.625; right 0.375
+muse-glimmer:30b low,A-K-trap,main,easy,szint,24,480,0.5458,0.0917,0.4021,0.6875,0.5625,0.5833,0,0,0,left 0.492; right 0.508
+muse-glimmer:30b low,A-P-o-trap,main,easy,szint,24,480,0.9896,0.9792,0.9688,1.0,1.0,1.0,0,0,0,blue 0.498; red 0.502
+muse-glimmer:30b low,A-P-trap,main,easy,szint,24,480,0.9917,0.9833,0.975,1.0,1.0,1.0,0,0,0,left 0.496; right 0.504
+muse-glimmer:30b low,A-PC-facing,main,easy,szint,24,480,0.4646,-0.0708,0.3271,0.6042,0.375,0.5417,0,0,0,away 0.315; toward 0.685
+muse-glimmer:30b low,A-S-trap,alt,easy,szint,6,120,0.55,0.1,0.2167,0.8583,0.5,1.0,0,0,0,left 0.367; right 0.633
+muse-glimmer:30b low,A-S-trap,main,easy,szint,24,480,0.525,0.05,0.3479,0.7,0.5,1.0,0,0,0,left 0.642; right 0.358

@@ -1,0 +1,265 @@
+{
+  "created": "2026-11-05T17:34:08+00:00",
+  "plan": "docs/PILOT_02_calib_plan_v1.md, 4. és 9. pont (E1–E8)",
+  "gpu": "NVIDIA A100-SXM4-40GB, 580.105.08, 40960 MiB",
+  "price_cents_per_hour": 199,
+  "configs": {
+    "C1": {
+      "model": "qwen3.8:27b",
+      "parallel_setting": 1,
+      "calls": 30,
+      "wall_s": 526.6,
+      "calls_per_hour": 205.1,
+      "warm_up_s": {
+        "qwen3.8:27b": 58.4
+      },
+      "launch_summaries": 1,
+      "duration_median_s": 16.1,
+      "duration_max_s": 57.948,
+      "first_call_s": 57.948,
+      "eval_median": 864.5,
+      "eval_max": 2647,
+      "prompt_max": 1059,
+      "prompt_plus_eval_max": 3590,
+      "num_predict": 6000,
+      "num_ctx": 16384,
+      "truncated": 0,
+      "empty_content": 0,
+      "errors": 0,
+      "timeouts": 0,
+      "retried": 0,
+      "vram_peak_mib": 19417,
+      "n_seq_max": 1,
+      "not_supported": false
+    },
+    "C1r": {
+      "model": "qwen3.8:27b",
+      "parallel_setting": 1,
+      "calls": 10,
+      "wall_s": 162.0,
+      "calls_per_hour": 222.2,
+      "warm_up_s": {
+        "qwen3.8:27b": 7.2
+      },
+      "launch_summaries": 1,
+      "duration_median_s": 14.6,
+      "duration_max_s": 30.421,
+      "first_call_s": 6.573,
+      "eval_median": 864.5,
+      "eval_max": 1963,
+      "prompt_max": 1059,
+      "prompt_plus_eval_max": 3022,
+      "num_predict": 6000,
+      "num_ctx": 16384,
+      "truncated": 0,
+      "empty_content": 0,
+      "errors": 0,
+      "timeouts": 0,
+      "retried": 0,
+      "vram_peak_mib": 19423,
+      "n_seq_max": 1,
+      "not_supported": false
+    },
+    "C2": {
+      "model": "qwen3.8:27b",
+      "parallel_setting": 2,
+      "calls": 30,
+      "wall_s": 482.5,
+      "calls_per_hour": 223.8,
+      "warm_up_s": {
+        "qwen3.8:27b": 7.2
+      },
+      "launch_summaries": 1,
+      "duration_median_s": 24.7,
+      "duration_max_s": 82.69,
+      "first_call_s": 13.073,
+      "eval_median": 864.5,
+      "eval_max": 2647,
+      "prompt_max": 1059,
+      "prompt_plus_eval_max": 3590,
+      "num_predict": 6000,
+      "num_ctx": 16384,
+      "truncated": 0,
+      "empty_content": 0,
+      "errors": 0,
+      "timeouts": 0,
+      "retried": 0,
+      "vram_peak_mib": 19417,
+      "n_seq_max": 1,
+      "not_supported": true
+    },
+    "C3": {
+      "model": "qwen3.8:27b",
+      "parallel_setting": 4,
+      "calls": 30,
+      "wall_s": 464.2,
+      "calls_per_hour": 232.7,
+      "warm_up_s": {
+        "qwen3.8:27b": 7.0
+      },
+      "launch_summaries": 1,
+      "duration_median_s": 43.2,
+      "duration_max_s": 100.515,
+      "first_call_s": 21.369,
+      "eval_median": 873.5,
+      "eval_max": 3544,
+      "prompt_max": 1059,
+      "prompt_plus_eval_max": 4487,
+      "num_predict": 6000,
+      "num_ctx": 16384,
+      "truncated": 0,
+      "empty_content": 0,
+      "errors": 0,
+      "timeouts": 0,
+      "retried": 0,
+      "vram_peak_mib": 19423,
+      "n_seq_max": 1,
+      "not_supported": true
+    },
+    "C4": {
+      "model": "ornith-1.5:9b",
+      "parallel_setting": 1,
+      "calls": 30,
+      "wall_s": 822.9,
+      "calls_per_hour": 131.2,
+      "warm_up_s": {
+        "ornith-1.5:9b": 11.0
+      },
+      "launch_summaries": 1,
+      "duration_median_s": 23.7,
+      "duration_max_s": 48.718,
+      "first_call_s": 23.185,
+      "eval_median": 2887.0,
+      "eval_max": 6000,
+      "prompt_max": 1033,
+      "prompt_plus_eval_max": 7033,
+      "num_predict": 6000,
+      "num_ctx": 16384,
+      "truncated": 12,
+      "empty_content": 12,
+      "errors": 0,
+      "timeouts": 0,
+      "retried": 0,
+      "vram_peak_mib": 7285,
+      "n_seq_max": 1,
+      "not_supported": false
+    },
+    "C5": {
+      "model": "ornith-1.5:9b",
+      "parallel_setting": 4,
+      "calls": 30,
+      "wall_s": 809.1,
+      "calls_per_hour": 133.5,
+      "warm_up_s": {
+        "ornith-1.5:9b": 3.9
+      },
+      "launch_summaries": 1,
+      "duration_median_s": 113.2,
+      "duration_max_s": 195.972,
+      "first_call_s": 5.866,
+      "eval_median": 2887.0,
+      "eval_max": 6000,
+      "prompt_max": 1033,
+      "prompt_plus_eval_max": 7033,
+      "num_predict": 6000,
+      "num_ctx": 16384,
+      "truncated": 12,
+      "empty_content": 12,
+      "errors": 0,
+      "timeouts": 0,
+      "retried": 0,
+      "vram_peak_mib": 7289,
+      "n_seq_max": 1,
+      "not_supported": true
+    }
+  },
+  "output_comparison": {
+    "C1r~C1": {
+      "pairs": 10,
+      "content_equal": 10,
+      "thinking_equal": 10
+    },
+    "C2~C1": {
+      "pairs": 30,
+      "content_equal": 28,
+      "thinking_equal": 28
+    },
+    "C3~C1": {
+      "pairs": 30,
+      "content_equal": 18,
+      "thinking_equal": 18
+    },
+    "C5~C4": {
+      "pairs": 30,
+      "content_equal": 30,
+      "thinking_equal": 30
+    }
+  },
+  "rules": {
+    "qwen3.8:27b": {
+      "num_ctx": 8192,
+      "num_ctx_need": 7059,
+      "parallel_rule_choice": "C3",
+      "vram_limit_mib": 36864,
+      "serial_despite_setting": [
+        "C2",
+        "C3"
+      ],
+      "timeout_s": 600,
+      "timeout_basis": {
+        "configs": [
+          "C1",
+          "C1r"
+        ],
+        "longest_call_s": 57.948
+      },
+      "cost_usd": {
+        "C3": 100.06,
+        "C1": 113.52
+      },
+      "hours": {
+        "C3": 50.3,
+        "C1": 57.0
+      }
+    },
+    "ornith-1.5:9b": {
+      "num_ctx": 8192,
+      "num_ctx_need": 7033,
+      "parallel_rule_choice": "C5",
+      "vram_limit_mib": 36864,
+      "serial_despite_setting": [
+        "C5"
+      ],
+      "timeout_s": 600,
+      "timeout_basis": {
+        "configs": [
+          "C4"
+        ],
+        "longest_call_s": 48.718
+      },
+      "cost_usd": {
+        "C4": 177.46,
+        "C5": 174.4
+      },
+      "hours": {
+        "C4": 89.2,
+        "C5": 87.6
+      }
+    }
+  },
+  "inputs_sha256": {
+    "runs/calib_r2/C1/qwen3.8_27b__think-low.jsonl": "a21f86d2f374bc51d8ae8047d0a7ee1ce2dc875d3301f369eda74edf24c3c1e3",
+    "runs/calib_r2/C1r/qwen3.8_27b__think-low.jsonl": "df7b2eaa7f64034768fbd1c9a311a98f2f3c83e19a9cb8131033c8a520f86044",
+    "runs/calib_r2/C2/qwen3.8_27b__think-low__shard-1-of-2.jsonl": "8e26d4e813a057710436c781ea6c30a10a5fbf666aa4afefbf0b3c689ab7df6c",
+    "runs/calib_r2/C2/qwen3.8_27b__think-low__shard-2-of-2.jsonl": "a1f70b8fd0fa6e3c04e4fd3abbcfd8976253ce35c9ad84dd42b158989a0a4667",
+    "runs/calib_r2/C3/qwen3.8_27b__think-low__shard-1-of-4.jsonl": "4f3d2502d63256d4c3c1141285518eda9085f40ab2d8080ea06087c3afffcb3f",
+    "runs/calib_r2/C3/qwen3.8_27b__think-low__shard-2-of-4.jsonl": "a83cb4b83bfa05a70646a51ccf0ba89ea24c937ca93c0579bce04b155e2fea67",
+    "runs/calib_r2/C3/qwen3.8_27b__think-low__shard-3-of-4.jsonl": "535d6d22a793e6b7a0488154291116cc58af3273241b4e7895a5d73d614ff38b",
+    "runs/calib_r2/C3/qwen3.8_27b__think-low__shard-4-of-4.jsonl": "17e87f230c02ee5df1965fed68121d287d36f1e2ee940469f328f73abedafd42",
+    "runs/calib_r2/C4/ornith-1.5_9b__think-true.jsonl": "a8db316446d0b56fe26bf329d354fafba62dbbf39308d07fadee83da5615ef2a",
+    "runs/calib_r2/C5/ornith-1.5_9b__think-true__shard-1-of-4.jsonl": "9c9c2848e8923548e8fd86bcfffa157c9a2ea80106b6de783f9fa3df9f2ce96e",
+    "runs/calib_r2/C5/ornith-1.5_9b__think-true__shard-2-of-4.jsonl": "4a5b3eae238ab63acfaf24479ddf322acfc82905a09dd6f3ddbd9a67b4490a31",
+    "runs/calib_r2/C5/ornith-1.5_9b__think-true__shard-3-of-4.jsonl": "3588fcd852382a59387fcd61ca4636d4829796dcf7a64b9d69456190cbc27672",
+    "runs/calib_r2/C5/ornith-1.5_9b__think-true__shard-4-of-4.jsonl": "2f57ef3e54bc04b25cc347322eb7b4cd6b26dc8af58542a2328a7d6a3c6f49ef"
+  }
+}

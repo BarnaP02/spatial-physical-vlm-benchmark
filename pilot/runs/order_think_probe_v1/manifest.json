@@ -1,0 +1,20 @@
+{
+  "rule": "cellánként a legkisebb item_id (terv 4. pont)",
+  "cells": [
+    "A-S 180°",
+    "A-S 0°",
+    "A-P easy",
+    "A-P hard",
+    "A-K",
+    "B-S easy",
+    "B-S hard",
+    "B-P easy",
+    "B-P hard",
+    "B-K"
+  ],
+  "inputs": {
+    "items.jsonl": "38cde6abfb418bfd23fea4a24591cce45b8a166665d9c74792e9276173a19129",
+    "scenes.jsonl": "27c013e8f5714aa8e6798c784aa786858007ce71257c19c2f6475be126b2b264"
+  },
+  "plan": "docs/PILOT_01_think_probe_plan_v1.md, 4. pont"
+}

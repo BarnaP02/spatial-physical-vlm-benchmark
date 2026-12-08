@@ -1,0 +1,16 @@
+{
+ "script_sha256": "c0a30349665dfec4e4b8d9f0b03635b1d6539b317610da3a2a7598054c511df4",
+ "fall_coverage": 0.9636,
+ "use_fall": true,
+ "inputs": {
+  "main_v3__A-S.json": "d903562da3263dfab2b0437c313ce5742e66a99a919cec04044f1160180cffda",
+  "main_v3__A-K.json": "1da5ef7fa87270b17124eb5b929a650a98b22a8a7a01e2980fa664f85a8f719b",
+  "trap_v3__A-S-trap.json": "89b04ca9a2395d4cda926e71187bc339c2d2fa79b77b767eb30c4fcf35b09c83",
+  "trap_v3__A-K-trap.json": "a8e863486625074d0f0ebf016f01a70eb75d23ea4f50e27bad41aefb8816ed4e",
+  "codes_v3.csv": "8d2796b35febbe0904d05c9666031e13cb79ca59d1386f604a85d798b4b6094e"
+ },
+ "key_30_sha256": "4c3c7ed2907ed90516f236ba67f48e9f8f65a283b11cad183160fc01141aa4f1",
+ "boot_n": 10000,
+ "boot_seed": 1,
+ "blind_seed": 30
+}

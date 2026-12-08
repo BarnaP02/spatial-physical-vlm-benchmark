@@ -1,0 +1,392 @@
+# id|típus(B=benchmark,D=diagnosztika/probing,M=módszer+benchmark,X=nem értékelés)|képességek|bemenet|képforrás|válasz|ember|hibaelemzés|fő megállapítás (absztraktból, ha van)
+P00003|X|S-rot,S-geom,E-act|img|syn|act|?|?|finomhangolt VLM aktivációi köztes vizuális állapotot kódolnak (mental imagery)
+P00005|B|S-orient,S-rot|img|both|mc|?|?|DORI: orientáció külön dimenzióként; 24 VLM szisztematikus orientációs hibák
+P00009|M|S-geom,S-rot|img|syn|num|y|?|tangram: folytonos geometriai reasoning gyenge (IoU 0,41→0,23 kétdarabos)
+P00012|B|S-3d,S-geom|img|?|open|?|y|térgeometria (solid geometry) dinamikus benchmark; dinamikus változatoknál romlás
+P00013|B|S-geom,S-persp,S-rot,S-occl|img|syn|?|y|?|Spatial CAPTCHA: ember >> 10 MLLM perspektíva/takarás/mentális forgatás
+P00016|B|S-3d,S-geom,S-rot|img|both|?|?|?|GIQ poliéderek: 3D szimmetria és mentális forgatás gyenge
+P00017|B|S-rel,S-orient,S-nav,S-rot,S-viz|img|both|mc|?|?|Mind the Gap (mag): 13 VLM, térbeli elemek szétválasztva, mély hiányosságok
+P00019|B|S-rot,S-rel,S-percep|img|syn|mc|?|?|VisFactor: 39 MLLM, max 54%; mentális forgatás, reláció, alak-háttér rossz
+P00020|B|S-percep,S-rel,S-orient,S-rot,S-viz|img|?|mc|y|?|pszichometriai BSA: 24,95 vs 68,38 ember; kisebb modell > nagyobb; 3D forgatás leggyengébb
+P00024|M|S-depth|img|real|num|?|?|metrikus távolság referenciaobjektummal
+P00027|B|P-stab,P-dyn,S-3d|sim|syn|act|?|y|híd-tervezés fizikai szimulációban; hibák szakaszonként
+P00030|B|S-3d,S-rel,P-mat|3d|real|?|?|?|SceneBench hierarchikus 3D jelenetek (anyag is)
+P00034|B|S-topo,E-act|img+sim|syn|mc+act|?|?|MindTopo topológia (folytonosság, elválasztás, csomók); reasoning > planning
+P00037|B|S-persp,S-rel|multi|real|loc|?|?|POVBench beszélő nézőpontja; irányított lokalizáció nehéz explicit nézőponttal is
+P00048|B|S-3d,S-rel,S-orient|multi|syn|num|?|?|OmniCAD mechanikus összeállítások; ipari összeállítás-reasoning gyenge
+P00049|B|S-rel|img|real|loc|y|y|GUI-Primitives: 7 reláció; 60–92% predikció kívül esik
+P00071|B|S-nav,S-persp|vid|syn|mc|y|y|GST-Bench globális térbeli tudat videóból; 42,7 vs 79,1 ember; lokális jó, globális konszolidáció hiányzik
+P00079|M|S-depth|img|real|num|?|?|legközelebbi példány távolság (metrikus) multi-instance
+P00083|X|S-3d|img|real|?|?|?|3D privilegizált evidencia desztilláció
+P00094|B|S-rel,S-nav|img|?|gen|?|?|térbeli kogníció képgeneráló modellekben (pixel-válasz)
+P00106|B|S-depth,S-rel|img|?|open|y|?|deiktikus kifejezések (this/that) távolság szerint eltér az embertől, többnyelvű
+P00111|B|S-3d,S-layout|img|syn|num|?|?|IDEAL-Bench holisztikus 3D elrendezés; megoldatlan
+P00116|B|S-persp,S-rel,S-cf|multi|real|mc|?|y|MindEdit kontrafaktuális tárgymozgatás/forgatás; hiányzó válasz a képeken
+P00121|B|S-rel,S-persp|pano|both|mc|?|?|OmniCoT panoráma többlépéses
+P00124|D|S-depth,S-rel|img|real|?|?|y|CRISP: percepció-reasoning szakadék; zárt modellek metrikus becslése rossz, nyíltak kompozícióban gyengék
+P00128|B|S-persp,S-rel|multi|real|mc|?|?|CVSBench műhold-utca nézetváltás; objektum/elrendezés konzisztencia gyenge
+P00133|B|S-rel,E-act,P-caus|img|real|mc|?|?|ERQA-Plus embodied reasoning taxonómia
+P00147|B|S-nav,E-act|sim|syn|act|?|?|SpatialWorld interaktív térbeli ágensek
+P00160|B|S-nav,S-persp,S-motion|vid|real|?|y|?|OVO-S streaming; allocentrikus térképezés leggyengébb; Gemini 59,2 vs 92,2 ember
+P00168|D|S-rel|img|?|mc|?|y|térbeli lexikai torzítás: a hiba a nyelvi oldalon, nem a vizuálison
+P00175|B|S-rel,E-act|sim|syn|act|?|y|SpatialAct: reasoning→cselekvés szakadék
+P00179|D|S-depth|img|syn|?|?|y|függőleges pozíció–távolság összemosás (perspektíva-torzítás), skálázással nő
+P00181|B|S-rel,A-aff,S-traj|multi|?|?|?|?|Embodied3DBench: reláció jó, interakció-orientált percepció (affordance, fogáspont) gyenge
+P00185|B|S-depth,S-rel|vid|?|?|?|?|EgoProx egocentrikus közelség
+P00191|B|S-rel,S-depth|img|syn|mc|?|?|SpaceDG: térbeli intelligencia degradált képeken
+P00195|B|S-persp,S-rel|multi|?|?|?|?|CrossViewBench többnézetes
+P00208|B|S-persp,S-orient|pano|real|mc+open|?|?|PCSR: relatív irány 13%, egocentrikus forgatás 7%, kompozíciós lánc 0,6%
+P00212|B|S-nav,P-coll|img|syn|traj|?|?|SleepWalk trajektória ütközéskerüléssel
+P00223|B|S-rel,A-aff,C|vid|real|open|?|?|SFI-Bench térbeli + funkcionális (affordance) reasoning
+P00226|B|S-nav,S-motion|vid|syn|?|?|?|SpaMEM térbeli hit frissítése akciók után
+P00254|B|S-persp,S-nav|vid+img|real|?|?|?|LinkS2Bench UAV-műhold
+P00265|B|S-rel,S-orient|img|real|mc|?|y|HandVQA kézízületek; hallucinált ujjak
+P00268|M|S-nav|vid|both|?|?|?|S3-Bench streaming aktív felderítés
+P00276|B|S-nav|vid|?|plan|?|?|Video2Mental mentális navigáció: nem jelenik meg előtanításból
+P00281|B|S-rel,S-persp|img|real|mc+loc|?|?|MultihopSpatial 37 VLM: kompozíciós (1–3 hop) nehéz
+P00286|B|S-rel|pano|real|?|?|?|360Bench
+P00294|D|S-rel,S-traj|img|?|?|?|?|robotmozgás térbeli preferenciái (4 VLM)
+P00295|B|S-rel,E-act|sim|syn|act|?|y|ESPIRE generatív lokalizáció+végrehajtás
+P00328|B|S-nav,P-body|img|real|?|?|?|CapNav: ágens fizikai képessége szerinti navigáció; szigorúbb kényszer → romlás
+P00329|B|S-persp,S-motion|vid|real|?|y|y|SAW-Bench megfigyelő-centrikus; 37,7% különbség emberhez
+P00332|D|S-layout,S-percep|img|syn|open|?|y|kitöltött rácscellák: szövegszimbólum vs négyzet F1-rés 34–54 pont (szövegút > vizuális út)
+P00333|B|S-depth,S-orient,S-topo|img|real|?|?|?|EarthSpatialBench: kvantitatív irány/távolság, topológia földképen
+P00339|B|S-viz,S-3d,S-geom|img|?|?|y|?|MathSpatial: ember >95%, MLLM <60% tankönyvi térbeli feladatokon
+P00348|B|S-3d,S-topo,P-stab|img|real|rank|y|?|SSI-Bench kényszeres struktúrák (fizikai megvalósíthatóság is); 33,6% vs ember 91,6%
+P00353|B|S-rel,S-depth,S-occl,S-orient,S-size,S-nav,S-3d|img|real|mc+open|?|?|SpatiaLab valós képek 30 feladattípus
+P00359|B|S-persp,S-orient|img+map|real|mc|y|y|m2sv térkép→utcakép nézőirány: 65,2% vs 72% ember; kevés transzfer
+P00364|B|S-geom,S-rot|img|syn|gen|?|?|TangramPuzzle kompozíciós geometria
+P00365|B|S-motion,S-rel|vid|syn|?|?|?|szintetikus videó szerep-kötés, trajektória: alig a véletlen felett
+P00367|B|S-persp,S-rel|multi|real|mc|y|?|CityCube városi nézetváltás: 54,1% max, 34,2 ponttal az ember alatt
+P00370|B|S-motion,P-coll,S-occl,P-dyn,C|img|syn?|mc|y|y|CausalSpatial: ütközés/kompatibilitás/takarás/trajektória what-if; ember 84%, GPT-5 54%; CoT elszakad a vizuális evidenciától
+P00377|B|S-rel,S-nav,P-caus,C|vid|real|?|?|?|Video-MSR többlépéses térbeli + kontrafaktuális fizikai dedukció
+P00381|B|S-nav,S-persp|text|syn|?|?|?|SiT-Bench szövegből térbeli intelligencia LLM-eknél (globális konzisztencia rés)
+P00385|B|S-motion,S-rel|vid|?|mc|?|?|Spatial4D-Bench 18 feladat
+P00386|B|S-nav,E-act|sim|syn|act|?|?|VLN-MME: CoT ronthat navigációban
+P00388|B|S-occl,S-persp|multi|real|mc+num|?|?|SpatialMosaic részleges láthatóság
+P00390|B|S-rot,S-plan|img|syn|act|?|y|Cube Bench Rubik: mélységgel meredek esés; zárt >> nyílt modellek
+P00394|B|S-viz,S-persp,S-3d|multi|syn|mc|?|?|GamiBench origami 2D→3D, lehetetlen minták
+P00412|B|S-geom,S-persp|img|real|mc+num|?|?|Tri-Bench kamera-dőlés: 2D-vetülethez igazodnak a 3D helyett
+P00415|B|S-3d,S-depth|img|real|?|?|?|Geo3DVQA magasság-tudatos légi képeken
+P00418|M|S-persp|multi|?|mc|?|?|world-model test-time verifier kritika (MindJourney)
+P00429|B|S-nav,S-count,S-persp|vid|syn|?|y|?|REM objektum-permanencia, numerikus követés; mérsékelt komplexitásnál megbízhatatlan
+P00434|B|S-rel,S-nav,S-plan|img+vid|?|?|?|?|SpatialBench 5 kognitív szint: percepció erős, magasabb szint gyenge
+P00442|B|S-rel,P-mat,A-aff,C|img|both|mc|?|?|Perceptual Taxonomy: térbeli konfiguráció → anyag/affordance/fizikai attribútum
+P00444|B|S-viz,S-plan|img|syn|gen|?|?|ORIGAMISPACE többlépéses origami
+P00446|M|S-rel,S-layout|vid|syn|?|?|y|InfiniBench paraméterezett jelenetkomplexitás
+P00452|B|S-depth,S-nav|img|?|?|?|?|SpatialSky UAV
+P00457|X|S-*|-|-|-|-|-|survey: térbeli reasoning MLLM-ekben, kognitív taxonómia
+P00471|X|S-*|-|-|-|-|-|survey: multimodális térbeli reasoning
+P00478|B|S-persp,S-rel,E-act|multi|real|mc|?|?|MV-RoboBench többnézetes robot
+P00484|B|S-rot,S-viz,S-rel|img|syn|mc|?|?|Spatial-DISE: intrinsic-dynamic kvadráns leggyengébb
+P00488|B|S-*,E-act|img+vid|?|?|?|y|BEAR: percepció a fő szűk keresztmetszet
+P00493|D|P-dyn,S-rel,S-occl|vid|syn|?|?|y|Physion/CLEVRER subtestek: helyes válasz percepció/fizika nélkül is
+P00496|X|P-dyn|-|-|-|-|-|world-model encoder VLM-ben
+P00503|B|S-rel,S-depth|img|syn|?|?|?|objektum-centrikus: detektorok pontos dobozok, VLM-ek durva elrendezés
+P00504|B|S-size,S-count,S-rel|img|real|mc|?|?|CompareBench összehasonlítás: számlálás, geometria tartós hiba
+P00508|B|S-*|img+vid|both|?|?|?|SIBench 20 adathalmaz: percepció–reasoning rés (numerikus, többnézetes)
+P00510|B|S-depth,S-count|3d|real|num|?|?|NUMINA numerikus 3D
+P00527|D|S-rel,S-depth|img|real|?|?|?|utcakép térbeli reasoning; finomhangolás segít
+P00528|B|S-viz,S-rot|img|real|mc|y|y|11Plus-Bench: kognitív profil emberhez hasonló
+P00533|B|S-orient|img|real|mc|?|?|RotBench: 90° vs 270° egyik modell sem
+P00537|B|P-dyn,E-act|sim|syn|act|?|?|DeepPHY: leíró fizikai tudás ≠ prediktív kontroll
+P00542|B|S-nav|img+text|syn|act|?|?|rácsútvonal: vizuális bemenet nem dominál a szöveges felett
+P00547|B|S-nav,S-motion|vid|real|?|?|?|OST-Bench online: felfedezéssel csökken a pontosság
+P00552|B|S-viz,S-rot|img|syn|?|?|?|térbeli deformáció forward/reverse lépésszámmal
+P00556|B|S-plan,P-other,C|img|syn|?|?|?|MARBLE M-Portal/M-Cube: közel véletlen / 0%
+P00563|M|S-rel,S-rot|img+multi|real|mc|?|?|InternSpatial adathalmaz + forgatási szög feladat
+P00566|B|S-3d,S-geom|vid|syn|?|?|?|SIRI-Bench strukturális térbeli
+P00571|B|S-rel,P-stab,P-mat,E-act,C|img+sim|syn|mc+act|?|y|PhyBlock blokkösszeszerelés fizikai megértés + tervezés
+P00574|B|S-viz,S-rot,S-persp|img|syn|mc|y|?|STARE: 2D jó, 3D kockaháló/tangram közel véletlen
+P00578|B|S-motion,S-logic,S-persp,E-act|img|real|mc|?|?|OmniSpatial: alap relációk telítődnek; dinamikus, perspektíva nehéz
+P00585|B|P-dyn,S-rel,P-caus,C|multi|?|open|?|y|MVPBench vizuális fizikai CoT többképes; mozgástörvény, térbeli interakció, kauzalitás gyenge; láncok nem követik a vizuális evidenciát
+P00586|B|S-rel,S-persp,S-motion|multi|real|mc|y|y|MMSI-Bench: GPT-5 40%, nyílt 30%, ember 97%; 4 hibamód
+P00592|B|S-orient|img|both|mc|?|?|DORI (P00005 párja): általános térbeli benchmarkon erős modellek az orientációban közel véletlen
+P00593|B|S-persp|img|real|mc|?|?|ViewSpatial: egocentrikus jó, allocentrikus (más nézőpontja) gyenge
+P00599|B|S-plan,S-3d,E-act|sim|syn|gen|?|?|MineAnyBuild Minecraft térbeli tervezés
+P00605|B|S-*|img+vid+multi|both|mc+open|y|?|SpatialScore 49 MLLM, 30 feladat
+P00625|B|S-orient,S-persp,S-viz,S-motion|img+vid|both|mc|y|?|SITE: térbeli orientáció a leggyengébb
+P00627|B|S-persp,S-orient|img|syn|mc|?|?|vizuális perspektívaváltás: jelenetértés jó → térbeli gyengébb → perspektíva legrosszabb
+P00635|B|S-occl,S-count|img|both|num|?|?|CAPTURe takart mintázat számlálása
+P00651|B|S-rel,S-depth|img|real|?|?|?|NuScenes-SpatialQA vezetés
+P00664|B|S-nav|map|real|open|?|?|MapBench térképolvasás útvonal
+P00665|B|S-persp,S-3d|multi|real|?|?|?|CoSpace folytonos térpercepció (forgó nézet)
+P00670|B|S-rel,S-depth|img+3d|both|mc+open|?|?|Open3D-VQA: relatív > abszolút távolság; 3D-LLM nem jobb
+P00678|B|S-3d,S-orient|img|syn|?|?|?|Spatial457 6D: 3D orientációnál esés (RPDR)
+P00679|B|S-plan,S-3d|img+sim|syn|act|y|?|iVISPAR csúszó puzzle: 2D > 3D/szöveg
+P00688|B|S-orient|img|?|mc|?|?|CDR iránytű-irány: véletlen szinten
+P00690|B|S-depth,S-persp,S-logic,P-other|img|real|mc|?|?|SPHERE: távolság/közelség, ego-/allocentrikus, fizikai kontextusú térbeli logika gyenge
+P00697|B|S-3d,S-orient,S-persp|img|real|mc|?|?|3DSRBench: szokatlan nézőpontnál romlás
+P00705|B|S-orient,S-depth,S-rel|img|real|?|?|?|SURDS vezetési térbeli
+P00711|B|S-persp,S-rel|img|syn|?|?|?|COMFORT referenciakeret-kétértelműség, többnyelvű; angol dominancia
+P00721|B|S-rel|img|syn|?|?|?|SVAT: térbeli fogalmak in-context tanulása nem megy
+P00735|B|S-rel|img|real|mc|?|?|GSR-Bench (What'sUp kiterjesztés), 27 modell skálázás 7B–110B
+P00772|B|S-nav,S-motion,S-persp|vid|real|?|?|?|SIS-Bench UAV önmodell: ágens-centrikus dinamika gyenge
+P00776|B|S-persp,S-nav|multi|syn|mc+act|?|?|AirGroundBench heterogén nézetek
+P00785|B|S-occl,S-depth,P-optic,S-plan|img|real|open|?|y|takarás 6–45%, tükröződés <7%, átrendezés 53–97%; a token-merger a hibahely
+P00786|B|S-motion|vid|real|open|?|?|CaMo kameramozgás: narratíva-értékelésben esés
+P00791|B|S-rel,S-depth|vid|real|?|?|?|PinpointQA kis objektumok lokalizálása
+P00819|B|S-*,P-dyn|vid|both|mc|y|?|MMSI-Video: sok modell közel véletlen
+P00828|B|S-rel|img|real|?|?|?|RoadBench útburkolati jelek
+P00848|D|S-rel,P-dyn,C|img|?|?|?|y|spatio-fizikai reasoning: emberszerű priorok okozta torzítás, sekély reasoning; SFT+RL javít, általánosítás korlátos
+P00850|B|S-occl|img|syn|mc|y|y|O-Bench takarás: skálázás/thinking nem zárja a rést; 3 hibamintázat
+P00852|B|S-rel,S-rot,S-motion|img|syn|mc|y|?|LRR-Bench: csak a 2 legegyszerűbb feladaton emberszintű
+P00863|B|S-persp,S-3d|img|both|mc|?|?|MMPerspective: perspektíva-geometria, kompozíció és konzisztencia gyenge
+P00879|M|S-rel,S-3d|3d|real|open|?|?|3D egyértelműsítő lokalizáció
+P00889|B|S-rel|img|syn|mc|?|?|EmbSpatial-Bench egocentrikus relációk
+P00925|B|S-rel,P-stab,P-cont,E-act,C|sim|syn|act|?|?|SafeRelBench: alátámasztás/tartalmazás/közelség folyamatbiztonság
+P00927|B|S-persp,S-3d|multi|syn|?|?|y|MultiView-Bench allocentrikus integráció; szokatlan tengelyek, színérzékenység
+P00933|B|S-rel,S-motion,S-persp|img+vid|real|mixed|?|?|SpatialUAV
+P00939|B|S-rel,P-stab,P-cont,S-occl|img|both|?|?|?|EmbodimentSemantic jelenetgráf: alátámasztás, tartalmazás
+P00947|B|S-persp,S-motion|multi+vid|real|?|?|?|DriveSpatial
+P00948|B|S-occl,P-dyn,P-cont,A-aff,E-act,C|sim|syn|act|?|?|ESI-Bench aktív felderítés: rejtett struktúra, dinamika, tartalmazás, funkció
+P00975|B|S-rel,S-logic|img|real|?|?|?|SpatiaLQA 41 VLM
+P01002|M|A-aff,S-rel|img|?|?|?|?|RoboAfford++ objektum- és térbeli affordance adathalmaz
+P01010|B|S-motion|vid|both|mc|?|y|DSI-Bench: megfigyelő- és tárgymozgás összemosása
+P01011|M|S-persp,S-motion|3d|real|?|?|?|Situat3DChange 3D változás
+P01039|B|S-3d,S-rel|img|syn|gen|?|?|IR3D-Bench inverz renderelés
+P01049|B|S-rel,S-persp|img|real|mc|y|?|SpatialMQA: 48,1% vs 98,4% ember
+P01078|B|S-geom,S-percep|img|syn|mc|?|?|GePBench geometriai percepció
+P01135|B|S-nav,S-depth|img|real|act|?|?|EgoPathBench waypoint
+P01155|D|S-depth,S-rel|img|real|?|?|?|proxemikus kockázat robotképeken: közel alapvonal
+P01245|B|S-rel,P-caus,E-act,C|img|real|open|y|?|EXPLORE-Bench akciósorozat végállapota (hosszú távú fizikai következmény); nagy rés az emberhez
+P01279|B|A-aff,P-caus,E-act|img|syn|mc|?|?|ENACT forward/inverse world modeling egocentrikus interakció
+P01381|B|S-persp,S-nav|vid|real|open|?|?|EgoThink egocentrikus gondolkodás (2023)
+P01389|B|S-depth,S-persp,S-count|multi+vid|real|?|?|y|MVVBench 4D többnézetes videó
+P01446|B|S-depth,P-coll,S-persp,C|multi|syn|mc|?|?|TouchSafeBench ütközés-grounding: modellek messze a megbízhatótól
+P01476|D|S-persp,S-rel|img+text|both|?|?|y|CVT-Bench: térbeli állapot-integritás nézetváltáskor gyorsan romlik
+P01539|M|S-orient,S-persp|img|syn|?|?|?|kamera-objektum relációk (Ultimate3D)
+P01556|B|S-persp,S-depth,S-count|multi|real|mc|y|?|All-Angles Bench többnézetes geometriai konzisztencia
+P01576|B|S-persp|img|syn|?|?|?|Isle-Bricks/Dots VPT: perspektíva-esés; detekció nem korrelál
+P01611|B|P-dyn,P-mat,E-act,C|sim|syn|act|?|?|ReactHuman reaktív döntés fizikai veszélynél; megtévesztő anyag (habanyag-üllő)
+P01745|B|S-nav,S-layout,S-persp|img|real|mc|?|?|ArchSIBench építészeti térbeli intelligencia
+P01751|B|S-rel,S-count,A-aff|img|real|mask|?|?|EPIC-Bench 89 VLM: számlálás, rész-egész, affordance régió szűk keresztmetszet
+P01786|B|S-nav,S-3d|sim|syn|act|y|y|városi légtér navigáció: hibák bifurkációnál divergálnak
+P01794|M|S-3d,P-body,A-aff|3d|syn|?|?|y|SceneTeract ágens-specifikus megvalósíthatóság (elérés, hely)
+P01959|B|S-nav,P-body|img|real|traj|y|?|NaviTrace testfüggő navigációs nyom
+P01967|B|A-aff,S-rel,E-act|img+vid|real|mixed|?|y|RoboBench embodied brain
+P02038|B|S-viz|img|syn|?|?|?|Hyperphantasia mentális vizualizáció
+P02078|B|S-nav,E-act|sim|syn|act|?|?|NavBench
+P02111|B|S-orient,S-rel|img|real|mc|?|y|TDBench felülnézet, forgatási konzisztencia
+P02130|B|S-nav,P-caus|vid|both|mc|?|?|UrbanVideo-Bench drón városi
+P02143|B|S-rel,E-act|sim|syn|act|?|?|EmbodiedBench: magas szint jó, alacsony szintű manipuláció gyenge
+P02153|B|S-rel,E-act|sim|syn|act|?|?|EmbodiedEval interaktív
+P02213|B|S-rel,S-3d|3d|real|open|?|?|Space3D-Bench
+P02311|B|S-depth,S-size,S-count|vid|real|?|?|?|ReVSI: a térbeli benchmarkok érvényességi hibái (annotáció, ritka képkocka)
+P02364|D|S-3d|3d|real|?|?|?|3D-LLM benchmarkok „2D-csalás”
+P02395|B|P-dyn,S-rel,S-motion,P-caus,C|sim|syn|mc|?|y|WM-ABench: VLM mint world model, 23 dimenzió; feltűnő korlátok
+P02400|B|S-plan|img|syn|?|?|y|VSP térbeli tervezés: percepció és reasoning szűk keresztmetszet
+P02416|D|P-kin,S-depth|vid|?|num|?|y|NICE FACT kvantitatív kinematika: vizuális előfeltételek/fizikai törvények hiánya
+P02423|B|S-depth,S-count,S-rel|img|real|?|y|?|CourtSI sport térbeli
+P02446|B|S-rel,E-act,C?|sim|syn|act|?|?|napi kompozit feladatok otthoni környezetben: gyenge mindhárom területen
+P02456|B|S-*|img+3d|real|mc|y|?|SpaCE-10: 10 atomi → 8 kompozíciós képesség
+P02459|M|S-rel|pano|real|?|?|?|OmniVQA 360°
+P02495|B|S-depth,S-motion,P-kin|vid|real|?|?|?|STI-Bench: pontos távolság és mozgás gyenge
+P02504|B|S-nav,E-act|sim|syn|act|?|y|Theory of Space: aktív-passzív rés
+P02525|B|P-caus,P-dyn|img+vid|?|?|?|y|CausalPhys kauzális gráf: rendszerszintű rés a kauzális függőségekben
+P02526|B|P-dyn,P-kin|multi|real|?|?|?|NewtPhys 56 VLM alacsony szintű newtoni fizika
+P02529|B|P-coll,P-dyn|img|syn|?|?|y|BilliardPhys: „stasis bias” — nehéz esetben nem jósol interakciót
+P02537|B|S-motion,P-kin|vid|real|?|?|y|EgoDyn: percepciós szűk keresztmetszet; klasszikus geometria jobb
+P02543|B|P-dyn|vid|syn|code|?|?|VisPhyWorld: szemantika jó, fizikailag hihető mozgás gyenge
+P02545|B|P-stab,P-dyn|img+vid|both|mc+num|?|?|PhysicsMind: tömegközéppont, emelő, Newton I
+P02548|B|P-kin,S-size|vid|both|num|?|y|QuantiPhy: kvalitatív hihetőség vs numerikus helyesség rése
+P02563|B|P-mat,A-aff,P-stab,S-rel,C|img|real|mc|?|?|PAC Bench tulajdonság-affordance-kényszer
+P02581|X|P-dyn|sim|syn|act|?|?|interakciós RL nem ad általánosítható fizikai intuíciót
+P02582|B|P-other,S-*|vid|real|mc|y|?|VKnowU: világ-centrikus (intuitív fizika) rés nagyobb
+P02584|D|P-dyn|vid|syn|mc|?|y|intuitív fizika: a vision encoder kódolja, a nyelvi modell nem használja
+P02590|B|P-dyn|vid|syn|mc|y|?|GRASP (2023): intuitív fizika véletlen szinten, ember 80%
+P02618|B|A-aff,P-tool|img|real|?|?|?|PhysTool-Bench fizikai eszközhasználat
+P02630|B|P-stab,S-3d|gen|syn|gen|?|?|DreamHouse fizikai generatív reasoning (építés)
+P02653|B|A-aff,P-tool|img|real|mc|?|?|PhysToolBench eszközértés/eszközkészítés
+P02681|B|P-mat,S-rel,P-dyn,P-other|img+vid|both|mc|?|y|PhysBench (mag): 75 VLM, fizikai világ megértése gyenge
+P02689|D|P-state|img|real|?|?|y|objektumállapotok (pl. egész vs szeletelt alma) nem különböznek
+P02735|B|A-aff|img|real|mc|y|?|A4Bench affordance: transzformatív (kontextuális, megtévesztő) affordance leggyengébb; zárt > nyílt
+P02768|X|P-dyn|img|?|gen|?|?|forward dynamics predikció nehéz, inverse könnyebb
+P03198|D|P-stab,P-mech,P-fluid,P-dyn|img|syn|mc|y|?|mechanikai reasoning 26 VLM: fogaskerék és folyadék a legnehezebb; skálázás nem javít
+P03557|D|S-3d,S-rot,P-mat|img|syn|mc|y|?|3D alak-illesztés eltérő orientáció/anyag: ember alatt, véletlen felett
+P03598|B|P-mat,P-mass|text+img|?|?|y|?|VEC (2023): anyag fogalom skálázással jó, tömeg véletlen; CLIP/BLIP embodied fogalmak
+P03638|B|P-dyn,P-caus|vid|real|?|?|?|PAI-Bench: MLLM előrejelzés/kauzális értelmezés gyenge
+P03691|D|A-aff,S-rel|img|real|?|?|y|GroundBench: affordance-hiba a kategória→akció asszociációból, nem a lokalizációból
+P03713|D|A-aff,P-body|img|both|?|?|y|nem humanoid morfológiák affordance: alacsony FP, magas FN
+P03785|D|A-aff|text|real|?|?|?|Text2Afford: ritka affordance gyenge LM/VLM-nél
+P03812|B|S-rel,A-aff,S-traj|img|real|loc|?|?|Point-It-Out többlépcsős grounding
+P03987|B|S-depth,S-motion|vid|real|num|?|?|STRIDE-QA vezetés: közel nulla pontszám egyes feladatokon
+P04004|B|S-rel,S-motion,S-3d|vid|real|mc|?|?|Flat-Pack bútorösszeszerelés: alkatrész-illesztés
+P04014|B|S-viz,S-rot|img|syn|open|?|?|MentalBlackboard papírhajtogatás/lyukasztás: szimmetria, forgatás nehéz
+P04414|B|S-persp,S-motion|vid|syn|?|?|?|VGenST-Bench generált videók
+P04863|X|S-depth|vid|real|?|?|?|AV kockázat módszer
+P04868|B|S-viz,S-rel,S-orient,S-nav|img|both|mc|?|?|GVSABench geo-vizuotérbeli; skálaszétválás
+P04879|B|S-orient,S-depth,S-topo,S-persp|map|both|mc|y|?|MapRoute-Bench: perspektíva-transzformáció legnehezebb
+P04898|B|S-persp|multi|syn|mc|?|?|SCOPE allo-/egocentrikus konzisztencia 360°
+P04906|B|S-rel|img|real|open|?|?|SADAMB térbeli captioning
+P04913|B|S-viz,S-3d|img|syn|mc|?|?|Paper Folding Puzzles
+P04934|B|S-nav,S-rel,S-rot,S-viz|img|?|?|?|?|BSR-Bench origami
+P04940|B|S-persp,S-occl|multi|?|?|?|?|xr-hallbench előregisztrált skálázási hipotézisek
+P04947|B|S-rel,P-dyn,S-motion|vid|real|mc|y|?|BasketVision: 63% vs 96% ember; térbeli reasoning szűk keresztmetszet
+P04993|B|S-nav,P-reach,E-act|sim|syn|act|?|?|ProcWorld elérhetőség-korlátozott tervezés; nagyobb modell jobb
+P05032|B|S-depth,S-size,S-layout|img|syn|?|?|?|szintetizált térbeli percepció (méret, térfogat)
+P05121|M|A-aff,S-rel|img|real|?|?|?|RoboAfford objektum+térbeli affordance
+P05140|B|P-state,S-motion|img|real|mc|?|?|SpatialLogic-Bench feladat-előrehaladás
+P05823|B|S-persp,S-orient|img|real|mc|y|?|MirrorQA tükör bal-jobb: 65,4% vs 99,3% ember
+P05853|B|P-stab|img|syn|mc|y|?|stabilitás-ítélet játékkörnyezetben: bináris jó, komplex MC esés
+P05862|B|P-size,S-rel,P-color|img|real|?|y|?|VIPHY (2023): látható fizikai commonsense (szín, méret, tér) nagy rés
+P05899|D|S-size,S-percep|img+vid|both|?|?|?|perceptuális konstancia: alak jó, szín/méret gyenge
+P05900|B|P-mass,P-elastic|multi+vid|syn|?|?|?|tömeg/rugalmasság interakcióból (koreai): rugalmasság nehéz
+P07199|M|P-other|img|syn|?|?|?|PhyVIB fizikai commonsense-sértés képeken
+P07203|B|P-kin|img|syn|mc|?|y|Physibench hajítás: gravitációs irány-sértés 0%
+P10815|B|S-viz,S-rot|img|syn|mc|?|y|SpatialViz-Bench: CoT ront nyílt modelleken
+P10995|B|P-other|img|real|open|?|?|SeePhys fizikai feladatok ábrákkal
+P11091|B|S-rel,S-occl,P-caus|text|syn|act|?|?|ET-Plan-Bench (LLM)
+P11111|B|S-*|img+vid|both|?|y|?|EASI: GPT-5 erős, de ember alatt
+P11142|B|P-dyn,P-other|vid|both|mc|?|?|MVP minimális videópárok shortcut ellen
+P11147|X|P-*|-|-|-|-|-|survey: fizikai reasoning benchmarkok (2023)
+P11439|B|S-3d,S-viz|img+multi|syn|mc|?|?|PolyComp: legjobb 50%, véletlen 25%
+P11491|B|S-layout,S-nav|multi|real|gen|y|?|Blueprint-Bench alaprajz: legtöbb modell véletlen alatt/körül
+P11521|B|S-rel,S-motion|vid|real|?|?|?|V-STaR when/where/what
+P11551|B|P-field|img|both|?|?|?|PhysFieldBench fizikai mezők: közel véletlen
+P11557|B|P-dyn,P-other|vid|?|?|?|?|PhyCheck fizikai törvény-sértés videóban
+P11584|B|P-caus,P-dyn|vid|real|mc|y|?|CausalVQA: anticipáció és hipotetikus kérdések gyengék
+P12321|B|S-count,S-rel|img|?|?|?|?|MIRAGE számlálás + reláció
+# --- kiegészítő kör (cím alapján kimaradt értékelő cikkek) ---
+P00001|D|S-count,S-occl,S-rot|img|syn|?|?|y|Spatial-IQ: kockaszámlálás 9 percepciós/kognitív részfeladatra bontva
+P00006|M|S-persp,S-count,S-3d|img|syn|?|?|y|blokkszámlálás: hiányzó nézet-konzisztens interfész a szűk keresztmetszet
+P00007|B|S-persp,S-rot|img|syn|mc|?|y|FlipSet L2 VPT 103 VLM: többség véletlen alatt, a hibák ~3/4-e a kamera nézőpontja; ToM és forgatás külön megy, együtt nem
+P00018|D|S-geom|img|syn|mc|y|?|egyszerű geometriai fogalmak: VLM az emberek (iskolázatlan amazóniai csoport is) alatt
+P00042|B|S-motion,P-kin|vid|syn|?|?|?|Dyn-3D „kinematikai kollapszus” nagy elmozdulásnál
+P00046|D|S-rel|img|?|?|?|y|mechanisztikus: reláció durva lokalizációs horgonyokra épül
+P00050|D|S-plan|img|syn|?|?|?|vizuális állványzat +34 pont rácstervezésben
+P00054|B|S-occl,E-act,P-other|sim|syn|act|?|?|PROBE manipuláció-alapú VQA (rejtett tárgy feltárása)
+P00066|B|S-nav,E-act|sim|syn|act|?|?|EMRD térbeli memória, biztonságkritikus döntés
+P00089|D|S-nav,P-caus,E-act|real|real|act|?|?|GPT-5.1 robotvezérlés: térbeli memória, mozgás következményei (feltáró)
+P00119|D|S-rel|img|?|?|?|y|szürke kép kontroll: a „dekódolható” térbeli tudás egy része prior, nem grounding
+P00166|D|S-depth,S-persp|multi|both|num|?|y|ViewDiag: konzisztens, de hibás metrikus távolság — evidencia-érzéketlenség
+P00176|B|S-occl,S-persp|img|syn|?|?|y|SpatialUncertain: nem ismerik fel, mikor nem megválaszolható a kérdés (takarás, perspektíva)
+P00186|B|S-count,S-layout,S-depth|img|?|num|?|?|SpaceNum számok ↔ tér leképezés
+P00219|D|S-topo,S-3d|img|syn|?|?|y|látens topológiai térkép létezik, de szín/alak szemantika elnyomja
+P00251|D|S-*|img|?|?|?|y|RL-alapú hibamód-felfedezés (számlálás, térbeli, nézőpont)
+P00255|D|S-rot,S-size|img|both|?|?|y|geometriai transzformációk (forgatás, skálázás) alatti identitás: ritka szemantikánál összeomlik
+P00277|D|S-rel|img|?|?|?|y|CogVSR: térbeli funkciókra specializált attention fejek
+P00296|D|S-rel,S-layout,S-count|img|?|?|?|y|CLIP-enkóder + 1D pozíció a térbeli hibák oka (LLaVA kontrollált)
+P00313|D|S-depth,S-3d|img|real|?|?|?|kamerainformáció nélkül nem általánosít kamerák között
+P00323|D|S-rel|img|real|?|?|y|információ-befecskendezés (térbeli jel, commonsense, CoT): több nem jobb
+P00355|B|S-persp,S-motion|multi|real|mc|y|y|VRRPI relatív kamerapóz: ember 0,91, VLM max 0,66; egyképes közel plafon, többnézetes közel véletlen
+P00374|D|S-rel|img|?|?|?|?|térbeli vakfolt: enkóder-cél és 2D pozíciókódolás javít
+P00375|M|S-rel|img|real|?|?|?|irányrelációk 49–54% (CLIP/BLIP-2); bizalombecslés
+P00384|B|P-dyn,S-persp,P-intent,C|vid|real|?|?|?|EscherVerse: fizikai dinamika + referenciakeret + szándék, 27 VLM ember alatt
+P00392|B|S-depth,S-rel|vid|real|?|?|?|kültéri metrikus térbeli reasoning (LiDAR-alapú igazság)
+P00424|B|S-persp,S-3d|multi|syn|?|?|y|ReMindView: nézetek közti mentális modell fenntartása
+P00449|B|S-3d,P-compat,A-aff,S-plan,C|img|real|?|?|?|BOP-ASK: 3D lokalizáció, fizikai kompatibilitás, affordance, tervezés
+P00461|D|S-rel|img|real|loc|?|?|referring expression: negáció, többrelációs mondatok
+P00492|B|S-*|img|real|loc|?|?|CAPTCHA térbeli: kereskedelmi VLM ~21,9%
+P00498|B|S-persp,S-rot,S-orient|img|both|mc|y|y|SpinBench perspektíva és forgatás diagnosztika
+P00519|B|P-dyn,P-coll,P-fluid,P-mech|img|syn|?|?|?|2D fizika generátor: hajítás, ütközés, mechanika, folyadék
+P00521|B|S-depth,S-rel,S-persp|multi|real|?|?|?|Ego3D-Bench kültéri többnézetes
+P00525|B|S-persp,S-motion|img+multi+vid|?|?|?|y|MulSeT: adat- és architektúra-okok
+P00526|B|S-rel,S-layout|img|real|mc|y|y|RocketScience: csak a reasoning modellek oldják meg; lokalizáció vs reasoning szétválasztva
+P00564|B|S-persp,S-3d|multi|real|?|y|?|Co-VisiON együttláthatóság ritka nézetekből
+P00584|B|S-rel,S-nav|vid|real|open|y|?|Disjoint-3DQA: nem egyszerre látható tárgypárok, nagyobb időrésnél 60→30%
+P00590|D|S-persp|img|?|?|y|?|perspektivikus szavak (this/that, mine/yours) nehezebbek; rés nagyobb MLLM-nél
+P00596|B|S-layout,S-rel|img|real|?|?|?|Jigsaw-Puzzles térbeli struktúra
+P00620|B|S-rel,S-count,S-persp|pano|syn|?|?|?|OSR-Bench omnidirekcionális
+P00636|X|S-*|-|-|-|-|-|állásfoglalás: skálázással nem jön létre térbeli reasoning
+P00650|D|S-3d|text+img+3d|real|?|?|y|ScanReQA: pontfelhő előnye nem egyértelmű
+P00656|B|S-plan,S-rot,S-3d|img|syn|mc+gen|y|?|LEGO-Puzzles többlépéses térbeli
+P00660|D|S-rel|img|?|?|?|y|vizuális tokenek normája elnyomja a pozíciókódolást
+P00674|D|S-rel|img|?|?|?|y|figyelem-eloszlás illeszkedése a tárgyakhoz ↔ siker (under/behind)
+P00684|B|S-rel,S-motion,E-act|img+sim|real|mc+act|?|?|MetaVQA vezetés zárt hurok
+P00689|B|S-depth,S-size,S-rel,S-nav,S-count|vid|real|mc+num|y|y|VSI-Bench: térbeli reasoning a fő szűk keresztmetszet; lokális világmodell kialakul; nyelvi CoT nem segít
+P00698|M|S-motion,S-persp|img|syn|mc|?|?|SAT dinamikus térbeli (ego- és tárgymozgás hatása)
+P00707|B|S-rel,S-persp|img|real|?|?|?|Spatial-MM: emberi nézőpontú kérdések nehezebbek; CoT nem segít többlépéses esetben
+P00722|D|S-persp|gen|syn|gen|?|?|konstruktív apraxia: 24/25 modell rossz Ponzo-illúzió-rajz
+P00732|B|S-rel,S-nav,S-count|img+text|syn|mc|?|y|SpatialEval: véletlen alatt is; vizuális bemenet nem mindig segít a szöveghez képest
+P00739|B|S-rel,S-nav|img(top)|syn|mc|?|?|TopViewRS felülnézet
+P00754|B|S-rel|img|real|mc|y|?|What'sUp (2023): 18 VL modell, BLIP 56% vs ember 99%
+P00765|D|S-depth|img|?|?|?|y|akció-utótanítás csökkenti a mélység-dekódolhatóságot (VLA)
+P00794|B|S-persp|multi|syn|open|?|?|COSMIC kommunikációs térbeli integráció
+P00798|D|S-rel|img+vid|?|?|?|?|videó-SFT: időbeli nyereség, térbeli költség
+P00814|D|S-rel|img|syn|?|?|?|CLIP bal-jobb tanulhatóság szintetikus adaton
+P00893|D|S-rel|img|real|?|?|?|CLIP bal-jobb inkompetencia (2023)
+P00899|B|S-depth,E-act|sim|syn|act|?|?|VA-Bench metrikus vezérlés aktív percepcióval
+P00967|D|S-rel|img|?|?|?|y|térbeli változó-kötés kettős mechanizmusa
+P00977|X|S-rel|-|-|-|-|-|finomhangolás mechanisztikus elemzése
+P01060|B|S-rel|img|syn|mc|?|?|TableTest: triviális bal-jobb is megbízhatatlan, megfogalmazás-érzékeny
+P01337|B|S-motion,S-nav|vid|real|?|?|?|Ego-ST Bench
+P01460|D|S-persp,S-rot|text|syn|?|?|y|nézőpont-forgatás szövegből: értelmezhetőség
+P01485|B|S-persp,S-rot|img|syn|mc|?|?|Director/Rotating Figure: L2 VPT deficit
+P01492|B|S-rel,S-motion|img+vid|real|?|?|?|CyclingVQA kerékpáros nézőpont
+P01542|B|S-persp,S-motion,S-nav|multi|real|mc|?|y|MindCube: közel véletlen; kognitív térkép, perspektíva, „mi lenne ha” mozgás
+P01555|B|S-rel,S-size,S-orient|img|syn|?|?|y|V2R-Bench: pozíció/skála/orientáció variáció sérülékenység
+P01571|B|S-persp|img|real|?|?|?|PerspectBench: szándék jó, L2 perspektíva gyenge
+P01648|D|S-nav|img+text|syn|act|?|?|elavult térbeli memória felismerése
+P01658|B|S-*,E-act|sim|syn|act|?|?|MetaSpace metamorf tesztelés
+P01753|D|S-3d,S-nav|sim|syn|act|?|?|3D jelenetértés hatása VLN-re
+P01970|B|S-nav,S-rel|sim|syn|act|?|?|NavSpace térbeli utasítások navigációban
+P02211|B|S-persp,S-rel|3d+img|real|open|?|?|MSQA szituált 3D reasoning
+P02214|B|S-depth,S-size|img|both|mc|?|?|GeoMeter mélység és magasság: magasság gyengébb
+P02268|D|S-schema|text|?|?|y|?|térbeli sémák (LLM/VLM) korrelálnak az emberrel
+P02337|M|S-3d,P-kin|img|?|?|?|?|SandboxVLM absztrakt 3D dobozok
+P02370|B|S-3d,S-depth|img|real|mc|y|y|UniQA-3D: VLM rossz, specialisták nem robusztusak geometriai zavarra
+P02413|D|S-3d,S-layout|img|?|?|?|?|VLM vs videógeneráló előtanítás térbeli intelligenciára
+P02472|B|S-nav,S-layout,S-memory|img+text|syn|mc|?|?|SPACE: állati kogníció klasszikus tesztjein közel véletlen
+P02486|D|S-depth|img|both|?|?|y|képi mélységjelek egyenként + nyelvi torzítás szétválasztva
+P02503|B|S-motion,P-dyn|vid|both|?|?|?|Dyn-Bench 4D dinamika
+P02507|B|P-mass,P-friction,P-info|img|syn|mc|?|?|fizikai kísérlet kiválasztása: mikor kell több mérés (tömeg, súrlódás, rugalmasság)
+P02518|B|P-caus,P-reach|img|real|?|?|y|RetroHolmes visszafelé következtetés fizikai folyamatra
+P02530|D|P-state,P-dyn|img|?|trace|?|y|állapot→átmenet→állapot nyom ellenőrzése: rossz okból helyes válasz
+P02544|X|P-dyn,P-mat|vid|syn|?|?|?|játékhibák mint tanítójel
+P02559|B|P-induct,P-coll|vid|syn|?|?|?|InPhyRe induktív fizika (nem látott törvények demóból)
+P02577|D|P-mat,P-other|sim|syn|?|?|?|atomi tudás van, összerakás nincs (2024)
+P02585|D|P-dyn,P-caus|img|syn|?|y|?|finomhangolás intuitív fizikára nem általánosít
+P02589|D|P-dyn,P-caus|img|syn|?|y|?|vizuális kogníció MLLM-ben (2023): intuitív fizika, kauzalitás, intuitív pszichológia
+P02629|B|S-persp,S-3d,S-motion|multi|real|?|y|?|térbeli inkonzisztencia észlelése két nézetben: ember alatt
+P02652|D|P-sense|text|?|?|?|?|vizuális grounding nem javít embodied tudáson (VLM ≈ LLM)
+P02661|B|S-*,E-act|img|real|?|?|?|FoMER lépésenkénti embodied reasoning
+P02692|M|A-aff,P-mat|img|real|?|?|?|fizikailag megalapozott affordance LLM+VLM
+P02722|B|P-conserv|img|syn|mc|?|y|ConservationBench (megmaradás) 112 VLM: közel véletlen; szöveges invariancia-prior
+P02726|M|P-elastic,P-visc,P-friction|vid|both|num|?|?|dinamikus fizikai tulajdonságok (rugalmasság, viszkozitás, súrlódás) videóból
+P02729|B|P-size,P-mat,A-func|img|both|?|?|?|vizuális objektum-tulajdonságok 3 reasoning szinten
+P02753|B|P-dyn|vid|?|mc|?|?|ChronoPhyBench: nyelvi prior kontrollja
+P02855|M|P-dyn,P-caus|vid|both|?|?|?|atomi fizikai átmenetek (APT)
+P03537|D|S-3d,P-mat|img|both|?|?|?|alak és textúra/anyag felismerés
+P03694|D|A-aff|img|?|open|?|y|affordance szűk keresztmetszete a rész-grounding, nem az akciótudás
+P03708|B|A-aff,P-tool|img|real|?|?|?|MM-CreativityBench kreatív eszközhasználat
+P03717|D|A-aff,P-caus|img|real|open|y|?|VLM vs 2000 ember 15 jelenetértési feladat (affordance, jövő-predikció)
+P03722|D|A-aff|img|?|open|?|?|kontextusfüggő affordance-riportok (visszavont értelmezés)
+P03857|B|S-motion|vid|?|?|?|?|4DP-QA tárgy- vs kameramozgás szétválasztva
+P04218|D|S-rel|img|?|?|?|y|térbeli torzítás az attention-ben, nem az enkóderben
+P04252|B|S-count,S-occl,S-persp|multi|syn|?|?|y|TriViewBench: 18 modell azonos képességhierarchia
+P04568|D|S-rel|img|?|?|?|?|bal oldali tartalom elsőbbsége (~97%)
+P04671|B|S-motion,S-rot,S-persp|vid|both|mc|?|?|VLM4D transzlációs/rotációs mozgás
+P04793|B|S-orient,S-3d|img|syn|?|?|?|AdvDreamer 3D póz-variáció robusztusság
+P04817|B|S-percep,S-count|img|syn|open|?|?|VLMs are blind: körök átfedése, metszéspontok; átlag 58%
+P04843|D|S-rot|img|syn|?|?|y|mentális forgatás: szögfüggő belső reprezentáció (LLaVA)
+P04844|B|S-rot,S-viz|img|?|mc|y|?|ember (N=430) > ChatGPT-5, Gemini 3 mentális forgatásban
+P04849|B|S-rel|img|real|tf|y|?|VSR (2023): 66 reláció, ember >95%
+P04924|M|S-persp|img|?|?|?|y|egocentrikus torzítás, allocentrikus átkeretezés
+P04948|B|S-nav,S-layout|vid|real|?|?|y|KilometerVision: 2D felismerés és szövegillesztés útvonal-integráció helyett
+P05033|B|S-occl,S-depth,S-persp|multi|syn|mc|?|?|MulSeT adatcsomag (P00525)
+P05059|D|S-rel|img|?|mc|?|y|MC-formátum szelekciós torzítás térbeli kérdésekben
+P05091|D|S-plan,P-stab|img+text|?|?|?|?|blokk-kivétel tervezés: modalitás és explicit leírás számít
+P05405|M|S-depth|img|real|?|?|?|távolság-tudatos leírás vakoknak
+P05760|X|S-*|-|-|-|-|-|survey térbeli intelligencia VLM-ekben
+P05851|B|P-stab,P-dyn|img+text|syn|?|?|?|Science Birds stabilitás és szimuláció
+P05855|B|P-stab|img|syn|mc|y|?|stabilitás-ítélet (P05853 bővítés)
+P09224|D|S-rel|img|?|?|?|?|kompozicionális relációs vakfoltok (pooled feature) bizonyítás
+P10387|B|S-nav,S-rel|vid|real|open|y|?|OpenEQA epizodikus memória
+P10994|B|P-other|img|real|mc+open|?|?|PhyX tankönyvi fizika ábrákkal
+P11039|B|S-geom,S-size|img|syn|?|y|?|VisOnlyQA geometriai percepció (szög, alak, méret)
+P11047|B|P-dyn,P-mat,P-optic|vid|syn|mc|?|?|PhysGame játékhiba fizikai commonsense
+P11113|B|S-3d,S-cf|3d|real|?|?|?|Hypo3D hipotetikus jelenetváltozás után
+P11135|B|S-nav,S-memory|vid|real|?|?|?|Cambrian-S szuperszenzálás
+P11239|B|P-dyn,S-rel|vid|real|?|?|y|fizikai videó grounding (when/where): szöveges szabályosságból válaszolnak
+P11248|B|S-*|img+vid|both|?|?|?|SpatialTree: L1 ortogonális, magasabb szintek korrelálnak
+P11450|B|S-nav,S-memory|vid|real|?|?|?|UCS-Bench felhasználó-centrikus térbeli memória
+P11459|D|S-*|img|?|?|?|y|CoT rontja a vizuális térbeli reasoningot (17 modell, 13 benchmark)
+P11467|B|S-plan|img|syn|path|?|y|MazeBench: szöveges rácsra fordítás és brute-force keresés
+P11536|D|S-persp|img|?|?|?|?|GPT-4o perspektívaváltás fejlődéslélektani módszerekkel
+P11563|B|P-dyn,P-other|vid|?|?|?|y|PriorPair: szemantikai prior felülírja a vizuális evidenciát
+P11656|D|S-persp|img|?|?|?|?|perspektívaváltás ~2 éves gyerek szintje
+P11805|D|P-mat|img|syn|ooo|y|?|anyag-hasonlóság (odd-one-out): részleges egyezés az emberrel
+P12054|B|S-orient,S-percep,S-count|img|real|mc|y|y|MMVP (CLIP-vak párok): orientáció, pozíció, számlálás stb. vizuális minták
+P12316|B|S-rel|img|real|?|?|?|fizikailag megalapozott relációk (transformer)
+P12330|D|S-orient,S-persp|img|real|?|y|y|tekintetirány helyett fejorientáció

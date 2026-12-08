@@ -1,0 +1,16 @@
+{
+  "plan": "docs/PILOT_02_calib_plan_v1.md, 10. pont (K1–K3): két új modell; OLLAMA_NUM_PARALLEL 2, de 1 szelet (K2); a C9 kimarad (K6 után, hallgató, 2026-11-08)",
+  "defaults": {
+    "phase": "calib_r2",
+    "repeats": 3,
+    "num_predict": 6000,
+    "num_ctx": 16384,
+    "timeout": 900
+  },
+  "configs": [
+    {"name": "C7", "ollama": {"OLLAMA_NUM_PARALLEL": 2, "OLLAMA_MAX_LOADED_MODELS": 1},
+     "runs": [{"model": "ornith-1.5:35b", "think": "true", "shards": 1}]},
+    {"name": "C8", "ollama": {"OLLAMA_NUM_PARALLEL": 2, "OLLAMA_MAX_LOADED_MODELS": 1},
+     "runs": [{"model": "muse-glimmer:30b", "think": "low", "shards": 1}]}
+  ]
+}

@@ -1,0 +1,17 @@
+model,source,type,n_items,p_main,p_alt,delta,sensitive
+muse-glimmer:30b low,pc,A-PC-cube,72,1.0,1.0,0.0,nem
+muse-glimmer:30b low,pc,A-PC-figure,72,0.912,0.838,-0.0741,nem
+muse-glimmer:30b low,pc,összes,144,0.956,0.919,-0.037,nem
+muse-glimmer:30b low,b_pc,B-PC-2,40,1.0,1.0,0.0,nem
+muse-glimmer:30b low,b_pc,összes,40,1.0,1.0,0.0,nem
+muse-glimmer:30b low,main,A-K,6,0.7,0.6667,-0.0333,nem
+muse-glimmer:30b low,main,A-P,9,0.6333,0.7444,0.1111,nem
+muse-glimmer:30b low,main,A-S,9,0.8778,0.9556,0.0778,nem
+muse-glimmer:30b low,main,összes,24,0.7417,0.8042,0.0625,nem
+muse-glimmer:30b low,b_main,B-K,2,0.3,0.2,-0.1,nem
+muse-glimmer:30b low,b_main,B-P,4,0.725,0.825,0.1,nem
+muse-glimmer:30b low,b_main,B-S,4,0.65,0.75,0.1,nem
+muse-glimmer:30b low,b_main,összes,10,0.61,0.67,0.06,nem
+muse-glimmer:30b low,trap,A-K-trap,6,0.6333,0.525,-0.1083,nem
+muse-glimmer:30b low,trap,A-S-trap,6,0.55,0.55,0.0,nem
+muse-glimmer:30b low,trap,összes,12,0.5917,0.5375,-0.0542,nem

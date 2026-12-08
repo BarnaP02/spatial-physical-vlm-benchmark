@@ -1,0 +1,138 @@
+magok: 112
+  SB2_P00026_fwd p0: 0 / össz 0
+  SB2_P00027_fwd p0: 0 / össz 0
+  SB2_P00030_fwd p0: 0 / össz 0
+  SB2_P00042_fwd p0: 0 / össz 0
+  SB2_P00054_fwd p0: 0 / össz 0
+  SB2_P00078_fwd p0: 0 / össz 0
+  SB2_P00089_back p0: 13
+  SB2_P00089_fwd p0: 0 / össz 0
+  SB2_P00116_fwd p0: 0 / össz 0
+  SB2_P00133_fwd p0: 0 / össz 0
+  SB2_P00190_fwd p0: 0 / össz 0
+  SB2_P00221_fwd p0: 0 / össz 0
+  SB2_P00223_fwd p0: 0 / össz 0
+  SB2_P00233_fwd p0: 0 / össz 0
+  SB2_P00235_fwd p0: 0 / össz 0
+  SB2_P00240_fwd p0: 0 / össz 0
+  SB2_P00279_back p0: 50
+  SB2_P00279_back p1: 3
+  SB2_P00279_fwd p0: 1 / össz 1
+  SB2_P00287_fwd p0: 0 / össz 0
+  SB2_P00370_fwd p0: 0 / össz 0
+  SB2_P00384_fwd p0: 0 / össz 0
+  SB2_P00442_fwd p0: 0 / össz 0
+  SB2_P00449_fwd p0: 0 / össz 0
+  SB2_P00493_fwd p0: 0 / össz 0
+  SB2_P00496_fwd p0: 0 / össz 0
+  SB2_P00519_fwd p0: 0 / össz 0
+  SB2_P00537_fwd p0: 0 / össz 0
+  SB2_P00571_fwd p0: 1 / össz 1
+  SB2_P00585_fwd p0: 0 / össz 0
+  SB2_P00657_fwd p0: 0 / össz 0
+  SB2_P00848_fwd p0: 0 / össz 0
+  SB2_P00939_fwd p0: 0 / össz 0
+  SB2_P00948_fwd p0: 0 / össz 0
+  SB2_P01245_back p0: 36
+  SB2_P01245_fwd p0: 0 / össz 0
+  SB2_P01271_fwd p0: 0 / össz 0
+  SB2_P01279_fwd p0: 0 / össz 0
+  SB2_P01446_fwd p0: 0 / össz 0
+  SB2_P01611_fwd p0: 0 / össz 0
+  SB2_P02337_fwd p0: 0 / össz 0
+  SB2_P02395_fwd p0: 0 / össz 0
+  SB2_P02416_fwd p0: 0 / össz 0
+  SB2_P02503_fwd p0: 0 / össz 0
+  SB2_P02507_fwd p0: 0 / össz 0
+  SB2_P02509_fwd p0: 0 / össz 0
+  SB2_P02510_fwd p0: 0 / össz 0
+  SB2_P02512_fwd p0: 0 / össz 0
+  SB2_P02513_fwd p0: 0 / össz 0
+  SB2_P02514_fwd p0: 0 / össz 0
+  SB2_P02518_fwd p0: 0 / össz 0
+  SB2_P02519_fwd p0: 0 / össz 0
+  SB2_P02520_fwd p0: 0 / össz 0
+  SB2_P02525_back p0: 18
+  SB2_P02525_fwd p0: 0 / össz 0
+  SB2_P02526_fwd p0: 0 / össz 0
+  SB2_P02528_fwd p0: 0 / össz 0
+  SB2_P02529_fwd p0: 0 / össz 0
+  SB2_P02530_fwd p0: 0 / össz 0
+  SB2_P02536_fwd p0: 0 / össz 0
+  SB2_P02537_fwd p0: 0 / össz 0
+  SB2_P02539_fwd p0: 0 / össz 0
+  SB2_P02540_fwd p0: 0 / össz 0
+  SB2_P02542_fwd p0: 0 / össz 0
+  SB2_P02543_fwd p0: 0 / össz 0
+  SB2_P02544_fwd p0: 0 / össz 0
+  SB2_P02545_fwd p0: 0 / össz 0
+  SB2_P02548_fwd p0: 0 / össz 0
+  SB2_P02553_fwd p0: 0 / össz 0
+  SB2_P02555_fwd p0: 0 / össz 0
+  SB2_P02559_fwd p0: 0 / össz 0
+  SB2_P02563_fwd p0: 0 / össz 0
+  SB2_P02574_back p0: 20
+  SB2_P02574_fwd p0: 2 / össz 2
+  SB2_P02577_back p0: 35
+  SB2_P02577_fwd p0: 2 / össz 2
+  SB2_P02579_back p0: 27
+  SB2_P02579_fwd p0: 100 / össz 101
+  SB2_P02579_fwd p1: 1 / össz 101
+  SB2_P02581_fwd p0: 0 / össz 0
+  SB2_P02582_fwd p0: 0 / össz 0
+  SB2_P02584_fwd p0: 0 / össz 0
+  SB2_P02585_fwd p0: 0 / össz 0
+  SB2_P02588_fwd p0: 1 / össz 1
+  SB2_P02589_back p0: 48
+  SB2_P02589_back p1: 44
+  SB2_P02589_back p2: 6
+  SB2_P02589_fwd p0: 54 / össz 54
+  SB2_P02590_fwd p0: 2 / össz 2
+  SB2_P02618_fwd p0: 0 / össz 0
+  SB2_P02630_back p0: 23
+  SB2_P02630_fwd p0: 0 / össz 0
+  SB2_P02634_fwd p0: 0 / össz 0
+  SB2_P02652_fwd p0: 1 / össz 1
+  SB2_P02653_fwd p0: 0 / össz 0
+  SB2_P02679_fwd p0: 1 / össz 1
+  SB2_P02689_fwd p0: 0 / össz 0
+  SB2_P02692_fwd p0: 0 / össz 0
+  SB2_P02722_fwd p0: 0 / össz 0
+  SB2_P02726_fwd p0: 0 / össz 0
+  SB2_P02729_fwd p0: 0 / össz 0
+  SB2_P02753_fwd p0: 0 / össz 0
+  SB2_P02768_fwd p0: 0 / össz 0
+  SB2_P02855_fwd p0: 0 / össz 0
+  SB2_P03198_fwd p0: 0 / össz 0
+  SB2_P03328_fwd p0: 0 / össz 0
+  SB2_P03537_fwd p0: 1 / össz 1
+  SB2_P03598_back p0: 45
+  SB2_P03598_back p1: 14
+  SB2_P03598_fwd p0: 14 / össz 14
+  SB2_P03638_fwd p0: 0 / össz 0
+  SB2_P03708_fwd p0: 0 / össz 0
+  SB2_P03784_back p0: 17
+  SB2_P03784_fwd p0: 24 / össz 24
+  SB2_P03809_fwd p0: 0 / össz 0
+  SB2_P03857_fwd p0: 0 / össz 0
+  SB2_P04034_back p0: 26
+  SB2_P04034_fwd p0: 6 / össz 6
+  SB2_P04934_back p0: 4
+  SB2_P04934_fwd p0: 0 / össz 0
+  SB2_P04947_back p0: 25
+  SB2_P04947_fwd p0: 0 / össz 0
+  SB2_P05851_back p0: 11
+  SB2_P05851_fwd p0: 1 / össz 1
+  SB2_P05853_back p0: 14
+  SB2_P05853_fwd p0: 0 / össz 0
+  SB2_P05854_fwd p0: 0 / össz 0
+  SB2_P05855_fwd p0: 0 / össz 0
+  SB2_P05862_back p0: 48
+  SB2_P05862_back p1: 12
+  SB2_P05862_fwd p0: 1 / össz 1
+  SB2_P05900_fwd p0: 0 / össz 0
+  SB2_P07199_back p0: 6
+  SB2_P07199_fwd p0: 0 / össz 0
+  SB2_P07203_fwd p0: 0 / össz 0
+  SB2_P07454_back p0: 14
+  SB2_P07454_fwd p0: 0 / össz 0

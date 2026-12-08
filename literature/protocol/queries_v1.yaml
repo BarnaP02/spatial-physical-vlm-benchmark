@@ -1,0 +1,97 @@
+# Keresési lekérdezések – TASK 01
+# Minden lekérdezés: `must` = ÉS-kapcsolatú feltételek listája; egy feltétel = kifejezések VAGY-csoportja.
+# `$név` hivatkozás a `sets` alatti csoportra. Új lekérdezés: új id, `added` dátum és `why` indoklás.
+# Már lefutott lekérdezést NE módosíts; helyette új id-t vegyél fel (a napló id alapján folytat).
+
+version: 1
+created: 2026-09-28
+date_from: 2023-01-01
+
+sets:
+  model:
+    - vision-language model
+    - vision-language models
+    - vision language model
+    - vision language models
+    - VLM
+    - VLMs
+    - multimodal large language model
+    - multimodal large language models
+    - multi-modal large language model
+    - MLLM
+    - MLLMs
+    - large multimodal model
+    - large multimodal models
+    - LMM
+    - LMMs
+    - multimodal language model
+    - multimodal language models
+    - multimodal foundation model
+    - multimodal foundation models
+  spatial_any:
+    - spatial reasoning
+    - spatial understanding
+    - spatial relation
+    - spatial relations
+    - spatial relationship
+    - spatial relationships
+    - spatial intelligence
+  physical_any:
+    - physical reasoning
+    - physical commonsense
+    - intuitive physics
+    - physical understanding
+    - physical properties
+    - material properties
+    - object properties
+    - physical world
+  affordance_any:
+    - affordance
+    - affordances
+
+queries:
+  # --- A) Térbeli ---
+  - {id: A01, group: A, must: [[spatial reasoning], $model]}
+  - {id: A02, group: A, must: [[spatial understanding], $model]}
+  - {id: A03, group: A, must: [[spatial relation, spatial relations, spatial relationship, spatial relationships], $model]}
+  - {id: A04, group: A, must: [[mental rotation], $model]}
+  - {id: A05, group: A, must: [[egocentric, allocentric], $model]}
+  - {id: A06, group: A, must: [[perspective taking, perspective-taking, viewpoint], $model]}
+  - {id: A07, group: A, must: [[navigation], $model]}
+  - {id: A08, group: A, must: [[3D spatial, 3D understanding, 3D reasoning], $model]}
+  - {id: A09, group: A, must: [[visuospatial, visual-spatial, visual spatial], $model]}
+  - {id: A10, group: A, must: [[spatial intelligence, spatial cognition, spatial awareness], $model]}
+  - {id: A11, group: A, must: [[depth perception, relative depth, distance estimation], $model]}
+  - {id: A12, group: A, must: [[cognitive map, cognitive maps, mental model of space], $model]}
+  # --- B) Fizikai ---
+  - {id: B01, group: B, must: [[physical reasoning, physics reasoning], $model]}
+  - {id: B02, group: B, must: [[intuitive physics], $model]}
+  - {id: B03, group: B, must: [[physical commonsense], $model]}
+  - {id: B04, group: B, must: [[physical world understanding, physical understanding, physical world], $model]}
+  - {id: B05, group: B, must: [[object properties, physical properties, physical property], $model]}
+  - {id: B06, group: B, must: [[physical dynamics, dynamics prediction, object dynamics], $model]}
+  - {id: B07, group: B, must: [[stability], $model]}
+  - {id: B08, group: B, must: [[collision, collisions], $model]}
+  - {id: B09, group: B, must: [[material properties, material property, materials], $model]}
+  - {id: B10, group: B, must: [[physical plausibility, physically plausible, physical laws], $model]}
+  - {id: B11, group: B, must: [[mass, weight, friction, elasticity], [physical], $model]}
+  # --- C) Affordance / embodied ---
+  - {id: C01, group: C, must: [$affordance_any, $model]}
+  - {id: C02, group: C, must: [[affordance grounding, affordance detection, affordance reasoning], $model]}
+  - {id: C03, group: C, must: [[embodied reasoning], $model]}
+  - {id: C04, group: C, must: [[embodied cognition], $model]}
+  - {id: C05, group: C, must: [[symbol grounding], $model]}
+  - {id: C06, group: C, must: [[grasp, grasping], $model]}
+  - {id: C07, group: C, must: [[embodied question answering, embodied benchmark, embodied evaluation], $model]}
+  # --- D) Kombinált (térbeli ÉS fizikai/affordance) ---
+  - {id: D01, group: D, must: [[spatial and physical reasoning, spatial and physical, physical and spatial, spatio-physical, spatial-physical], $model]}
+  - {id: D02, group: D, must: [$spatial_any, $physical_any, $model]}
+  - {id: D03, group: D, must: [$spatial_any, $affordance_any, $model]}
+  - {id: D04, group: D, must: [[physically grounded, physically-grounded, physical grounding], [spatial], $model]}
+  - {id: D05, group: D, must: [[spatial], [physical, physics], [benchmark, evaluation, dataset], $model]}
+  - {id: D06, group: D, must: [[spatial], [affordance, affordances], [benchmark, evaluation, dataset]]}
+  - {id: D07, group: D, must: [[embodied], [spatial], [physical, physics], $model]}
+  # --- E) Kiegészítő: hibaelemzés ---
+  - {id: E01, group: E, must: [[hallucination, hallucinations], [spatial], $model]}
+  - {id: E02, group: E, must: [[failure mode, failure modes, failure analysis, error analysis], [spatial, physical, physics], $model]}
+  - {id: E03, group: E, must: [[blind spot, blind spots, are blind, shortcomings, limitations], [spatial, physical], $model]}

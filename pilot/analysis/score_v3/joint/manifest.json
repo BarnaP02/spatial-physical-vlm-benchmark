@@ -1,0 +1,42 @@
+{
+  "boot_n": 10000,
+  "boot_seed": 1,
+  "score_v3_sha256": "6f4f95d45be2d1a5c4377c6361207ad5f2129b43762bddc078996cf9a505c298",
+  "inputs": {
+    "pc_v3": {
+      "calls.csv": "f508418d29b86ca4688b91b6048e52905a8a6095885cfde7f8558e2613bafee6",
+      "items.csv": "9f4741856e136e459229e10aee566ff7f62e2bc5bc00e327199fd52f2342ecbd",
+      "manifest.json": "de248d1318ff4a63149e2b9a342ab12954723b9f505e7356df0a16df1351ad89"
+    },
+    "pc_alt_v3": {
+      "calls.csv": "fb6ea574f912ba1acb7bb60ea347b9136cc73be43db37776e721a7149afb1132",
+      "items.csv": "ad6f00a42812dd133024795df2494797d9ea134c27cd23c7d9a245094e7bba5e",
+      "manifest.json": "7087447b6b96e0bf7a53dcbe478e46d822fcac8eb5e8255bf0c1a682ddef0518"
+    },
+    "main_v3": {
+      "calls.csv": "6f94f34143c2ee847c0484e155e085277008fcfd3b746156aa0ed4bac2109928",
+      "items.csv": "69b3bdd44292e52968b6268ac0bab39bbbe1e813b1d0e1fe98c18ec18d5b3f3a",
+      "manifest.json": "ddf6d995560020480daffde1bbc3c5371e4ab5bba0b97dae89cfc786a4d40b5c"
+    },
+    "trap_v3": {
+      "calls.csv": "68d93fa0756418b51362f05a7212957440f2ef5105e52f071cf387ae5eb1e151",
+      "items.csv": "3ecc38af0dba3be0c7510888d1d354f6887ef7f6c752658e35ded3286d8b1b04",
+      "manifest.json": "38aa5b9be4f4bf708310f5b7d6c3d2d1714f805be0ae1dd53038af20d2793375"
+    },
+    "b_pc_v3": {
+      "calls.csv": "df8b03717637ee8dc4af08b1537caf515beba366b921887fe435bdfd28e78b1b",
+      "items.csv": "93bded10f10cb35805fce55f51e488780b43aba96983d54ab3cd60d31b257384",
+      "manifest.json": "bf0c9f7d9b0d4c263bcefe8d874fcea8983fc466d5e6cdd12e87e6067def217f"
+    },
+    "b_pc_alt_v3": {
+      "calls.csv": "e694c794737dae3bb393e186ff69477cd8bc2883e60947c2355a36e50a1f4e62",
+      "items.csv": "4c0f462da40fe4d83d2d558139640a8803075a7fa82a8e233d0c43222bf2a335",
+      "manifest.json": "eb97fd760e04694c2ece9842f8e27b2f6c71c630941869db1a1efd38fb721fde"
+    },
+    "b_main_v3": {
+      "calls.csv": "68d13c273ade68054e99922035c75ed1ab532e07ae9d732b82edc65383466a98",
+      "items.csv": "5857ebfeff49d05d5e90aef5b621db18b32b8ada74b0b756b1b44f03715d02ce",
+      "manifest.json": "a90333b235590cde25e08d64ea1bc4c0df75435579b8463150505111e0b89a99"
+    }
+  }
+}

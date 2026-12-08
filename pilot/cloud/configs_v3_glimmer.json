@@ -1,0 +1,28 @@
+{
+  "plan": "A nagy futtatás (run_log 2026-11-22): Glimmer (think low), items/v3 (A, csapdakör) és items/v2 (B); szakaszonként R: PC 3, fő 10, csapda 20; alt (a): PC alt minden PC-itemre, fő alt mintán (A 24, B 10), csapda alt 12 itemen; a beállítások a 2026-11-16-i Glimmer-mérésből (num_ctx 8192, num_predict 6000, timeout 600 s, 1 szelet). Sorrend: PC-k, PC alt, fő körök, csapdakör.",
+  "defaults": {
+    "repeats": 10,
+    "num_predict": 6000,
+    "num_ctx": 8192,
+    "timeout": 600,
+    "model": "muse-glimmer:30b",
+    "think": "low",
+    "shards": 1
+  },
+  "configs": [
+    {"name": "VP", "ollama": {"OLLAMA_NUM_PARALLEL": 1, "OLLAMA_MAX_LOADED_MODELS": 1},
+     "runs": [{"phase": "pc_v3", "repeats": 3}]},
+    {"name": "VBP", "ollama": {"OLLAMA_NUM_PARALLEL": 1, "OLLAMA_MAX_LOADED_MODELS": 1},
+     "runs": [{"phase": "b_pc_v3", "repeats": 3}]},
+    {"name": "VPA", "ollama": {"OLLAMA_NUM_PARALLEL": 1, "OLLAMA_MAX_LOADED_MODELS": 1},
+     "runs": [{"phase": "pc_alt_v3", "repeats": 3}]},
+    {"name": "VBPA", "ollama": {"OLLAMA_NUM_PARALLEL": 1, "OLLAMA_MAX_LOADED_MODELS": 1},
+     "runs": [{"phase": "b_pc_alt_v3", "repeats": 3}]},
+    {"name": "VM", "ollama": {"OLLAMA_NUM_PARALLEL": 1, "OLLAMA_MAX_LOADED_MODELS": 1},
+     "runs": [{"phase": "main_v3", "repeats": 10}]},
+    {"name": "VBM", "ollama": {"OLLAMA_NUM_PARALLEL": 1, "OLLAMA_MAX_LOADED_MODELS": 1},
+     "runs": [{"phase": "b_main_v3", "repeats": 10}]},
+    {"name": "VT", "ollama": {"OLLAMA_NUM_PARALLEL": 1, "OLLAMA_MAX_LOADED_MODELS": 1},
+     "runs": [{"phase": "trap_v3", "repeats": 20}]}
+  ]
+}

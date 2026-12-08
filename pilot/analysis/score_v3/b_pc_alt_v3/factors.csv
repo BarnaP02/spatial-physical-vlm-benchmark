@@ -1,0 +1,4 @@
+model,type,variant,factor,value,n_items,n_scenes,accuracy,k,ci_low,ci_high
+muse-glimmer:30b low,B-PC-2,alt,difficulty,easy,20,20,1.0,1.0,1.0,1.0
+muse-glimmer:30b low,B-PC-2,alt,difficulty,hard,20,20,1.0,1.0,1.0,1.0
+muse-glimmer:30b low,B-PC-2,alt,scene_kind,panel,40,40,1.0,1.0,1.0,1.0

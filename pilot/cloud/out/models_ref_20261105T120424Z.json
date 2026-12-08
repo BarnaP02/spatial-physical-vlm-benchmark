@@ -1,0 +1,24 @@
+{
+  "created": "2026-11-05T12:04:24.091724+00:00",
+  "ollama_version": "0.40.0",
+  "models": {
+    "qwen3.8:27b": {
+      "digest": "aaee06c39dcf2437cde036998d960e1fc1494b8191be7cc9657d01e509097813",
+      "blobs": [
+        "ac3714bfdddeca31351f2752bf1a63f266f4df87c0b68c895e44945ca704448e",
+        "f5f1dd8920d417aac2718b0bda3403da274301efdd6760b4f0f4b864ff2ad57d"
+      ],
+      "template_sha256": "b507b9c2f6ca642bffcd06665ea7c91f235fd32daeefdf875a0f938db05fb315",
+      "parameters": "min_p                          0\npresence_penalty               0\nrepeat_penalty                 1\ntemperature                    1\ntop_k                          20\ntop_p                          0.95\ndraft_num_predict              4"
+    },
+    "ornith-1.5:9b": {
+      "digest": "e5df7dcdd8a263994df62d610317e07be0d6af23f96fcbd8543273058fce575e",
+      "blobs": [
+        "2635637dd72b4d39a97331373a73366b69a0a6a14151b2a1da0a97b311e2461f",
+        "852922174ee4f76621df26105333f1dfe2171cdfb60ebe5a4b013836681a8a77"
+      ],
+      "template_sha256": "f55f52930aa8bf44ab5cb85f99370fcc3c56e9a85640b812086d5330bce5d86b",
+      "parameters": ""
+    }
+  }
+}

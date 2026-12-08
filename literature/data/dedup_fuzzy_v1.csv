@@ -1,0 +1,42 @@
+duplicate_id,canonical_id,confidence,reason
+P04873,P00113,biztos,címváltozat (Towards/Toward)
+P04958,P00286,biztos,azonos cím (LaTeX-kódolás eltér)
+P04937,P00475,biztos,rövidített címváltozat; ugyanaz a mű
+P04943,P00533,biztos,azonos cím
+P06649,P00548,biztos,azonos szerzők; arXiv vs 3DV 2026 publikált változat
+P04871,P00638,biztos,azonos cím (kötőjelezés)
+P04855,P00670,biztos,azonos szerzők; arXiv vs ACM MM publikált változat (címváltozás)
+P04981,P00730,biztos,azonos cím (idézőjel-kódolás)
+P05272,P01511,biztos,azonos cím
+P05247,P01587,biztos,azonos cím
+P05619,P01988,valószínű,azonos szerzők; arXiv vs Scientific Reports (lehet bővített változat)
+P05725,P02027,biztos,címváltozat (NavA^3 előtag)
+P05383,P02140,biztos,azonos cím
+P05403,P02160,biztos,azonos szerzők; arXiv vs IROS 2025
+P05366,P02196,biztos,azonos mű (VLM-GroNav előtag)
+P05877,P02659,biztos,azonos cím ([Feature] címke)
+P05955,P03722,valószínű,azonos szerző; Zenodo verziók eltérő címmel (Reports/Computation)
+P07289,P03722,valószínű,kódrepó rekord ugyanahhoz a műhöz
+P07285,P03740,biztos,azonos cím
+P07299,P03740,biztos,konferencia-program rekord (sorszám-előtag)
+P07381,P03934,biztos,azonos cím (kisbetűs)
+P07458,P03987,biztos,konferencia-program rekord (sorszám-előtag)
+P05867,P04933,biztos,azonos mű (XaiR előtag)
+P05400,P05372,biztos,azonos cím (kis-nagybetű)
+P05510,P05395,biztos,azonos cím (MLLM/MLLMs)
+P05618,P05611,biztos,konferencia-program rekord (sorszám-előtag)
+P05813,P05800,biztos,azonos mű (IndVisSGG előtag)
+P05230,P01305,valószínű,azonos szerzők; rövidített címváltozat
+P05444,P02186,valószínű,majdnem azonos cím; átfedő szerzők (Yuan; Khorrami); ICARA vs LNCS változat
+P07455,P03975,biztos,azonos szerzők; NoisyEQA publikált változat
+P05395,P00399,valószínű,azonos szerzők; címváltozat (City Navigation in the Wild)
+P05507,P02025,valószínű,azonos első szerzők; címváltozat
+P09273,P00890,valószínű,3DBench; azonos szerzők más sorrendben
+P04903,P00442,valószínű,azonos szerzőlista; arXiv (Perceptual Taxonomy) vs LNCS 2026 (PercepTax) címváltozat
+P10365,P02371,biztos,LLaVA-3D; azonos cím és szerzők (no-abstract rekord)
+P11070,P10922,valószínű,ComPhy folyóirat-bővítés; azonos első szerző
+P11814,P11591,biztos,Afford-X; azonos szerzők; publikált változat előtag nélkül
+P11375,P04840,valószínű,SEED-Bench; azonos első szerző; konferencia/bővített változat
+P06607,P06601,biztos,OpenSeeSimE; azonos szerzők; címváltozat
+P11723,P11539,biztos,AeroVerse; azonos cím (2026-os változat)
+P05141,P05140,biztos,SpatialLogic-Bench konferencia-program rekord

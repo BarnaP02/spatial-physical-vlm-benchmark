@@ -1,0 +1,38 @@
+
+=== C1 (16:19:19 UTC) ===
+bemelegítés: qwen3.8:27b 58.4 s
+1 szelet fut; naplók: runs/_logs/calib_r2/C1
+összefoglaló: runs/_env/launch_C1_20261105T162909Z.json
+C1: kész; falióra 526.6 s
+
+=== C1r (16:29:09 UTC) ===
+bemelegítés: qwen3.8:27b 7.2 s
+1 szelet fut; naplók: runs/_logs/calib_r2/C1r
+összefoglaló: runs/_env/launch_C1r_20261105T163204Z.json
+C1r: kész; falióra 162.0 s
+
+=== C2 (16:32:04 UTC) ===
+bemelegítés: qwen3.8:27b 7.2 s
+2 szelet fut; naplók: runs/_logs/calib_r2/C2
+összefoglaló: runs/_env/launch_C2_20261105T164019Z.json
+C2: kész; falióra 482.5 s
+
+=== C3 (16:40:19 UTC) ===
+bemelegítés: qwen3.8:27b 7.0 s
+4 szelet fut; naplók: runs/_logs/calib_r2/C3
+összefoglaló: runs/_env/launch_C3_20261105T164817Z.json
+C3: kész; falióra 464.2 s
+
+=== C4 (16:48:17 UTC) ===
+bemelegítés: ornith-1.5:9b 11.0 s
+1 szelet fut; naplók: runs/_logs/calib_r2/C4
+összefoglaló: runs/_env/launch_C4_20261105T170216Z.json
+C4: kész; falióra 822.9 s
+
+=== C5 (17:02:16 UTC) ===
+bemelegítés: ornith-1.5:9b 3.9 s
+4 szelet fut; naplók: runs/_logs/calib_r2/C5
+összefoglaló: runs/_env/launch_C5_20261105T171555Z.json
+C5: kész; falióra 809.1 s
+
+Minden konfiguráció kész.

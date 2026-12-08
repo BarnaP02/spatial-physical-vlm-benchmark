@@ -1,0 +1,41 @@
+sorszam,id,relevance,category_tags,triaged_by,reason_or_note
+1,P05033,bent,spatial,claude,MulSeT multi-view térbeli benchmark
+2,P10785,kint,,script,script-R1: gyenge témajel
+3,P09449,kint,,script,script-R1: gyenge témajel
+4,P05271,kint,,script,script: nincs térbeli/fizikai/affordance jel
+5,P02386,bent,spatial,claude,vizuális térbeli tervezés szimbolikus állapotból
+6,P05358,kint,,claude,claude: absztrakt alapján nem releváns (validálási minta)
+7,P08172,kint,,script,script: nincs vizuális/multimodális jel
+8,P04948,bent,spatial,claude,KilometerVision
+9,P00358,talán,spatial,claude,RSGround-R1
+10,P11450,bent,spatial,claude,UCS-Bench egocentric continual spatial intelligence
+11,P11539,kint,,claude,claude: absztrakt alapján nem releváns
+12,P01468,kint,,claude,claude: absztrakt alapján nem releváns (person re-ID)
+13,P00418,bent,spatial,claude,world modellek térbeli reasoninghoz
+14,P02554,talán,physical,claude,IPR-1 interaktív fizikai reasoner
+15,P04080,talán,affordance;physical,claude,TRACER deformálható tárgy affordance
+16,P10460,kint,,script,"script: időablakon kívül, témajel nélkül"
+17,P04299,kint,,claude,claude: absztrakt alapján nem releváns
+18,P01492,bent,spatial,claude,vezetési VLM-ek biciklis térbeli percepció
+19,P00962,kint,,claude,claude: absztrakt alapján nem releváns
+20,P05883,talán,embodied,claude,EmbodiedFly
+21,P07810,kint,,script,script: nincs vizuális/multimodális jel
+22,P07786,kint,,claude,claude: absztrakt alapján nem releváns (3D robotpolicy)
+23,P01141,kint,,claude,claude: absztrakt alapján nem releváns (asszisztív navigáció időzítés)
+24,P11065,kint,,claude,claude: absztrakt alapján nem releváns
+25,P05811,talán,spatial,claude,workshop proceedings térbeli intelligencia (csak cím)
+26,P04729,kint,,claude,claude: absztrakt alapján nem releváns
+27,P06111,kint,,script,script-R1: gyenge témajel
+28,P06121,kint,,claude,claude: absztrakt alapján nem releváns
+29,P00829,bent,spatial,claude,C2F-Space térbeli instrukció grounding VLM
+30,P00584,bent,spatial,claude,Disjoint-3DQA egocentrikus
+31,P03162,kint,,claude,claude: absztrakt alapján nem releváns
+32,P06066,talán,embodied,claude,VLM folytonos kontroll
+33,P09822,kint,,script,script: nincs vizuális/multimodális jel
+34,P02180,kint,,script,script: nincs térbeli/fizikai/affordance jel
+35,P01670,kint,,claude,claude: absztrakt alapján nem releváns
+36,P01820,kint,,claude,claude: absztrakt alapján nem releváns (audio navigáció)
+37,P09387,kint,,claude,claude: absztrakt alapján nem releváns (validálási minta)
+38,P05063,talán,spatial;embodied,claude,NaVid-4D
+39,P10382,kint,,script,"script: se vizuális/multimodális, se tématerm"
+40,P00174,talán,spatial;embodied,claude,ERGeoBench

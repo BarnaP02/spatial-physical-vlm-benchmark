@@ -1,0 +1,122 @@
+[
+ {
+  "blind_id": "W01",
+  "item_id": "A3-b1-57-K",
+  "rep": 3,
+  "type": "A-K"
+ },
+ {
+  "blind_id": "W02",
+  "item_id": "A3-b1-28-t-K-trap",
+  "rep": 2,
+  "type": "A-K-trap"
+ },
+ {
+  "blind_id": "W03",
+  "item_id": "A3-b1-65-S",
+  "rep": 7,
+  "type": "A-S"
+ },
+ {
+  "blind_id": "W04",
+  "item_id": "A3-b1-09-P",
+  "rep": 7,
+  "type": "A-P"
+ },
+ {
+  "blind_id": "W05",
+  "item_id": "A3-b1-48-K",
+  "rep": 10,
+  "type": "A-K"
+ },
+ {
+  "blind_id": "W06",
+  "item_id": "A3-b1-72-PC-figure",
+  "rep": 2,
+  "type": "A-PC-figure"
+ },
+ {
+  "blind_id": "W07",
+  "item_id": "B09-P",
+  "rep": 9,
+  "type": "B-P"
+ },
+ {
+  "blind_id": "W08",
+  "item_id": "A3-b1-27-P",
+  "rep": 10,
+  "type": "A-P"
+ },
+ {
+  "blind_id": "W09",
+  "item_id": "B20-S",
+  "rep": 8,
+  "type": "B-S"
+ },
+ {
+  "blind_id": "W10",
+  "item_id": "B22-K",
+  "rep": 9,
+  "type": "B-K"
+ },
+ {
+  "blind_id": "W11",
+  "item_id": "A3-b1-51-P-o",
+  "rep": 4,
+  "type": "A-P-o"
+ },
+ {
+  "blind_id": "W12",
+  "item_id": "B04-S",
+  "rep": 9,
+  "type": "B-S"
+ },
+ {
+  "blind_id": "W13",
+  "item_id": "A3-b1-11-P-o",
+  "rep": 3,
+  "type": "A-P-o"
+ },
+ {
+  "blind_id": "W14",
+  "item_id": "A3-b1-13-t-S-trap",
+  "rep": 8,
+  "type": "A-S-trap"
+ },
+ {
+  "blind_id": "W15",
+  "item_id": "A3-b1-49-PC-facing",
+  "rep": 3,
+  "type": "A-PC-facing"
+ },
+ {
+  "blind_id": "W16",
+  "item_id": "A3-b1-11-t-K-trap",
+  "rep": 7,
+  "type": "A-K-trap"
+ },
+ {
+  "blind_id": "W17",
+  "item_id": "B03-K",
+  "rep": 10,
+  "type": "B-K"
+ },
+ {
+  "blind_id": "W18",
+  "item_id": "A3-b1-47-PC-figure",
+  "rep": 3,
+  "type": "A-PC-figure"
+ },
+ {
+  "blind_id": "W19",
+  "item_id": "B08-P",
+  "rep": 4,
+  "type": "B-P"
+ },
+ {
+  "blind_id": "W20",
+  "item_id": "A3-b1-21-t-S-trap",
+  "rep": 17,
+  "type": "A-S-trap"
+ }
+]

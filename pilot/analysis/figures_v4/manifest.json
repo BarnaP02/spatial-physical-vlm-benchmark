@@ -1,0 +1,14 @@
+{
+ "script_sha256": "98731967a2925d30e6d8a105ee8db9e56c364dff00d54f897be0044c574c1ee1",
+ "figures_v3_sha256": "6ca7affca9efa65bfcafd4b2566b02b0712b854a95fe18b83fef7b08bde797b4",
+ "matplotlib": "3.11.2",
+ "inputs": {
+  "analysis/composition_v3/composition.csv": "4df196de27d5598b233f25c742e74cc3cdc8495b24bf03a73b4f667c8e6aa100",
+  "analysis/error_codes_v3/codes_v3.csv": "8d2796b35febbe0904d05c9666031e13cb79ca59d1386f604a85d798b4b6094e",
+  "analysis/mapping_v3/calls.csv": "6d757545d6f69ef3b4c11900303fd40ff65a284f5d3d085228ac9f6c7a4ee521",
+  "analysis/score_v3/main_v3/factors.csv": "d0f2a639221311ac16750505b2dc5361ae7aa8cb0b4a59205743ac841094b06e",
+  "analysis/score_v3/main_v3/factors_cross.csv": "6be3b26c2ac09fc5f9e1236350230e2757bfdfa3ef45b4fb96294ad143446cba",
+  "analysis/score_v3/main_v3/summary.csv": "4aa975880b674740ed668933c5afb11c0774943f058b9d875c1b495f76ab41cd",
+  "analysis/score_v3/trap_v3/factors.csv": "26c8efcc2c5161606a8ec34dc0c13b1efa2acaa805237979374fc3983eecbe31"
+ }
+}

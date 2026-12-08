@@ -1,0 +1,11 @@
+model,type,expect,level,role,n_pairs,both_correct,both_correct_lo,both_correct_hi,relation_ok,relation_ok_lo,relation_ok_hi,stuck,stuck_lo,stuck_hi
+muse-glimmer:30b low,A-K-trap,flip,easy,fő,12,0.2087,0.1206,0.306,0.3258,0.2092,0.4367,0.6742,0.5633,0.7908
+muse-glimmer:30b low,A-K-trap,flip,összevont,fő,12,0.2087,0.1206,0.306,0.3258,0.2092,0.4367,0.6742,0.5633,0.7908
+muse-glimmer:30b low,A-P-o-trap,same,easy,kontroll,12,0.9792,0.9542,1.0,0.9792,0.9542,1.0,,,
+muse-glimmer:30b low,A-P-o-trap,same,összevont,kontroll,12,0.9792,0.9542,1.0,0.9792,0.9542,1.0,,,
+muse-glimmer:30b low,A-P-trap,same,easy,kontroll,12,0.9833,0.9625,1.0,0.9833,0.9625,1.0,,,
+muse-glimmer:30b low,A-P-trap,same,összevont,kontroll,12,0.9833,0.9625,1.0,0.9833,0.9625,1.0,,,
+muse-glimmer:30b low,A-PC-facing,flip,easy,fő,12,0.2169,0.1017,0.339,0.5046,0.385,0.6021,0.4954,0.3979,0.615
+muse-glimmer:30b low,A-PC-facing,flip,összevont,fő,12,0.2169,0.1017,0.339,0.5046,0.385,0.6021,0.4954,0.3979,0.615
+muse-glimmer:30b low,A-S-trap,flip,easy,fő,12,0.0954,0.0667,0.1233,0.1408,0.1042,0.1825,0.8592,0.8175,0.8958
+muse-glimmer:30b low,A-S-trap,flip,összevont,fő,12,0.0954,0.0667,0.1233,0.1408,0.1042,0.1825,0.8592,0.8175,0.8958

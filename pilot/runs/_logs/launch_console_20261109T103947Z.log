@@ -1,0 +1,14 @@
+
+=== C7 (10:39:47 UTC) ===
+bemelegítés: ornith-1.5:35b 66.1 s
+1 szelet fut; naplók: runs/_logs/calib_r2/C7
+összefoglaló: runs/_env/launch_C7_20261109T105354Z.json
+C7: kész; falióra 775.1 s
+
+=== C8 (10:53:54 UTC) ===
+bemelegítés: muse-glimmer:30b 12.1 s
+1 szelet fut; naplók: runs/_logs/calib_r2/C8
+összefoglaló: runs/_env/launch_C8_20261109T110018Z.json
+C8: kész; falióra 366.9 s
+
+Minden konfiguráció kész.

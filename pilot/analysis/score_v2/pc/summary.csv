@@ -1,0 +1,17 @@
+model,type,variant,n_items,n_calls,accuracy,k,ci_low,ci_high,unparsable,answer_dist
+claude-opus-5-5,A-PC-cube,main,40,400,1.0,1.0,1.0,1.0,0,left 0.500; right 0.500
+claude-opus-5-5,A-PC-figure,main,40,400,1.0,1.0,1.0,1.0,0,away 0.250; toward 0.750
+claude-opus-5-5,B-PC-1,main,10,100,1.0,1.0,1.0,1.0,0,1 0.500; 2 0.500
+claude-opus-5-5,B-PC-2,main,40,400,0.94,0.88,0.89,0.9775,0,1 0.530; 2 0.470
+minicpm-v4.5:8b,A-PC-cube,main,40,1200,1.0,1.0,1.0,1.0,0,left 0.500; right 0.500
+minicpm-v4.5:8b,A-PC-figure,main,40,1200,0.6667,0.3333,0.5742,0.7708,0,away 0.298; toward 0.702
+minicpm-v4.5:8b,B-PC-1,main,10,300,1.0,1.0,1.0,1.0,0,1 0.500; 2 0.500
+minicpm-v4.5:8b,B-PC-2,main,40,1200,0.6267,0.2533,0.5058,0.7442,0,1 0.253; 2 0.747
+ornith-1.5:9b,A-PC-cube,main,40,1200,0.965,0.93,0.9225,0.9925,0,left 0.535; right 0.465
+ornith-1.5:9b,A-PC-figure,main,40,1200,0.6917,0.3833,0.5417,0.8325,0,away 0.398; toward 0.602
+ornith-1.5:9b,B-PC-1,main,10,300,0.84,0.68,0.69,0.97,0,1 0.533; 2 0.467
+ornith-1.5:9b,B-PC-2,main,40,1200,0.995,0.99,0.98,1.0,0,1 0.505; 2 0.495
+qwen3.8:27b,A-PC-cube,main,40,400,1.0,1.0,1.0,1.0,0,left 0.500; right 0.500
+qwen3.8:27b,A-PC-figure,main,40,400,0.8775,0.755,0.68,1.0,0,away 0.273; toward 0.728
+qwen3.8:27b,B-PC-1,main,10,100,0.81,0.62,0.58,1.0,0,1 0.450; 2 0.550
+qwen3.8:27b,B-PC-2,main,40,400,0.8875,0.775,0.72,1.0,0,1 0.512; 2 0.487

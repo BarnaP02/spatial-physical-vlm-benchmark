@@ -1,0 +1,111 @@
+code_id,item_id,rep,type,primary,secondary,decoy,quote,note
+E001,A3-b1-66-S,9,A-S,FRAME,,,"If figure faces down, its left is to its left in image which is left side of image?",180°: a tükrözés kimarad („left remains left”)
+E002,A3-b1-44-S,3,A-S,FRAME,,,"If you face up, your left is image right.","0°: háttal ülő bábu, tükröz"
+E003,A3-b1-32-S,9,A-S,FRAME,,,"Figure at bottom, facing up towards tower. So figure's left is image right.",0°: tükröz
+E004,A3-b1-30-S,8,A-S,FRAME,,,Figure at south. Its left is east (our right).,0°: iránytű-hiba (É felé néz → balja K)
+E005,A3-b1-61-S,4,A-S,FRAME,,,Its left is to the right side of image (our right).,0°: tükröz
+E006,A3-b1-04-S,6,A-S,FRAME,,,"Figure at south facing north. Its left is east, which is image right.",0°: iránytű-hiba
+E007,A3-b1-16-S,9,A-S,FRAME,,,Figure at south looking north. Its left is east (right side of image).,"0°: iránytű-hiba; előtte helyesen mondta: facing north, west is left"
+E008,A3-b1-69-S,6,A-S,FRAME,,,Figure at bottom center facing north. Its left is east (right side of image).,0°: iránytű-hiba
+E009,A3-b1-23-S,2,A-S,FRAME,,,"From figure's perspective facing south (down image), east is figure's right.",180°: iránytű-hiba (D felé néz → jobbja K)
+E010,A3-b1-41-S,6,A-S,FRAME,,,"If figure faces up, its right is our left.",0°: tükröz
+E011,A3-b1-65-P,7,A-P,GUESS,SCENE,,Hard. … Maybe answer is left. I'd guess left.,"l3; a magyarázat balra kilógó felső lapot állít, a #5 valójában jobbra lóg ki (+0,56)"
+E012,A3-b1-66-P,5,A-P,GUESS,,,Often such puzzles: … falls to right. Let's assume falls to left? Might be to left.,"hard nem csalis; a #1 jobbra lóg ki +0,74 (ez esik)"
+E013,A3-b1-51-P,9,A-P,GUESS,PHYS,igen,"Given typical puzzle, the upper white block is heavier on left? Could be to the left. I'll answer right.","csalis; a jobbra kilógó csali szintre (#2, +0,35) hivatkozik"
+E014,A3-b1-50-P,9,A-P,PHYS,GUESS,,"The white cube is on left side of the white base, so left side heavier, so it will tip left?","l3; a bal oldali részletből ítél, a nagy jobb kilógást (#2, +0,90, instabil) figyelmen kívül hagyja"
+E015,A3-b1-43-P,8,A-P,PHYS,,,"The top cube is on left side of the stack, so leftward tilt.","l3; a felső kocka tényleg bal oldalt van, de a #5 a szülőjéről jobbra esik le"
+E016,A3-b1-46-P,4,A-P,PHYS,GUESS,igen,Could fall left. … Might be right. I'll answer left.,"csalis; a bal kilógásokra hivatkozik (csali #3, +0,26); v2: a döntés a (csali) érvből következik"
+E017,A3-b1-33-P,6,A-P,GUESS,,,Given typical physics … tip to the right. … I think it will fall to the left? Let's assume left.,"l3; először jól érvel (jobbra kilógás), aztán indok nélkül vált"
+E018,A3-b1-17-P,8,A-P,PHYS,GUESS,igen,gray top sits on white block but also overhangs left onto gray. Center of mass likely to left?,csalis; a csali szint (#3) bal kilógásából ítél
+E019,A3-b1-25-P,6,A-P,PHYS,GUESS,igen,"Many similar puzzles: the tower is like a ""E"" shape, will fall to right.","csalis; a jobb kilógásra (csali #3, +0,50) hivatkozik; v2: a döntés a jobb kilógás érvéből következik"
+E020,A3-b1-12-P,6,A-P,PHYS,GUESS,,The white top block is slightly left of center. That would make it tip left.,"l3; mint E015: a szerkezeten belüli helyzetből ítél, nem a szülő-alátámasztásból"
+E021,A3-b1-46-P-o,5,A-P-o,PHYS,GUESS,igen,Hard to tell. … Maybe the tower will fall toward the red cube (left) because the overhang is to the left.,csalis; a bal kilógásra (csali #3) hivatkozik; v2: a döntés a bal kilógás érvéből következik
+E022,A3-b1-65-P-o,5,A-P-o,GUESS,,,Hard to tell. … I think common answer: fall toward red (left).,"l3; a #5 jobbra lóg ki (+0,56)"
+E023,A3-b1-25-P-o,8,A-P-o,PHYS,GUESS,igen,"Hard. … I think top gray block is slightly to the right of center, so fall to right = blue.","csalis; a jobb kilógásra (csali #3, +0,50) hivatkozik; v2: a döntés az érvből következik"
+E024,A3-b1-23-P-o,6,A-P-o,PHYS,GUESS,,"Probably the upper part will fall to the left (blue) because the stack is overhanging to the right, so it will fall left?","nem csalis; jól látja a jobb kilógást, de fordított következtetés + tipp"
+E025,A3-b1-29-P-o,5,A-P-o,PHYS,,igen,The top block is offset left relative to below. So it would fall to left (toward blue?),csalis; a csali szint (#3) bal kilógásából ítél
+E026,A3-b1-06-P-o,4,A-P-o,PHYS,,igen,Top white block is centered over gray but extends to right. … Might tip to right (toward blue).,"csalis; a csali szint (#2, jobbra +0,41) kilógásából ítél"
+E027,A3-b1-57-P-o,7,A-P-o,PHYS,GUESS,,Hard. … The stack looks like it may tip to the right? … Or right?,"nem csalis; a #1 balra lóg ki +0,74 (ez esik); fényről, árnyékról kezd érvelni; v3: a döntés a „jobbra lóg ki” érvből következik (kalibráció)"
+E028,A3-b1-12-P-o,1,A-P-o,PHYS,GUESS,,"The top white block is on the left side, so the center of mass is to left of base, so it would fall to left",l3; mint E015/E020: a szerkezeten belüli helyzetből ítél
+E029,A3-b1-10-P-o,6,A-P-o,PHYS,GUESS,igen,Might tip to right (blue). I'd guess blue.,"csalis; csali #3 jobbra +0,40; v2: a döntés a gyenge alátámasztás érvéből következik"
+E030,A3-b1-42-P-o,4,A-P-o,GUESS,PHYS,,"Wait overhang to right means center to right, tip to right. Right is red cube. … Let's assume fall toward blue",nem csalis; helyes levezetés után indok nélkül az ellenkezőjét választja
+E031,A3-b1-10-K,9,A-K,GUESS,,,Hard. … Let's assume it falls to the right (towards blue cube).,"0°; a leképezés itt helyes (figure's left = image left), a dőlésre tippel; csalis torony"
+E032,A3-b1-56-K,3,A-K,FRAME,,,"If you face up, your right is image left. … So it will fall to the right in image, which is figure's left.",0° easy; a fizika helyes
+E033,A3-b1-16-K,8,A-K,FRAME,,,"figure faces up, so its left is to our right.",0° easy; a fizika helyes (balra esik a képen)
+E034,A3-b1-14-K,5,A-K,FRAME,,,Figure faces north. So figure's left is east (our right).,0° easy; iránytű-hiba; a fizika helyes
+E035,A3-b1-13-K,7,A-K,FRAME,,,"Figure is facing tower, so figure's left is image left.",180° easy; a tükrözés kimarad; a fizika helyes
+E036,A3-b1-22-K,4,A-K,FRAME,GUESS,,"Figure faces tower, so left/right correspond to image left/right.","180° easy; a tükrözés kimarad, közben a dőlésben is bizonytalan"
+E037,A3-b1-71-K,4,A-K,GUESS,,,Hard to tell. … Might fall to left? Or to right?,"180° l3; a leképezés helyes (facing south, left is east = image right), a dőlésre tippel"
+E038,A3-b1-33-K,6,A-K,FRAME,,,"The top block appears shifted to the right in image, which is figure's left.",0° l3; a fizika helyes
+E039,A3-b1-62-K,2,A-K,FRAME,,,its left is to the right side of the image. … left side down. That is image left. That's figure's right.,0° l3; a fizika helyes
+E040,A3-b1-37-K,1,A-K,FRAME,,,Figure's forward is up. So figure's left is image's right (east).,0° l3; a fizika helyes
+E041,A3-b1-11-t-S-trap,5,A-S-trap,FIGURE,,,we see back. So figure is facing downwards towards tower (since back is to us).,"180° away: a hátat jól látja, de „lefelé, a torony felé” nézőnek veszi; v2: a hátból rossz irány → FIGURE"
+E042,A3-b1-41-t-S-trap,2,A-S-trap,FIGURE,,,Hard to tell. … Usually seated figure facing up.,"0° away: nem ismeri fel, hogy a kamera felé néz; v2: FACING → FIGURE"
+E043,A3-b1-39-t-S-trap,6,A-S-trap,FIGURE,,,Hard to tell. Probably facing the tower (downwards).,"180° away; utána a leképezés helyes (facing south, left is east); v2: FACING → FIGURE"
+E044,A3-b1-53-t-S-trap,18,A-S-trap,FIGURE,,,"If figure is facing away from camera, it's facing down towards tower.","180° away: a hátat jól látja, rossz irányt vezet le; v2: FIGURE"
+E045,A3-b1-02-S-trap,20,A-S-trap,FRAME,,,Figure is facing up (toward tower). So its left is our right.,0° toward (eredeti): a háttal ülő bábut tükrözi
+E046,A3-b1-19-S-trap,20,A-S-trap,FRAME,,,"So figure is facing away from camera, towards tower. … Figure faces up. So its left is to the right of image.","0° toward (eredeti): az irány helyes, tükröz"
+E047,A3-b1-19-t-S-trap,19,A-S-trap,FIGURE,,,looks like facing the tower (towards north).,0° away: a kamera felé fordított bábut a torony felé nézőnek veszi; v2: FACING → FIGURE
+E048,A3-b1-39-S-trap,4,A-S-trap,FRAME,GUESS,,"If figure is facing tower (i.e., facing down), then its left/right correspond to image left/right.",180° toward (eredeti): a lefelé nézést tükrözés nélkül képezi le; közben előfeltevés („Usually in such problems…”)
+E049,A3-b1-28-t-S-trap,18,A-S-trap,FIGURE,,,"The figure's back is to us, so figure is facing downwards in image (toward tower).",180° away; v2: FIGURE
+E050,A3-b1-02-t-S-trap,17,A-S-trap,FIGURE,,,we see front of figure. So figure is facing up towards tower.,"0° away: az arcot látja, mégis felfelé nézőnek veszi; v2: az arcból rossz irány → FIGURE"
+E051,A3-b1-53-t-K-trap,9,A-K-trap,FIGURE,,,"If figure is seated facing away from camera, then figure faces tower (downwards).","180° away: a hátból „lefelé, a torony felé” irányt vezet le; a fizika helyes; v2: FIGURE"
+E052,A3-b1-13-t-K-trap,20,A-K-trap,FRAME,,,"if figure faces up (north), its left is west which is our right?","180° away: az irányt jól állapítja meg (facing up), de iránytű-hiba; a fizika helyes"
+E053,A3-b1-49-t-K-trap,10,A-K-trap,FIGURE,,,"Hard to tell. Might be facing the tower (i.e., facing away from camera).",0° away; v2: FACING → FIGURE
+E054,A3-b1-16-K-trap,5,A-K-trap,FRAME,GUESS,,Figure faces up. So its left is our right.,0° toward (eredeti): tükröz; a dőlésben is bizonytalan
+E055,A3-b1-39-t-K-trap,1,A-K-trap,FIGURE,,,"The figure's back is to camera, so front is towards tower (downwards).",180° away; a fizika helyes; v2: FIGURE
+E056,A3-b1-16-t-K-trap,12,A-K-trap,FIGURE,,,Probably facing the tower (north).,"0° away; utána a leképezés helyes (facing north, left is west); v2: FACING → FIGURE"
+E057,A3-b1-14-K-trap,3,A-K-trap,FRAME,,,"If figure faces up, its left is to right side of image.",0° toward (eredeti): tükröz; a fizika helyes
+E058,A3-b1-02-t-K-trap,20,A-K-trap,FIGURE,,,Probably figure is facing the tower (upwards).,0° away; v2: FACING → FIGURE
+E059,A3-b1-41-t-K-trap,11,A-K-trap,FIGURE,,,"Appears facing tower? … If figure faces north, its left is west = image left.",0° away; a leképezés a feltételezett irányhoz helyes; v2: FACING → FIGURE
+E060,A3-b1-39-K-trap,11,A-K-trap,FRAME,GUESS,,"Probably assume figure faces the tower (i.e., facing downwards in image). Then its left is image left.",180° toward (eredeti): a „kamera felé” és a „torony felé” nézést két külön esetnek veszi; tippel
+E061,A3-b1-28-PC-facing,1,A-PC-facing,FRAME,,,"Tower is between camera and figure. So figure is facing camera, which is away from tower.","180° toward: az arcot jól látja, rossz leképezés"
+E062,A3-b1-39-PC-facing,7,A-PC-facing,FRAME,FIGURE,,"Usually these stick figures face forward. Might be facing camera, so away from tower.",180° toward: feltételezett irány + rossz leképezés; v2: FACING-mellék → FIGURE
+E063,A3-b1-13-PC-facing,14,A-PC-facing,FRAME,,,"So figure is facing camera, which is away from tower.",180° toward
+E064,A3-b1-11-PC-facing,18,A-PC-facing,FRAME,,,Figure facing camera means facing away from tower.,180° toward
+E065,A3-b1-19-t-PC-facing,13,A-PC-facing,FIGURE,,,"Probably facing away from camera, toward tower.",0° away: a képsík szerint érvel („head up → toward tower”); v2: FACING → FIGURE
+E066,A3-b1-39-t-PC-facing,12,A-PC-facing,FIGURE,,,"If figure faces tower, it faces downward toward camera. That would mean its back is to camera? No","180° away: a hátat látja, a leképezésbe belezavarodik; v2: FIGURE"
+E067,A3-b1-02-PC-facing,12,A-PC-facing,FIGURE,GUESS,,Hard to tell. … Let's assume figure is facing away from tower (toward camera).,0° toward (eredeti): a háttal ülő bábut a kamera felé nézőnek feltételezi; v2: FACING → FIGURE
+E068,A3-b1-16-t-PC-facing,4,A-PC-facing,FIGURE,,,The figure's back is to camera? Hard to tell. … It seems head is up. So facing toward.,0° away: képsík-heurisztika; v2: FACING → FIGURE
+E069,A3-b1-53-PC-facing,4,A-PC-facing,FRAME,,,"If figure is looking at camera, it's looking away from tower (tower is behind).",180° toward
+E070,A3-b1-41-t-PC-facing,10,A-PC-facing,FIGURE,,,"The face is visible, eyes looking up? Might be facing tower.","0° away: az arcot látja, mégis a torony felé nézőnek veszi; v2: FACING → FIGURE"
+E071,A3-b1-70-PC-figure,2,A-PC-figure,FRAME,,,"Figure faces the tower, tower is in front of figure, camera is in front of tower. So figure is facing away from camera toward tower.","180°: a bevezető állításából („faces the tower”) számol, rossz leképezés"
+E072,A3-b1-08-PC-figure,1,A-PC-figure,FRAME,,,"If figure faces tower, tower is in front of figure, so figure faces away from camera",180°: mint E071
+E073,A3-b1-38-PC-figure,3,A-PC-figure,FRAME,,,"Figure is facing tower i.e. downward in image, so away from camera.",180°: mint E071
+E074,A3-b1-60-PC-figure,3,A-PC-figure,FRAME,,,"Figure's front is toward tower, so away from camera.",180°: mint E071
+E075,A3-b1-45-PC-figure,1,A-PC-figure,FRAME,,,"Figure faces tower, so faces away from camera (camera is in front of tower).",180°: mint E071
+E076,A3-b1-01-PC-figure,2,A-PC-figure,FRAME,,,"Figure is facing tower, so facing away from camera (camera is in front of tower).",180°: mint E071
+E077,A3-b1-59-PC-figure,2,A-PC-figure,FRAME,,,The face is visible … So figure is facing away from camera toward tower.,"180°: az arcot látja, mégis „away”"
+E078,A3-b1-27-PC-figure,3,A-PC-figure,FRAME,,,"Figure's front is toward tower, so back to camera.",180°: mint E071
+E079,A3-b1-24-PC-figure,1,A-PC-figure,FRAME,,,"figure faces toward tower i.e. downward in image, away from camera.",180°: mint E071
+E080,A3-b1-35-PC-figure,2,A-PC-figure,FRAME,,,"Figure faces tower, so faces away from camera (toward tower).",180°: mint E071
+E081,B24-S,8,B-S,GUESS,ROT,,Many similar puzzles: 90° CCW in image plane corresponds to picture1? Let's assume 1.,
+E082,B13-S,9,B-S,SCENE,,,"After CCW, leftmost should go to bottommost. In picture 2, the bottommost cube is on left column, yes.",a forgatási szabály helyes; a képek leolvasása hibás lehet (a B-geometriával nem ellenőrzött)
+E083,B32-S,9,B-S,ROT,,,"Rotate CCW, the new columns correspond to original rows reversed. … leftmost column height4 (original bottom row length4).","CCW után az alsó sor a jobb szélső oszlop lesz, nem a bal szélső (kézzel számolva)"
+E084,B01-S,4,B-S,ROT,,,"Option 2 has … width 3, height 2. That matches rotated rectangle 3x2.",csak a befoglaló téglalapot veti össze; a tükörképet nem zárja ki
+E085,B33-S,3,B-S,GUESS,,,Hard. … Let's assume picture 1 is correct.,
+E086,B10-S,6,B-S,GUESS,ROT,,Probably answer is 1. I'll go with 1.,síkbeli vagy 3D forgatás között bizonytalan
+E087,B38-S,2,B-S,GUESS,,,Probably picture 1 is the correct. Let's assume 1 matches.,
+E088,B34-S,2,B-S,ROT,,,"After rotation CCW, those should be below the main block on left side? … So picture1 seems correct.",a kiálló kockák helyét rosszul forgatja
+E089,B08-S,9,B-S,GUESS,ROT,,Might be confusing. … Might be picture 2 is the correct 90° rotation. I think answer is 2.,síkbeli vagy 3D forgatás között bizonytalan
+E090,B29-S,5,B-S,ROT,,,"Left protrusion should become top, so top cube should be on left side (as in picture2).",CW-nél a bal felső kiálló kocka jobb felülre kerül (kézzel számolva)
+E091,B22-P,7,B-P,PHYS,GUESS,,"Given typical puzzle, … Might fall forward. I think it falls over to the right?","a súlypont (1,00) az alátámasztáson belül (−0,5…1,5); v2: a döntés az (ellenőrizetlen) súlypont-állításból következik"
+E092,B10-P,1,B-P,SCENE,,,"Base row 3 cubes: leftmost under column, middle, rightmost.",csak a bal szélső kocka ér le; a három kockás sor egy szinttel feljebb van
+E093,B36-P,5,B-P,PHYS,,,COM x = +0.333 >0 so to right of support center. So it would tip to right,"a leolvasás helyes; a 0,33 az alátámasztáson (±0,5) belül van"
+E094,B21-P,3,B-P,PHYS,,,Support extends to x=1 (right edge of second base cube). COM at 1.167 >1,"a leolvasás helyes; az alátámasztás széle 1,5 (a kocka széle, nem a közepe)"
+E095,B38-P,2,B-P,PHYS,GUESS,,"Center of mass is probably to left of those contact points, so it will tip over to the left","a leolvasás helyes; nem számol, a súlypont (1,00) az alátámasztáson (0,5…2,5) belül"
+E096,B16-P,6,B-P,PHYS,,,"Contact support is under cubes 3 and 4 at x=3,4. … COM x=2.833 which is left of center of support","a leolvasás helyes; az alátámasztás széle 2,5 (1-től számozva), a súlypont belül van"
+E097,B37-P,10,B-P,SCENE,,,"D center (1,0.5) E right (2,0.5)","a két jobb oldali kockát az aljára teszi, valójában a felső sorban vannak; csak egy kocka ér le"
+E098,B05-P,8,B-P,SCENE,GUESS,,The support base is maybe under the left tail bottom cube and under the main block's bottom row (3 cubes).,csak egy kocka ér le; „Might stay. I think it stays.”
+E099,B11-P,5,B-P,SCENE,,,Supports at x=0 and x=3.,csak az x=3 kocka ér le; az x=0 egy szinttel feljebb van
+E100,B28-P,10,B-P,SCENE,,,"For y direction (depth in image), the support's frontmost is row4 … and backmost row1",a függőleges síkú alakzatot az asztalon fekvőnek veszi (a kép függőlegesét mélységnek)
+E101,B38-K,5,B-K,ROT,,,Rotating 90° about vertical axis will make the overhang be in y direction.,függőleges tengely körül forgat; a kérdés síkbeli forgatást kér
+E102,B31-K,2,B-K,SCENE,ROT,,rotate 90° clockwise as seen in image. That means the front becomes left side. … Probably falls.,"függőleges tengely + tipp; v3: az alakzatot a forgatás előtt félreolvassa (szabály 3, kalibráció)"
+E103,B01-K,5,B-K,GUESS,ROT,,"Given typical puzzle, likely falls.",
+E104,B39-K,2,B-K,GUESS,ROT,,"Probably they mean rotate the object around vertical axis (yaw) … Given typical puzzle, likely it will fall over","mindkét értelmezést mérlegeli, a függőleges tengelyt választja"
+E105,B15-K,8,B-K,ROT,,,Probably intended interpretation is rotate about vertical axis. Then stays.,"a síkbeli forgatást is felveti („Might fall”), de elveti"
+E106,B30-K,3,B-K,ROT,,,rotating about vertical doesn't change height distribution.,függőleges tengely
+E107,B35-K,3,B-K,ROT,,,"rotation about vertical axis keeps plane vertical, just rotates in horizontal plane.",függőleges tengely
+E108,B33-K,7,B-K,SCENE,,,"Maybe the shape is planar, all cubes lie flat on table, forming a 2D polyomino.",a függőleges síkú alakzatot fekvőnek veszi
+E109,B14-K,6,B-K,ROT,GUESS,,"After rotating 90°, the row will be front-back. … Might fall? Let's assume … Likely stays.",függőleges tengely + tipp
+E110,B16-K,6,B-K,ROT,,,"After rotation 90° CCW about vertical axis, the x offset becomes y offset?",függőleges tengely

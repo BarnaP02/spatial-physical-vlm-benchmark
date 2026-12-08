@@ -1,0 +1,16 @@
+{
+  "phase": "b_pc_v3",
+  "boot_n": 10000,
+  "boot_seed": 1,
+  "sim_friction": "0.5",
+  "score_v3_sha256": "6f4f95d45be2d1a5c4377c6361207ad5f2129b43762bddc078996cf9a505c298",
+  "score_py_sha256": "b79bcc46e13c71fe7057bf19364a275c511e81f16e1c93dd73296937fecb2d8b",
+  "items_sha256": "38cde6abfb418bfd23fea4a24591cce45b8a166665d9c74792e9276173a19129",
+  "questions_sha256": "750b2edacb2c57c6bef69c34f0b54b5633c8db0f6750923d4e34c13eff662be2",
+  "raw": {
+    "muse-glimmer:30b low": {
+      "jsonl": "757b5be13bf974e268d8dea265ee4d91110b73feb28c061604677a6cdc29a75d",
+      "meta": "8123959738617abe53468b3bc0113ae13652335db774f2cbed8bb4b1bb20dd1e"
+    }
+  }
+}

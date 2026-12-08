@@ -1,0 +1,59 @@
+{
+  "batch": 1,
+  "k": 4,
+  "rejects": {
+    "2_blocks": {
+      "borderline": 193,
+      "wrong_direction": 275,
+      "stable": 562,
+      "margin_too_large": 256,
+      "no_contact": 1
+    },
+    "3_blocks": {
+      "stable": 2389,
+      "multiple_unstable": 3213,
+      "borderline": 4661,
+      "margin_too_large": 1564,
+      "wrong_direction": 1850,
+      "remainder_unstable": 60,
+      "tricky_mismatch": 142,
+      "stable_margin_low": 46,
+      "no_contact": 3
+    },
+    "4_blocks": {
+      "wrong_direction": 3039,
+      "margin_too_large": 2646,
+      "multiple_unstable": 16798,
+      "borderline": 21074,
+      "stable": 3206,
+      "stable_margin_low": 69,
+      "tricky_mismatch": 91,
+      "remainder_unstable": 125,
+      "no_contact": 28,
+      "figure_hidden": 2
+    },
+    "l3": {
+      "size_scale": 3296,
+      "E2_remainder": 1223,
+      "unsolvable": 1199,
+      "lateral": 199,
+      "no_candidate": 7,
+      "E4_collision": 318,
+      "E5_touching": 438,
+      "margin": 16,
+      "stable_min": 8,
+      "top_tie": 6,
+      "gap": 5,
+      "contact": 1,
+      "falls": 4
+    }
+  },
+  "script_sha256": "d3fa2dc0ea40114994929743cb637be5003b03dda16f35f724a8956a37c662ae",
+  "files": {
+    "targets.jsonl": "d3a5f84cadb2164a9d1af615ce43da2db2a28d746445879c2734b011eda2def4",
+    "pairs.jsonl": "d416c1c296d2b2c026013d9efd35dc69e88421b06552c333fef08f7575cd4aaa",
+    "candidates.jsonl": "627838344018bbb11b684a4b54f91d22f9dd2efc6164dc4f8cada80c62251876",
+    "static_physics.jsonl": "25c8d6a4ee49cf4df2549afdf4fdc62da5d0c8760698dec150426accddb73532",
+    "jobs.jsonl": "62e14efc34be85c688ebcf120100c7a113b47037ee11388e357e3b47933a6add"
+  }
+}

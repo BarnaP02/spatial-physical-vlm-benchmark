@@ -1,0 +1,16 @@
+{
+  "plan": "docs/PILOT_02_calib_plan_v1.md, 10. pont (K4): csak ha a GPU nem A100; G1 a C1r, G2 a C4 első ismétlésének párja",
+  "defaults": {
+    "phase": "calib_r2",
+    "repeats": 1,
+    "num_predict": 6000,
+    "num_ctx": 16384,
+    "timeout": 900
+  },
+  "configs": [
+    {"name": "G1", "ollama": {"OLLAMA_NUM_PARALLEL": 1, "OLLAMA_MAX_LOADED_MODELS": 1},
+     "runs": [{"model": "qwen3.8:27b", "think": "low", "shards": 1}]},
+    {"name": "G2", "ollama": {"OLLAMA_NUM_PARALLEL": 1, "OLLAMA_MAX_LOADED_MODELS": 1},
+     "runs": [{"model": "ornith-1.5:9b", "think": "true", "shards": 1}]}
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "config": "C3",
+  "config_file_sha256": "ed3d78b346a24f0ec72e227f2b9173714bb41d6098584f181693a964d82b325b",
+  "ollama_settings": {
+    "OLLAMA_NUM_PARALLEL": 4,
+    "OLLAMA_MAX_LOADED_MODELS": 1,
+    "OLLAMA_KEEP_ALIVE": "-1",
+    "OLLAMA_MODELS": "/home/ubuntu/ollama_models"
+  },
+  "runs": [
+    {
+      "phase": "calib_r2",
+      "repeats": 3,
+      "num_predict": 6000,
+      "num_ctx": 16384,
+      "timeout": 900,
+      "model": "qwen3.8:27b",
+      "think": "low",
+      "shards": 4
+    }
+  ],
+  "started_at": "2026-11-05T16:40:19.998922+00:00",
+  "vram_csv": "runs/_vram/calib_r2_C3_20261105T164024Z.csv",
+  "warm_up_s": {
+    "qwen3.8:27b": 7.0
+  },
+  "loaded": [
+    {
+      "name": "qwen3.8:27b",
+      "model": "qwen3.8:27b",
+      "size": 17435396668,
+      "digest": "aaee06c39dcf2437cde036998d960e1fc1494b8191be7cc9657d01e509097813",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "qwen35",
+        "families": [
+          "qwen35"
+        ],
+        "parameter_size": "27.3B",
+        "quantization_level": "Q4_K_M"
+      },
+      "expires_at": "2319-02-15T16:27:47.886133719Z",
+      "size_vram": 17435396668,
+      "context_length": 16384,
+      "runner": "llamacpp"
+    }
+  ],
+  "measure_started_at": "2026-11-05T16:40:31.032529+00:00",
+  "wall_s": 464.2,
+  "shards": [
+    {
+      "cmd": [
+        "/home/ubuntu/pilot/.venv/bin/python",
+        "/home/ubuntu/pilot/pipeline/run.py",
+        "--phase",
+        "calib_r2",
+        "--backend",
+        "ollama",
+        "--model",
+        "qwen3.8:27b",
+        "--repeats",
+        "3",
+        "--think",
+        "low",
+        "--num-predict",
+        "6000",
+        "--num-ctx",
+        "16384",
+        "--timeout",
+        "900",
+        "--config",
+        "C3",
+        "--shard",
+        "1/4"
+      ],
+      "log": "runs/_logs/calib_r2/C3/qwen3.8_27b_shard-1-of-4_20261105T164031Z.log",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/home/ubuntu/pilot/.venv/bin/python",
+        "/home/ubuntu/pilot/pipeline/run.py",
+        "--phase",
+        "calib_r2",
+        "--backend",
+        "ollama",
+        "--model",
+        "qwen3.8:27b",
+        "--repeats",
+        "3",
+        "--think",
+        "low",
+        "--num-predict",
+        "6000",
+        "--num-ctx",
+        "16384",
+        "--timeout",
+        "900",
+        "--config",
+        "C3",
+        "--shard",
+        "2/4"
+      ],
+      "log": "runs/_logs/calib_r2/C3/qwen3.8_27b_shard-2-of-4_20261105T164031Z.log",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/home/ubuntu/pilot/.venv/bin/python",
+        "/home/ubuntu/pilot/pipeline/run.py",
+        "--phase",
+        "calib_r2",
+        "--backend",
+        "ollama",
+        "--model",
+        "qwen3.8:27b",
+        "--repeats",
+        "3",
+        "--think",
+        "low",
+        "--num-predict",
+        "6000",
+        "--num-ctx",
+        "16384",
+        "--timeout",
+        "900",
+        "--config",
+        "C3",
+        "--shard",
+        "3/4"
+      ],
+      "log": "runs/_logs/calib_r2/C3/qwen3.8_27b_shard-3-of-4_20261105T164031Z.log",
+      "exit": 0
+    },
+    {
+      "cmd": [
+        "/home/ubuntu/pilot/.venv/bin/python",
+        "/home/ubuntu/pilot/pipeline/run.py",
+        "--phase",
+        "calib_r2",
+        "--backend",
+        "ollama",
+        "--model",
+        "qwen3.8:27b",
+        "--repeats",
+        "3",
+        "--think",
+        "low",
+        "--num-predict",
+        "6000",
+        "--num-ctx",
+        "16384",
+        "--timeout",
+        "900",
+        "--config",
+        "C3",
+        "--shard",
+        "4/4"
+      ],
+      "log": "runs/_logs/calib_r2/C3/qwen3.8_27b_shard-4-of-4_20261105T164031Z.log",
+      "exit": 0
+    }
+  ],
+  "ended_at": "2026-11-05T16:48:15.279441+00:00"
+}

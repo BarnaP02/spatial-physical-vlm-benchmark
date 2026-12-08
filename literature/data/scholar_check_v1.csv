@@ -1,0 +1,20 @@
+datum,jelolt,keresokifejezes_vagy_forras,talalatok_szama_kb,atnezett_oldalak,cim,ev,link,mar_ismert_e(igen/nem/nem_tudom),mennyire_kozeli(0-2),megjegyzes
+2026-10-04,A,"""perspective taking"" ""intuitive physics"" vision language model",96,2 (20 tétel),,,,,, keresés-sor
+2026-10-04,A,"allocentric ""physical reasoning"" multimodal large language model benchmark",281,2 (20),,,,,, keresés-sor
+2026-10-04,A,"""from the perspective of"" agent physical prediction VLM benchmark",800,2 (20),,,,,, keresés-sor
+2026-10-04,B,"object orientation stability ""vision-language model""",11100,2 (20),,,,,, keresés-sor
+2026-10-04,B,"""mental rotation"" ""physical reasoning"" multimodal benchmark",43,2 (20),,,,,, keresés-sor
+2026-10-04,B,"tilted container OR ""center of mass"" VLM benchmark orientation",372,2 (20),,,,,, keresés-sor
+2026-10-04,C/D1,"compositional ""spatial"" ""physical"" reasoning benchmark VLM component skills",2800,2 (20),,,,,, keresés-sor
+2026-10-04,C/D1,"""compositional deficit"" OR ""compositional gap"" vision language model spatial",86,2 (20),,,,,, keresés-sor
+2026-10-04,A,A1,,,"POPKI: Modeling Surprise in a Physically-Grounded Joint Inference of Observation, Preference, and Knowledge",2026,https://doi.org/10.1162/opmi.a.375,nem,1,"absztrakt (OpenAlex): korlátozott észlelési hozzáférés + fizikailag megalapozott 3D környezet, VLM-ek vizsgálva; az ítélet mentális állapot (meglepetés), nem fizikai kimenetel. Teljes szöveg szükséges (nyílt elérésű, de automatikusan nem letölthető)."
+2026-10-04,B,B3,,,WPIS: From In-the-Wild Web Images to Physics-Aware 3D Scene Graphs for Physical Reasoning,2026,https://doi.org/10.1145/3774904.3792591,nem,1,"csak Scholar-kivonat: „spill risk if the container is tilted…”; absztrakt nem elérhető, nem nyílt elérésű. Teljes szöveg szükséges (BME-hozzáférés?)."
+2026-10-04,A/C,A1,,,Core Knowledge Deficits in Multi-Modal Language Models (CoreCognition),2025,arXiv:2410.10855,nem,0,"12 core-knowledge fogalom (köztük perspektívaváltás és intuitív fizika) külön feladatokban; a low-level képességek gyengébbek, rosszabbul skálázódnak. Kombinált item nincs (absztrakt). A H2-höz és a known findingshez releváns."
+2026-10-04,C,C2,,,Unveiling the Compositional Ability Gap in Vision-Language Reasoning Model,2025,arXiv:2505.19406,nem,1,"kompozíciós próbázás tréning-alapon (RL vs SFT), elkülönült készségek → kompozit OOD feladat; nem térbeli×fizikai és nem kiértékelési benchmark (absztrakt)."
+2026-10-04,A/B,A1/B2/C1,,,"Holistic Evaluation of Spatial Reasoning in Multimodal Large Language Models (FrontierSpatial, AI4Math workshop)",2026,openreview,nem,0,"kivonat szerint „Physical reasoning” egy kategória; absztrakt nem elérhető API-n. Valószínűleg külön kategória, nem kombinált item (nem ellenőrzött)."
+2026-10-04,A,A1,,,CogDevelop2K / Evaluating MLLMs through concept hacking,2024-2025,openreview,nem,0,"ugyanaz a csoport, mint a CoreCognition; perspektíva és intuitív fizika külön fogalom (kivonat)."
+2026-10-04,A,teljes szöveg,,,POPKI (teljes szöveg ellenőrizve),2026,https://doi.org/10.1162/opmi.a.375,nem,1,"mentális-állapot ítélet, VLM csak összehasonlító alap; A-t nem fedi le (gap/fulltext_notes_v2.md)"
+2026-10-04,B,teljes szöveg,,,WPIS (teljes szöveg ellenőrizve),2026,https://doi.org/10.1145/3774904.3792591,nem,1,"módszer, biolabor; billentés/kiömlés kérdés van, tájolás nem kontrollált; B-t nem fedi le"
+2026-10-04,A/C,Idézők: FlipSet,5,1,,,,,,"5 idéző: DriveSpatial (korpusz), PCSR (korpusz P00208), POPKI (teljes szöveg: nem A), légi szegmentálás, AR 3D-rekonstrukció → egyik sem kombinál"
+2026-10-04,B/C,Idézők: From Diagnosis to Improvement (P00848),2,1,,,,,,"2 idéző, mindkettő korpuszban (P02581, P02520), csak fizikai"
+2026-10-04,A/C,Idézők: SPHERE,37,2 (20),,,,,,"18/20 csak térbeli (11 korpuszban); új: CRAFT (LLM multi-ágens kommunikáció), CubeBench (LLM-ágens, részleges megfigyelés), Color Names → nem A/B/C"

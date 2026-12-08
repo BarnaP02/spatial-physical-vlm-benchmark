@@ -1,0 +1,14 @@
+  [arxiv] HTTP None ChunkedEncodingError: ('Connection broken: IncompleteRead(22020096 bytes read, 1444038 more expected)', IncompleteRead(22020096 bytes read, 1444038 more expected)) -> vár 5s (1/6)
+  [arxiv] HTTP None ChunkedEncodingError: ('Connection broken: IncompleteRead(2097152 bytes read, 12712419 more expected)', IncompleteRead(2097152 bytes read, 12712419 more expected)) -> vár 5s (1/6)
+  [arxiv] HTTP None ChunkedEncodingError: ('Connection broken: IncompleteRead(2097152 bytes read, 12712419 more expected)', IncompleteRead(2097152 bytes read, 12712419 more expected)) -> vár 10s (2/6)
+  [arxiv] HTTP None ChunkedEncodingError: ('Connection broken: IncompleteRead(19922944 bytes read, 17270863 more expected)', IncompleteRead(19922944 bytes read, 17270863 more expected)) -> vár 5s (1/6)
+  [arxiv] HTTP None ChunkedEncodingError: ('Connection broken: IncompleteRead(33554432 bytes read, 3639375 more expected)', IncompleteRead(33554432 bytes read, 3639375 more expected)) -> vár 10s (2/6)
+  [arxiv] HTTP None ChunkedEncodingError: ('Connection broken: IncompleteRead(4194304 bytes read, 1879365 more expected)', IncompleteRead(4194304 bytes read, 1879365 more expected)) -> vár 5s (1/6)
+  [arxiv] HTTP None ChunkedEncodingError: ('Connection broken: IncompleteRead(10485760 bytes read, 22542185 more expected)', IncompleteRead(10485760 bytes read, 22542185 more expected)) -> vár 5s (1/6)
+  [arxiv] HTTP None ChunkedEncodingError: ('Connection broken: IncompleteRead(10485760 bytes read, 22542185 more expected)', IncompleteRead(10485760 bytes read, 22542185 more expected)) -> vár 10s (2/6)
+  [arxiv] HTTP None ChunkedEncodingError: ('Connection broken: IncompleteRead(10485760 bytes read, 22542185 more expected)', IncompleteRead(10485760 bytes read, 22542185 more expected)) -> vár 20s (3/6)
+  [arxiv] HTTP None ChunkedEncodingError: ('Connection broken: IncompleteRead(10485760 bytes read, 22542185 more expected)', IncompleteRead(10485760 bytes read, 22542185 more expected)) -> vár 40s (4/6)
+  [arxiv] HTTP None ChunkedEncodingError: ('Connection broken: IncompleteRead(10485760 bytes read, 22542185 more expected)', IncompleteRead(10485760 bytes read, 22542185 more expected)) -> vár 80s (5/6)
+  [arxiv] HTTP None ChunkedEncodingError: ('Connection broken: IncompleteRead(10485760 bytes read, 22542185 more expected)', IncompleteRead(10485760 bytes read, 22542185 more expected)) -> vár 160s (6/6)
+FAIL 2607.11044
+ok 88 fail 1

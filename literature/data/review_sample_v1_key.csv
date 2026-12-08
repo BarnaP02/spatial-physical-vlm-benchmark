@@ -1,0 +1,51 @@
+sorszam,id,relevance,category_tags,triaged_by,reason_or_note
+1,P00921,talán,spatial,claude,ViSTR-Bench dinamikus jelenetek
+2,P08209,kint,,claude,claude: absztrakt alapján nem releváns
+3,P07111,kint,,script,"script-R2: nincs absztrakt, nincs címjel"
+4,P02697,talán,spatial,claude,CoPa térbeli kényszerek robotika
+5,P07803,kint,,claude,claude: absztrakt alapján nem releváns
+6,P02580,talán,physical,claude,szociális percepció intuitív fizikában
+7,P03587,talán,physical,claude,Make-it-Real LMM anyagok
+8,P09689,kint,,script,"script-R2: nincs absztrakt, nincs címjel"
+9,P05906,kint,,claude,claude: absztrakt alapján nem releváns (klíma VLM)
+10,P03248,kint,,claude,claude: absztrakt alapján nem releváns (jelnyelv humanoid)
+11,P11629,kint,,claude,claude: absztrakt alapján nem releváns
+12,P01269,talán,embodied,claude,LookPlanGraph
+13,P08813,kint,,claude,claude: absztrakt alapján nem releváns
+14,P00451,kint,,claude,claude: absztrakt alapján nem releváns
+15,P07282,kint,,script,script-R1: gyenge témajel
+16,P04704,talán,spatial,claude,WoMAP
+17,P00012,bent,spatial,claude,DynaSolidGeo térgeometria VLM
+18,P00697,bent,spatial,claude,3DSRBench
+19,P01399,bent,spatial,claude,SpatialBlock kockarakás
+20,P05803,talán,spatial,claude,térbeli intelligencia VLM földhasználat
+21,P00933,bent,spatial,claude,SpatialUAV benchmark
+22,P02687,talán,embodied,claude,Can-Do embodied tervezés LMM
+23,P00439,bent,spatial,claude,Chain-of-Visual-Thought térbeli/geometriai percepció VLM
+24,P04626,kint,,claude,claude: absztrakt alapján nem releváns
+25,P04436,kint,,claude,claude: absztrakt alapján nem releváns (validálási minta)
+26,P02608,kint,,claude,claude: absztrakt alapján nem releváns (fizika-tudatos videógenerálás)
+27,P09752,kint,,script,script: nincs térbeli/fizikai/affordance jel
+28,P00542,bent,spatial,claude,vizuális bemenet értéke robotikai útvonaltervezésben MLLM benchmark
+29,P00578,bent,spatial,claude,OmniSpatial
+30,P02762,talán,embodied,claude,BiTAgent
+31,P05853,bent,physical,claude,stabilitás-ítéletek MLLM
+32,P00265,bent,spatial,claude,HandVQA
+33,P10940,kint,,claude,claude: absztrakt alapján nem releváns
+34,P03722,bent,affordance,claude,kontextusfüggő affordance-riportok VLM
+35,P01611,bent,physical;embodied,claude,ReactHuman: fizika-alapú reaktív döntés MLLM benchmark
+36,P00115,bent,spatial,claude,OmniView-Space
+37,P00740,bent,spatial,claude,SpatialRGPT
+38,P02319,bent,spatial,claude,GAP-MLLM
+39,P11081,kint,,claude,claude: absztrakt alapján nem releváns
+40,P02470,kint,,claude,claude: absztrakt alapján nem releváns
+41,P00402,talán,spatial,claude,Lemon 3D LMM
+42,P03714,talán,affordance,claude,ADAPT affordance-kényszeres tervezés benchmark
+43,P03718,talán,physical;embodied,claude,SVLL fizikailag grounded tervezés VLM
+44,P05199,kint,,script,script-R1: gyenge témajel
+45,P04010,kint,,claude,claude: absztrakt alapján nem releváns
+46,P04539,talán,spatial,claude,linear mechanisms spatiotemporal reasoning VLM
+47,P11191,talán,spatial,claude,EgoReasoner 4D reasoning
+48,P02413,bent,spatial,claude,VLM vs videógeneráló pretraining térbeli intelligenciára
+49,P05489,talán,spatial;embodied,claude,MLLM embodied navigáció grounding
+50,P02822,kint,,claude,claude: absztrakt alapján nem releváns

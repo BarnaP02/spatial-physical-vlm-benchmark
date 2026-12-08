@@ -1,0 +1,162 @@
+[
+  {
+    "item_id": "A14-S",
+    "type": "A-S",
+    "difficulty": "easy",
+    "answer": "left",
+    "question": "A-S",
+    "figure_base": 180
+  },
+  {
+    "item_id": "A28-S",
+    "type": "A-S",
+    "difficulty": "easy",
+    "answer": "right",
+    "question": "A-S",
+    "figure_base": 180
+  },
+  {
+    "item_id": "A36-S",
+    "type": "A-S",
+    "difficulty": "hard",
+    "answer": "left",
+    "question": "A-S",
+    "figure_base": 180
+  },
+  {
+    "item_id": "A05-S",
+    "type": "A-S",
+    "difficulty": "hard",
+    "answer": "right",
+    "question": "A-S",
+    "figure_base": 180
+  },
+  {
+    "item_id": "A18-P",
+    "type": "A-P",
+    "difficulty": "easy",
+    "answer": "left",
+    "question": "A-P",
+    "figure_base": 180
+  },
+  {
+    "item_id": "A14-P",
+    "type": "A-P",
+    "difficulty": "easy",
+    "answer": "right",
+    "question": "A-P",
+    "figure_base": 180
+  },
+  {
+    "item_id": "A34-P",
+    "type": "A-P",
+    "difficulty": "hard",
+    "answer": "left",
+    "question": "A-P",
+    "figure_base": 180
+  },
+  {
+    "item_id": "A24-P",
+    "type": "A-P",
+    "difficulty": "hard",
+    "answer": "right",
+    "question": "A-P",
+    "figure_base": 0
+  },
+  {
+    "item_id": "A01-K",
+    "type": "A-K",
+    "difficulty": "easy",
+    "answer": "right",
+    "question": "A-K",
+    "figure_base": 180
+  },
+  {
+    "item_id": "A22-K",
+    "type": "A-K",
+    "difficulty": "hard",
+    "answer": "left",
+    "question": "A-K",
+    "figure_base": 180
+  },
+  {
+    "item_id": "B30-S",
+    "type": "B-S",
+    "difficulty": "easy",
+    "answer": "1",
+    "question": "B-S-cw",
+    "figure_base": null
+  },
+  {
+    "item_id": "B06-S",
+    "type": "B-S",
+    "difficulty": "easy",
+    "answer": "2",
+    "question": "B-S-ccw",
+    "figure_base": null
+  },
+  {
+    "item_id": "B32-S",
+    "type": "B-S",
+    "difficulty": "hard",
+    "answer": "1",
+    "question": "B-S-ccw",
+    "figure_base": null
+  },
+  {
+    "item_id": "B25-S",
+    "type": "B-S",
+    "difficulty": "hard",
+    "answer": "2",
+    "question": "B-S-cw",
+    "figure_base": null
+  },
+  {
+    "item_id": "B35-P",
+    "type": "B-P",
+    "difficulty": "easy",
+    "answer": "stays",
+    "question": "B-P",
+    "figure_base": null
+  },
+  {
+    "item_id": "B27-P",
+    "type": "B-P",
+    "difficulty": "easy",
+    "answer": "falls",
+    "question": "B-P",
+    "figure_base": null
+  },
+  {
+    "item_id": "B22-P",
+    "type": "B-P",
+    "difficulty": "hard",
+    "answer": "stays",
+    "question": "B-P",
+    "figure_base": null
+  },
+  {
+    "item_id": "B05-P",
+    "type": "B-P",
+    "difficulty": "hard",
+    "answer": "falls",
+    "question": "B-P",
+    "figure_base": null
+  },
+  {
+    "item_id": "B33-K",
+    "type": "B-K",
+    "difficulty": "easy",
+    "answer": "falls",
+    "question": "B-K-ccw",
+    "figure_base": null
+  },
+  {
+    "item_id": "B31-K",
+    "type": "B-K",
+    "difficulty": "hard",
+    "answer": "stays",
+    "question": "B-K-cw",
+    "figure_base": null
+  }
+]

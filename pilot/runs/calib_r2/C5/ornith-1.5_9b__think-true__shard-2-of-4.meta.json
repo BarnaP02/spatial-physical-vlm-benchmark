@@ -1,0 +1,43 @@
+{
+  "phase": "calib_r2",
+  "types": null,
+  "backend": "ollama",
+  "model": "ornith-1.5:9b",
+  "backend_version": "0.40.0",
+  "model_digest": "e5df7dcdd8a263994df62d610317e07be0d6af23f96fcbd8543273058fce575e",
+  "host": "http://localhost:11434",
+  "repeats": 3,
+  "alt_repeats": 10,
+  "seed_scheme": "sha256(calib|item_id|variant|rep), első 8 hex → int, & 0x7fffffff",
+  "temperature": 0.7,
+  "num_predict": 6000,
+  "think": true,
+  "num_ctx": 16384,
+  "config": "C5",
+  "shard": "2/4",
+  "timeout": 900,
+  "timeout_rule": "T-a: az időtúllépés újrapróba nélkül rossz válasz (docs/PILOT_02_cloud_plan_v1.md, 6. pont)",
+  "options": {
+    "num_gpu": 999
+  },
+  "order_file": "run_order_think_probe.jsonl",
+  "order_sha256": "83e4f294000e64ab5e000c5fed4b9acefd0a1f0b6b391100cc6c00aacb492042",
+  "items_sha256": "38cde6abfb418bfd23fea4a24591cce45b8a166665d9c74792e9276173a19129",
+  "questions_sha256": "750b2edacb2c57c6bef69c34f0b54b5633c8db0f6750923d4e34c13eff662be2",
+  "images_sha256": {
+    "render_manifest.json": "94001e389298bf8fe92ce610e0bba14123ab262b7be89290d40d7d25468d1414",
+    "compose_manifest.json": "9524a534af0e82dec7c88c4e6d07928e40ed6fe60f5ecf3551e10c4aa54e8d89"
+  },
+  "system": "You are taking a visual reasoning test. Each question refers to one image of a rendered 3D scene. Follow the answer format exactly.",
+  "format": "Reply in exactly two lines.\nLine 1: \"Answer: \" followed by exactly one of: {options}.\nLine 2: \"Explanation: \" followed by 1-3 sentences explaining your answer.",
+  "created_at": "2026-11-05T17:02:24+00:00",
+  "plan": "docs/PILOT_02_calib_plan_v1.md",
+  "stops": [
+    {
+      "at": "2026-11-05T17:15:53+00:00",
+      "pass": "main",
+      "reason": "kész",
+      "written": 8
+    }
+  ]
+}

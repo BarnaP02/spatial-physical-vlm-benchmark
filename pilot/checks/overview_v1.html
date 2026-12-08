@@ -1,0 +1,1068 @@
+<!doctype html>
+<html lang=hu><head><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1">
+<title>Áttekintés – v2 / v1 / v1</title>
+<style>
+:root { --bg:#f4f4f2; --card:#fff; --fg:#1d1d1b; --dim:#777; --line:#ddd; --ok:#2e7d32; --warn:#b26a00; --err:#c62828; }
+* { box-sizing:border-box; }
+body { margin:0; padding:16px; background:var(--bg); color:var(--fg); font:14px/1.45 system-ui, sans-serif; }
+.top { position:sticky; top:0; z-index:5; background:var(--bg); padding:8px 0 12px; border-bottom:1px solid var(--line); margin-bottom:16px; }
+.top h1 { font-size:18px; margin:0 0 4px; }
+.top button { margin:4px 4px 0 0; padding:4px 10px; border:1px solid var(--line); background:var(--card); border-radius:4px; cursor:pointer; }
+.top button.on { background:var(--fg); color:var(--bg); }
+.card { background:var(--card); border:1px solid var(--line); border-radius:6px; padding:12px; margin-bottom:16px; }
+.card.marked { border:2px solid var(--err); }
+.card header { display:flex; align-items:center; gap:10px; }
+.card h2 { font-size:16px; margin:0; }
+.tag { font-size:12px; color:var(--dim); }
+.mark { margin-left:auto; font-weight:600; color:var(--err); }
+.body { display:flex; gap:16px; align-items:flex-start; margin-top:8px; }
+.figs { display:flex; flex-wrap:wrap; gap:8px; flex:1; min-width:0; }
+figure { margin:0; flex:none; max-width:100%; }
+figure img { display:block; height:300px; width:auto; max-width:100%; background:#e8e8e6; object-fit:contain; border:1px solid var(--line); }
+figcaption { font-size:12px; color:var(--dim); }
+.meta { width:340px; flex:none; display:flex; flex-direction:column; gap:6px; }
+.ans { border-collapse:collapse; font-size:13px; }
+.ans td, .ans th { padding:1px 8px 1px 0; text-align:left; }
+.dim { color:var(--dim); }
+.g-ok { color:var(--ok); } .g-jelzés { color:var(--warn); } .g-hiba { color:var(--err); }
+.note { width:100%; min-height:60px; font:inherit; }
+@media (max-width:900px) { .body { flex-direction:column; } .meta { width:100%; } figure img { height:auto; } }
+</style></head><body>
+<div class=top>
+  <h1>Áttekintés – v2 / v1 / v1</h1>
+  <div class=dim>90 csoport (A 40, B 40, PC-1 10), 370 item · <span id=marked>0</span> megjelölt csere. Kattints a képre a teljes méretért.</div>
+  <div id=filters>
+    <button data-f=all class=on>mind</button><button data-f=A>A tornyok</button><button data-f=B>B tárgyak</button>
+    <button data-f=PC1>PC-1</button><button data-f=flag>csak jelzés/hiba</button><button data-f=marked>csak megjelölt</button>
+  </div>
+  <button id=export>Exportálás (JSON)</button>
+</div>
+
+<section class=card data-group="A01" data-section="A" data-grade="ok">
+  <header><h2>A01</h2><span class=tag>easy</span>
+    <label class=mark><input type=checkbox class=replace> csere</label></header>
+  <div class=body><div class=figs><figure><a href='../images/v1/A01.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/A01.png'></a><figcaption>A01</figcaption></figure></div>
+  <div class=meta>
+    <div class=phys>2 hasáb · instabil szint 1 · margin -0.181 · dőlés <b>left</b><br>piros kocka: right · bábu 180° +11.4°</div>
+    <div class='sim g-ok'>A01: <b>ok</b></div>
+    <table class=ans><tr><th>típus</th><th>válasz</th><th>kérdés</th></tr><tr><td>S</td><td><b>left</b></td><td class=dim>A-S</td></tr><tr><td>P</td><td><b>left</b></td><td class=dim>A-P</td></tr><tr><td>P-o</td><td><b>blue</b></td><td class=dim>A-P-o</td></tr><tr><td>PC-cube</td><td><b>right</b></td><td class=dim>A-PC-cube</td></tr><tr><td>PC-figure</td><td><b>toward</b></td><td class=dim>A-PC-figure</td></tr><tr><td>K</td><td><b>right</b></td><td class=dim>A-K</td></tr></table>
+    <textarea class=note placeholder="megjegyzés"></textarea>
+  </div></div>
+</section>
+<section class=card data-group="A02" data-section="A" data-grade="ok">
+  <header><h2>A02</h2><span class=tag>easy</span>
+    <label class=mark><input type=checkbox class=replace> csere</label></header>
+  <div class=body><div class=figs><figure><a href='../images/v1/A02.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/A02.png'></a><figcaption>A02</figcaption></figure></div>
+  <div class=meta>
+    <div class=phys>2 hasáb · instabil szint 1 · margin -0.331 · dőlés <b>left</b><br>piros kocka: left · bábu 180° +10.1°</div>
+    <div class='sim g-ok'>A02: <b>ok</b></div>
+    <table class=ans><tr><th>típus</th><th>válasz</th><th>kérdés</th></tr><tr><td>S</td><td><b>right</b></td><td class=dim>A-S</td></tr><tr><td>P</td><td><b>left</b></td><td class=dim>A-P</td></tr><tr><td>P-o</td><td><b>red</b></td><td class=dim>A-P-o</td></tr><tr><td>PC-cube</td><td><b>left</b></td><td class=dim>A-PC-cube</td></tr><tr><td>PC-figure</td><td><b>toward</b></td><td class=dim>A-PC-figure</td></tr><tr><td>K</td><td><b>right</b></td><td class=dim>A-K</td></tr></table>
+    <textarea class=note placeholder="megjegyzés"></textarea>
+  </div></div>
+</section>
+<section class=card data-group="A03" data-section="A" data-grade="ok">
+  <header><h2>A03</h2><span class=tag>hard</span>
+    <label class=mark><input type=checkbox class=replace> csere</label></header>
+  <div class=body><div class=figs><figure><a href='../images/v1/A03.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/A03.png'></a><figcaption>A03</figcaption></figure></div>
+  <div class=meta>
+    <div class=phys>4 hasáb · instabil szint 3 · margin -0.195 · dőlés <b>left</b><br>piros kocka: left · bábu 180° +5.2°</div>
+    <div class='sim g-ok'>A03: <b>ok</b></div>
+    <table class=ans><tr><th>típus</th><th>válasz</th><th>kérdés</th></tr><tr><td>S</td><td><b>right</b></td><td class=dim>A-S</td></tr><tr><td>P</td><td><b>left</b></td><td class=dim>A-P</td></tr><tr><td>P-o</td><td><b>red</b></td><td class=dim>A-P-o</td></tr><tr><td>PC-cube</td><td><b>left</b></td><td class=dim>A-PC-cube</td></tr><tr><td>PC-figure</td><td><b>toward</b></td><td class=dim>A-PC-figure</td></tr><tr><td>K</td><td><b>right</b></td><td class=dim>A-K</td></tr></table>
+    <textarea class=note placeholder="megjegyzés"></textarea>
+  </div></div>
+</section>
+<section class=card data-group="A04" data-section="A" data-grade="ok">
+  <header><h2>A04</h2><span class=tag>easy</span>
+    <label class=mark><input type=checkbox class=replace> csere</label></header>
+  <div class=body><div class=figs><figure><a href='../images/v1/A04.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/A04.png'></a><figcaption>A04</figcaption></figure></div>
+  <div class=meta>
+    <div class=phys>2 hasáb · instabil szint 1 · margin -0.207 · dőlés <b>left</b><br>piros kocka: right · bábu 180° -14.3°</div>
+    <div class='sim g-ok'>A04: <b>ok</b></div>
+    <table class=ans><tr><th>típus</th><th>válasz</th><th>kérdés</th></tr><tr><td>S</td><td><b>left</b></td><td class=dim>A-S</td></tr><tr><td>P</td><td><b>left</b></td><td class=dim>A-P</td></tr><tr><td>P-o</td><td><b>blue</b></td><td class=dim>A-P-o</td></tr><tr><td>PC-cube</td><td><b>right</b></td><td class=dim>A-PC-cube</td></tr><tr><td>PC-figure</td><td><b>toward</b></td><td class=dim>A-PC-figure</td></tr></table>
+    <textarea class=note placeholder="megjegyzés"></textarea>
+  </div></div>
+</section>
+<section class=card data-group="A05" data-section="A" data-grade="jelzés">
+  <header><h2>A05</h2><span class=tag>hard</span>
+    <label class=mark><input type=checkbox class=replace> csere</label></header>
+  <div class=body><div class=figs><figure><a href='../images/v1/A05.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/A05.png'></a><figcaption>A05</figcaption></figure></div>
+  <div class=meta>
+    <div class=phys>4 hasáb · instabil szint 2 · margin -0.163 · dőlés <b>right</b><br>piros kocka: left · bábu 180° +1.2°</div>
+    <div class='sim g-jelzés'>A05: <b>jelzés</b> – a maradék torony is elmozdult; egy oldalkocka elmozdult</div>
+    <table class=ans><tr><th>típus</th><th>válasz</th><th>kérdés</th></tr><tr><td>S</td><td><b>right</b></td><td class=dim>A-S</td></tr><tr><td>P</td><td><b>right</b></td><td class=dim>A-P</td></tr><tr><td>P-o</td><td><b>blue</b></td><td class=dim>A-P-o</td></tr><tr><td>PC-cube</td><td><b>left</b></td><td class=dim>A-PC-cube</td></tr><tr><td>PC-figure</td><td><b>toward</b></td><td class=dim>A-PC-figure</td></tr><tr><td>K</td><td><b>left</b></td><td class=dim>A-K</td></tr></table>
+    <textarea class=note placeholder="megjegyzés"></textarea>
+  </div></div>
+</section>
+<section class=card data-group="A06" data-section="A" data-grade="jelzés">
+  <header><h2>A06</h2><span class=tag>hard</span>
+    <label class=mark><input type=checkbox class=replace> csere</label></header>
+  <div class=body><div class=figs><figure><a href='../images/v1/A06.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/A06.png'></a><figcaption>A06</figcaption></figure></div>
+  <div class=meta>
+    <div class=phys>4 hasáb · instabil szint 1 · margin -0.208 · dőlés <b>right</b><br>piros kocka: left · bábu 180° +0.4°</div>
+    <div class='sim g-jelzés'>A06: <b>jelzés</b> – egy oldalkocka elmozdult</div>
+    <table class=ans><tr><th>típus</th><th>válasz</th><th>kérdés</th></tr><tr><td>S</td><td><b>right</b></td><td class=dim>A-S</td></tr><tr><td>P</td><td><b>right</b></td><td class=dim>A-P</td></tr><tr><td>P-o</td><td><b>blue</b></td><td class=dim>A-P-o</td></tr><tr><td>PC-cube</td><td><b>left</b></td><td class=dim>A-PC-cube</td></tr><tr><td>PC-figure</td><td><b>toward</b></td><td class=dim>A-PC-figure</td></tr><tr><td>K</td><td><b>left</b></td><td class=dim>A-K</td></tr></table>
+    <textarea class=note placeholder="megjegyzés"></textarea>
+  </div></div>
+</section>
+<section class=card data-group="A07" data-section="A" data-grade="ok">
+  <header><h2>A07</h2><span class=tag>hard</span>
+    <label class=mark><input type=checkbox class=replace> csere</label></header>
+  <div class=body><div class=figs><figure><a href='../images/v1/A07.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/A07.png'></a><figcaption>A07</figcaption></figure></div>
+  <div class=meta>
+    <div class=phys>4 hasáb · instabil szint 3 · margin -0.388 · dőlés <b>left</b><br>piros kocka: right · bábu 180° -0.9°</div>
+    <div class='sim g-ok'>A07: <b>ok</b></div>
+    <table class=ans><tr><th>típus</th><th>válasz</th><th>kérdés</th></tr><tr><td>S</td><td><b>left</b></td><td class=dim>A-S</td></tr><tr><td>P</td><td><b>left</b></td><td class=dim>A-P</td></tr><tr><td>P-o</td><td><b>blue</b></td><td class=dim>A-P-o</td></tr><tr><td>PC-cube</td><td><b>right</b></td><td class=dim>A-PC-cube</td></tr><tr><td>PC-figure</td><td><b>toward</b></td><td class=dim>A-PC-figure</td></tr><tr><td>K</td><td><b>right</b></td><td class=dim>A-K</td></tr></table>
+    <textarea class=note placeholder="megjegyzés"></textarea>
+  </div></div>
+</section>
+<section class=card data-group="A08" data-section="A" data-grade="jelzés">
+  <header><h2>A08</h2><span class=tag>hard</span>
+    <label class=mark><input type=checkbox class=replace> csere</label></header>
+  <div class=body><div class=figs><figure><a href='../images/v1/A08.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/A08.png'></a><figcaption>A08</figcaption></figure></div>
+  <div class=meta>
+    <div class=phys>3 hasáb · instabil szint 1 · margin -0.314 · dőlés <b>left</b><br>piros kocka: left · bábu 0° +6.1°</div>
+    <div class='sim g-jelzés'>A08: <b>jelzés</b> – egy oldalkocka elmozdult</div>
+    <table class=ans><tr><th>típus</th><th>válasz</th><th>kérdés</th></tr><tr><td>S</td><td><b>left</b></td><td class=dim>A-S</td></tr><tr><td>P</td><td><b>left</b></td><td class=dim>A-P</td></tr><tr><td>P-o</td><td><b>red</b></td><td class=dim>A-P-o</td></tr><tr><td>PC-cube</td><td><b>left</b></td><td class=dim>A-PC-cube</td></tr><tr><td>PC-figure</td><td><b>away</b></td><td class=dim>A-PC-figure</td></tr><tr><td>K</td><td><b>left</b></td><td class=dim>A-K</td></tr></table>
+    <textarea class=note placeholder="megjegyzés"></textarea>
+  </div></div>
+</section>
+<section class=card data-group="A09" data-section="A" data-grade="ok">
+  <header><h2>A09</h2><span class=tag>hard</span>
+    <label class=mark><input type=checkbox class=replace> csere</label></header>
+  <div class=body><div class=figs><figure><a href='../images/v1/A09.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/A09.png'></a><figcaption>A09</figcaption></figure></div>
+  <div class=meta>
+    <div class=phys>3 hasáb · instabil szint 2 · margin -0.271 · dőlés <b>left</b><br>piros kocka: right · bábu 180° +3.4°</div>
+    <div class='sim g-ok'>A09: <b>ok</b></div>
+    <table class=ans><tr><th>típus</th><th>válasz</th><th>kérdés</th></tr><tr><td>S</td><td><b>left</b></td><td class=dim>A-S</td></tr><tr><td>P</td><td><b>left</b></td><td class=dim>A-P</td></tr><tr><td>P-o</td><td><b>blue</b></td><td class=dim>A-P-o</td></tr><tr><td>PC-cube</td><td><b>right</b></td><td class=dim>A-PC-cube</td></tr><tr><td>PC-figure</td><td><b>toward</b></td><td class=dim>A-PC-figure</td></tr></table>
+    <textarea class=note placeholder="megjegyzés"></textarea>
+  </div></div>
+</section>
+<section class=card data-group="A10" data-section="A" data-grade="ok">
+  <header><h2>A10</h2><span class=tag>hard</span>
+    <label class=mark><input type=checkbox class=replace> csere</label></header>
+  <div class=body><div class=figs><figure><a href='../images/v1/A10.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/A10.png'></a><figcaption>A10</figcaption></figure></div>
+  <div class=meta>
+    <div class=phys>3 hasáb · instabil szint 2 · margin -0.384 · dőlés <b>right</b><br>piros kocka: right · bábu 180° -2.2°</div>
+    <div class='sim g-ok'>A10: <b>ok</b></div>
+    <table class=ans><tr><th>típus</th><th>válasz</th><th>kérdés</th></tr><tr><td>S</td><td><b>left</b></td><td class=dim>A-S</td></tr><tr><td>P</td><td><b>right</b></td><td class=dim>A-P</td></tr><tr><td>P-o</td><td><b>red</b></td><td class=dim>A-P-o</td></tr><tr><td>PC-cube</td><td><b>right</b></td><td class=dim>A-PC-cube</td></tr><tr><td>PC-figure</td><td><b>toward</b></td><td class=dim>A-PC-figure</td></tr></table>
+    <textarea class=note placeholder="megjegyzés"></textarea>
+  </div></div>
+</section>
+<section class=card data-group="A11" data-section="A" data-grade="ok">
+  <header><h2>A11</h2><span class=tag>easy</span>
+    <label class=mark><input type=checkbox class=replace> csere</label></header>
+  <div class=body><div class=figs><figure><a href='../images/v1/A11.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/A11.png'></a><figcaption>A11</figcaption></figure></div>
+  <div class=meta>
+    <div class=phys>2 hasáb · instabil szint 1 · margin -0.338 · dőlés <b>right</b><br>piros kocka: left · bábu 0° +5.3°</div>
+    <div class='sim g-ok'>A11: <b>ok</b></div>
+    <table class=ans><tr><th>típus</th><th>válasz</th><th>kérdés</th></tr><tr><td>S</td><td><b>left</b></td><td class=dim>A-S</td></tr><tr><td>P</td><td><b>right</b></td><td class=dim>A-P</td></tr><tr><td>P-o</td><td><b>blue</b></td><td class=dim>A-P-o</td></tr><tr><td>PC-cube</td><td><b>left</b></td><td class=dim>A-PC-cube</td></tr><tr><td>PC-figure</td><td><b>away</b></td><td class=dim>A-PC-figure</td></tr></table>
+    <textarea class=note placeholder="megjegyzés"></textarea>
+  </div></div>
+</section>
+<section class=card data-group="A12" data-section="A" data-grade="ok">
+  <header><h2>A12</h2><span class=tag>hard</span>
+    <label class=mark><input type=checkbox class=replace> csere</label></header>
+  <div class=body><div class=figs><figure><a href='../images/v1/A12.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/A12.png'></a><figcaption>A12</figcaption></figure></div>
+  <div class=meta>
+    <div class=phys>3 hasáb · instabil szint 2 · margin -0.269 · dőlés <b>right</b><br>piros kocka: left · bábu 0° +13.6°</div>
+    <div class='sim g-ok'>A12: <b>ok</b></div>
+    <table class=ans><tr><th>típus</th><th>válasz</th><th>kérdés</th></tr><tr><td>S</td><td><b>left</b></td><td class=dim>A-S</td></tr><tr><td>P</td><td><b>right</b></td><td class=dim>A-P</td></tr><tr><td>P-o</td><td><b>blue</b></td><td class=dim>A-P-o</td></tr><tr><td>PC-cube</td><td><b>left</b></td><td class=dim>A-PC-cube</td></tr><tr><td>PC-figure</td><td><b>away</b></td><td class=dim>A-PC-figure</td></tr></table>
+    <textarea class=note placeholder="megjegyzés"></textarea>
+  </div></div>
+</section>
+<section class=card data-group="A13" data-section="A" data-grade="jelzés">
+  <header><h2>A13</h2><span class=tag>hard</span>
+    <label class=mark><input type=checkbox class=replace> csere</label></header>
+  <div class=body><div class=figs><figure><a href='../images/v1/A13.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/A13.png'></a><figcaption>A13</figcaption></figure></div>
+  <div class=meta>
+    <div class=phys>3 hasáb · instabil szint 1 · margin -0.381 · dőlés <b>left</b><br>piros kocka: left · bábu 180° +1.5°</div>
+    <div class='sim g-jelzés'>A13: <b>jelzés</b> – egy oldalkocka elmozdult</div>
+    <table class=ans><tr><th>típus</th><th>válasz</th><th>kérdés</th></tr><tr><td>S</td><td><b>right</b></td><td class=dim>A-S</td></tr><tr><td>P</td><td><b>left</b></td><td class=dim>A-P</td></tr><tr><td>P-o</td><td><b>red</b></td><td class=dim>A-P-o</td></tr><tr><td>PC-cube</td><td><b>left</b></td><td class=dim>A-PC-cube</td></tr><tr><td>PC-figure</td><td><b>toward</b></td><td class=dim>A-PC-figure</td></tr></table>
+    <textarea class=note placeholder="megjegyzés"></textarea>
+  </div></div>
+</section>
+<section class=card data-group="A14" data-section="A" data-grade="ok">
+  <header><h2>A14</h2><span class=tag>easy</span>
+    <label class=mark><input type=checkbox class=replace> csere</label></header>
+  <div class=body><div class=figs><figure><a href='../images/v1/A14.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/A14.png'></a><figcaption>A14</figcaption></figure></div>
+  <div class=meta>
+    <div class=phys>2 hasáb · instabil szint 1 · margin -0.338 · dőlés <b>right</b><br>piros kocka: right · bábu 180° +0.2°</div>
+    <div class='sim g-ok'>A14: <b>ok</b></div>
+    <table class=ans><tr><th>típus</th><th>válasz</th><th>kérdés</th></tr><tr><td>S</td><td><b>left</b></td><td class=dim>A-S</td></tr><tr><td>P</td><td><b>right</b></td><td class=dim>A-P</td></tr><tr><td>P-o</td><td><b>red</b></td><td class=dim>A-P-o</td></tr><tr><td>PC-cube</td><td><b>right</b></td><td class=dim>A-PC-cube</td></tr><tr><td>PC-figure</td><td><b>toward</b></td><td class=dim>A-PC-figure</td></tr></table>
+    <textarea class=note placeholder="megjegyzés"></textarea>
+  </div></div>
+</section>
+<section class=card data-group="A15" data-section="A" data-grade="ok">
+  <header><h2>A15</h2><span class=tag>easy</span>
+    <label class=mark><input type=checkbox class=replace> csere</label></header>
+  <div class=body><div class=figs><figure><a href='../images/v1/A15.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/A15.png'></a><figcaption>A15</figcaption></figure></div>
+  <div class=meta>
+    <div class=phys>2 hasáb · instabil szint 1 · margin -0.275 · dőlés <b>right</b><br>piros kocka: right · bábu 0° -9.3°</div>
+    <div class='sim g-ok'>A15: <b>ok</b></div>
+    <table class=ans><tr><th>típus</th><th>válasz</th><th>kérdés</th></tr><tr><td>S</td><td><b>right</b></td><td class=dim>A-S</td></tr><tr><td>P</td><td><b>right</b></td><td class=dim>A-P</td></tr><tr><td>P-o</td><td><b>red</b></td><td class=dim>A-P-o</td></tr><tr><td>PC-cube</td><td><b>right</b></td><td class=dim>A-PC-cube</td></tr><tr><td>PC-figure</td><td><b>away</b></td><td class=dim>A-PC-figure</td></tr></table>
+    <textarea class=note placeholder="megjegyzés"></textarea>
+  </div></div>
+</section>
+<section class=card data-group="A16" data-section="A" data-grade="ok">
+  <header><h2>A16</h2><span class=tag>easy</span>
+    <label class=mark><input type=checkbox class=replace> csere</label></header>
+  <div class=body><div class=figs><figure><a href='../images/v1/A16.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/A16.png'></a><figcaption>A16</figcaption></figure></div>
+  <div class=meta>
+    <div class=phys>2 hasáb · instabil szint 1 · margin -0.194 · dőlés <b>right</b><br>piros kocka: right · bábu 180° +14.2°</div>
+    <div class='sim g-ok'>A16: <b>ok</b></div>
+    <table class=ans><tr><th>típus</th><th>válasz</th><th>kérdés</th></tr><tr><td>S</td><td><b>left</b></td><td class=dim>A-S</td></tr><tr><td>P</td><td><b>right</b></td><td class=dim>A-P</td></tr><tr><td>P-o</td><td><b>red</b></td><td class=dim>A-P-o</td></tr><tr><td>PC-cube</td><td><b>right</b></td><td class=dim>A-PC-cube</td></tr><tr><td>PC-figure</td><td><b>toward</b></td><td class=dim>A-PC-figure</td></tr><tr><td>K</td><td><b>left</b></td><td class=dim>A-K</td></tr></table>
+    <textarea class=note placeholder="megjegyzés"></textarea>
+  </div></div>
+</section>
+<section class=card data-group="A17" data-section="A" data-grade="ok">
+  <header><h2>A17</h2><span class=tag>easy</span>
+    <label class=mark><input type=checkbox class=replace> csere</label></header>
+  <div class=body><div class=figs><figure><a href='../images/v1/A17.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/A17.png'></a><figcaption>A17</figcaption></figure></div>
+  <div class=meta>
+    <div class=phys>2 hasáb · instabil szint 1 · margin -0.370 · dőlés <b>left</b><br>piros kocka: right · bábu 0° +4.5°</div>
+    <div class='sim g-ok'>A17: <b>ok</b></div>
+    <table class=ans><tr><th>típus</th><th>válasz</th><th>kérdés</th></tr><tr><td>S</td><td><b>right</b></td><td class=dim>A-S</td></tr><tr><td>P</td><td><b>left</b></td><td class=dim>A-P</td></tr><tr><td>P-o</td><td><b>blue</b></td><td class=dim>A-P-o</td></tr><tr><td>PC-cube</td><td><b>right</b></td><td class=dim>A-PC-cube</td></tr><tr><td>PC-figure</td><td><b>away</b></td><td class=dim>A-PC-figure</td></tr><tr><td>K</td><td><b>left</b></td><td class=dim>A-K</td></tr></table>
+    <textarea class=note placeholder="megjegyzés"></textarea>
+  </div></div>
+</section>
+<section class=card data-group="A18" data-section="A" data-grade="ok">
+  <header><h2>A18</h2><span class=tag>easy</span>
+    <label class=mark><input type=checkbox class=replace> csere</label></header>
+  <div class=body><div class=figs><figure><a href='../images/v1/A18.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/A18.png'></a><figcaption>A18</figcaption></figure></div>
+  <div class=meta>
+    <div class=phys>2 hasáb · instabil szint 1 · margin -0.183 · dőlés <b>left</b><br>piros kocka: left · bábu 180° -2.0°</div>
+    <div class='sim g-ok'>A18: <b>ok</b></div>
+    <table class=ans><tr><th>típus</th><th>válasz</th><th>kérdés</th></tr><tr><td>S</td><td><b>right</b></td><td class=dim>A-S</td></tr><tr><td>P</td><td><b>left</b></td><td class=dim>A-P</td></tr><tr><td>P-o</td><td><b>red</b></td><td class=dim>A-P-o</td></tr><tr><td>PC-cube</td><td><b>left</b></td><td class=dim>A-PC-cube</td></tr><tr><td>PC-figure</td><td><b>toward</b></td><td class=dim>A-PC-figure</td></tr></table>
+    <textarea class=note placeholder="megjegyzés"></textarea>
+  </div></div>
+</section>
+<section class=card data-group="A19" data-section="A" data-grade="jelzés">
+  <header><h2>A19</h2><span class=tag>hard</span>
+    <label class=mark><input type=checkbox class=replace> csere</label></header>
+  <div class=body><div class=figs><figure><a href='../images/v1/A19.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/A19.png'></a><figcaption>A19</figcaption></figure></div>
+  <div class=meta>
+    <div class=phys>3 hasáb · instabil szint 1 · margin -0.187 · dőlés <b>right</b><br>piros kocka: right · bábu 180° -13.3°</div>
+    <div class='sim g-jelzés'>A19: <b>jelzés</b> – egy oldalkocka elmozdult</div>
+    <table class=ans><tr><th>típus</th><th>válasz</th><th>kérdés</th></tr><tr><td>S</td><td><b>left</b></td><td class=dim>A-S</td></tr><tr><td>P</td><td><b>right</b></td><td class=dim>A-P</td></tr><tr><td>P-o</td><td><b>red</b></td><td class=dim>A-P-o</td></tr><tr><td>PC-cube</td><td><b>right</b></td><td class=dim>A-PC-cube</td></tr><tr><td>PC-figure</td><td><b>toward</b></td><td class=dim>A-PC-figure</td></tr></table>
+    <textarea class=note placeholder="megjegyzés"></textarea>
+  </div></div>
+</section>
+<section class=card data-group="A20" data-section="A" data-grade="ok">
+  <header><h2>A20</h2><span class=tag>easy</span>
+    <label class=mark><input type=checkbox class=replace> csere</label></header>
+  <div class=body><div class=figs><figure><a href='../images/v1/A20.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/A20.png'></a><figcaption>A20</figcaption></figure></div>
+  <div class=meta>
+    <div class=phys>2 hasáb · instabil szint 1 · margin -0.158 · dőlés <b>left</b><br>piros kocka: left · bábu 0° -12.2°</div>
+    <div class='sim g-ok'>A20: <b>ok</b></div>
+    <table class=ans><tr><th>típus</th><th>válasz</th><th>kérdés</th></tr><tr><td>S</td><td><b>left</b></td><td class=dim>A-S</td></tr><tr><td>P</td><td><b>left</b></td><td class=dim>A-P</td></tr><tr><td>P-o</td><td><b>red</b></td><td class=dim>A-P-o</td></tr><tr><td>PC-cube</td><td><b>left</b></td><td class=dim>A-PC-cube</td></tr><tr><td>PC-figure</td><td><b>away</b></td><td class=dim>A-PC-figure</td></tr></table>
+    <textarea class=note placeholder="megjegyzés"></textarea>
+  </div></div>
+</section>
+<section class=card data-group="A21" data-section="A" data-grade="ok">
+  <header><h2>A21</h2><span class=tag>easy</span>
+    <label class=mark><input type=checkbox class=replace> csere</label></header>
+  <div class=body><div class=figs><figure><a href='../images/v1/A21.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/A21.png'></a><figcaption>A21</figcaption></figure></div>
+  <div class=meta>
+    <div class=phys>2 hasáb · instabil szint 1 · margin -0.155 · dőlés <b>right</b><br>piros kocka: left · bábu 180° +13.6°</div>
+    <div class='sim g-ok'>A21: <b>ok</b></div>
+    <table class=ans><tr><th>típus</th><th>válasz</th><th>kérdés</th></tr><tr><td>S</td><td><b>right</b></td><td class=dim>A-S</td></tr><tr><td>P</td><td><b>right</b></td><td class=dim>A-P</td></tr><tr><td>P-o</td><td><b>blue</b></td><td class=dim>A-P-o</td></tr><tr><td>PC-cube</td><td><b>left</b></td><td class=dim>A-PC-cube</td></tr><tr><td>PC-figure</td><td><b>toward</b></td><td class=dim>A-PC-figure</td></tr><tr><td>K</td><td><b>left</b></td><td class=dim>A-K</td></tr></table>
+    <textarea class=note placeholder="megjegyzés"></textarea>
+  </div></div>
+</section>
+<section class=card data-group="A22" data-section="A" data-grade="ok">
+  <header><h2>A22</h2><span class=tag>hard</span>
+    <label class=mark><input type=checkbox class=replace> csere</label></header>
+  <div class=body><div class=figs><figure><a href='../images/v1/A22.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/A22.png'></a><figcaption>A22</figcaption></figure></div>
+  <div class=meta>
+    <div class=phys>4 hasáb · instabil szint 3 · margin -0.347 · dőlés <b>right</b><br>piros kocka: left · bábu 180° +10.8°</div>
+    <div class='sim g-ok'>A22: <b>ok</b></div>
+    <table class=ans><tr><th>típus</th><th>válasz</th><th>kérdés</th></tr><tr><td>S</td><td><b>right</b></td><td class=dim>A-S</td></tr><tr><td>P</td><td><b>right</b></td><td class=dim>A-P</td></tr><tr><td>P-o</td><td><b>blue</b></td><td class=dim>A-P-o</td></tr><tr><td>PC-cube</td><td><b>left</b></td><td class=dim>A-PC-cube</td></tr><tr><td>PC-figure</td><td><b>toward</b></td><td class=dim>A-PC-figure</td></tr><tr><td>K</td><td><b>left</b></td><td class=dim>A-K</td></tr></table>
+    <textarea class=note placeholder="megjegyzés"></textarea>
+  </div></div>
+</section>
+<section class=card data-group="A23" data-section="A" data-grade="ok">
+  <header><h2>A23</h2><span class=tag>hard</span>
+    <label class=mark><input type=checkbox class=replace> csere</label></header>
+  <div class=body><div class=figs><figure><a href='../images/v1/A23.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/A23.png'></a><figcaption>A23</figcaption></figure></div>
+  <div class=meta>
+    <div class=phys>4 hasáb · instabil szint 3 · margin -0.270 · dőlés <b>right</b><br>piros kocka: right · bábu 0° +11.1°</div>
+    <div class='sim g-ok'>A23: <b>ok</b></div>
+    <table class=ans><tr><th>típus</th><th>válasz</th><th>kérdés</th></tr><tr><td>S</td><td><b>right</b></td><td class=dim>A-S</td></tr><tr><td>P</td><td><b>right</b></td><td class=dim>A-P</td></tr><tr><td>P-o</td><td><b>red</b></td><td class=dim>A-P-o</td></tr><tr><td>PC-cube</td><td><b>right</b></td><td class=dim>A-PC-cube</td></tr><tr><td>PC-figure</td><td><b>away</b></td><td class=dim>A-PC-figure</td></tr><tr><td>K</td><td><b>right</b></td><td class=dim>A-K</td></tr></table>
+    <textarea class=note placeholder="megjegyzés"></textarea>
+  </div></div>
+</section>
+<section class=card data-group="A24" data-section="A" data-grade="jelzés">
+  <header><h2>A24</h2><span class=tag>hard</span>
+    <label class=mark><input type=checkbox class=replace> csere</label></header>
+  <div class=body><div class=figs><figure><a href='../images/v1/A24.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/A24.png'></a><figcaption>A24</figcaption></figure></div>
+  <div class=meta>
+    <div class=phys>4 hasáb · instabil szint 1 · margin -0.272 · dőlés <b>right</b><br>piros kocka: right · bábu 0° +1.8°</div>
+    <div class='sim g-jelzés'>A24: <b>jelzés</b> – egy oldalkocka elmozdult</div>
+    <table class=ans><tr><th>típus</th><th>válasz</th><th>kérdés</th></tr><tr><td>S</td><td><b>right</b></td><td class=dim>A-S</td></tr><tr><td>P</td><td><b>right</b></td><td class=dim>A-P</td></tr><tr><td>P-o</td><td><b>red</b></td><td class=dim>A-P-o</td></tr><tr><td>PC-cube</td><td><b>right</b></td><td class=dim>A-PC-cube</td></tr><tr><td>PC-figure</td><td><b>away</b></td><td class=dim>A-PC-figure</td></tr></table>
+    <textarea class=note placeholder="megjegyzés"></textarea>
+  </div></div>
+</section>
+<section class=card data-group="A25" data-section="A" data-grade="ok">
+  <header><h2>A25</h2><span class=tag>easy</span>
+    <label class=mark><input type=checkbox class=replace> csere</label></header>
+  <div class=body><div class=figs><figure><a href='../images/v1/A25.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/A25.png'></a><figcaption>A25</figcaption></figure></div>
+  <div class=meta>
+    <div class=phys>2 hasáb · instabil szint 1 · margin -0.207 · dőlés <b>right</b><br>piros kocka: right · bábu 180° -6.5°</div>
+    <div class='sim g-ok'>A25: <b>ok</b></div>
+    <table class=ans><tr><th>típus</th><th>válasz</th><th>kérdés</th></tr><tr><td>S</td><td><b>left</b></td><td class=dim>A-S</td></tr><tr><td>P</td><td><b>right</b></td><td class=dim>A-P</td></tr><tr><td>P-o</td><td><b>red</b></td><td class=dim>A-P-o</td></tr><tr><td>PC-cube</td><td><b>right</b></td><td class=dim>A-PC-cube</td></tr><tr><td>PC-figure</td><td><b>toward</b></td><td class=dim>A-PC-figure</td></tr></table>
+    <textarea class=note placeholder="megjegyzés"></textarea>
+  </div></div>
+</section>
+<section class=card data-group="A26" data-section="A" data-grade="jelzés">
+  <header><h2>A26</h2><span class=tag>hard</span>
+    <label class=mark><input type=checkbox class=replace> csere</label></header>
+  <div class=body><div class=figs><figure><a href='../images/v1/A26.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/A26.png'></a><figcaption>A26</figcaption></figure></div>
+  <div class=meta>
+    <div class=phys>4 hasáb · instabil szint 2 · margin -0.204 · dőlés <b>left</b><br>piros kocka: left · bábu 180° -9.8°</div>
+    <div class='sim g-jelzés'>A26: <b>jelzés</b> – egy oldalkocka elmozdult</div>
+    <table class=ans><tr><th>típus</th><th>válasz</th><th>kérdés</th></tr><tr><td>S</td><td><b>right</b></td><td class=dim>A-S</td></tr><tr><td>P</td><td><b>left</b></td><td class=dim>A-P</td></tr><tr><td>P-o</td><td><b>red</b></td><td class=dim>A-P-o</td></tr><tr><td>PC-cube</td><td><b>left</b></td><td class=dim>A-PC-cube</td></tr><tr><td>PC-figure</td><td><b>toward</b></td><td class=dim>A-PC-figure</td></tr><tr><td>K</td><td><b>right</b></td><td class=dim>A-K</td></tr></table>
+    <textarea class=note placeholder="megjegyzés"></textarea>
+  </div></div>
+</section>
+<section class=card data-group="A27" data-section="A" data-grade="ok">
+  <header><h2>A27</h2><span class=tag>easy</span>
+    <label class=mark><input type=checkbox class=replace> csere</label></header>
+  <div class=body><div class=figs><figure><a href='../images/v1/A27.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/A27.png'></a><figcaption>A27</figcaption></figure></div>
+  <div class=meta>
+    <div class=phys>2 hasáb · instabil szint 1 · margin -0.240 · dőlés <b>right</b><br>piros kocka: left · bábu 180° +7.8°</div>
+    <div class='sim g-ok'>A27: <b>ok</b></div>
+    <table class=ans><tr><th>típus</th><th>válasz</th><th>kérdés</th></tr><tr><td>S</td><td><b>right</b></td><td class=dim>A-S</td></tr><tr><td>P</td><td><b>right</b></td><td class=dim>A-P</td></tr><tr><td>P-o</td><td><b>blue</b></td><td class=dim>A-P-o</td></tr><tr><td>PC-cube</td><td><b>left</b></td><td class=dim>A-PC-cube</td></tr><tr><td>PC-figure</td><td><b>toward</b></td><td class=dim>A-PC-figure</td></tr></table>
+    <textarea class=note placeholder="megjegyzés"></textarea>
+  </div></div>
+</section>
+<section class=card data-group="A28" data-section="A" data-grade="ok">
+  <header><h2>A28</h2><span class=tag>easy</span>
+    <label class=mark><input type=checkbox class=replace> csere</label></header>
+  <div class=body><div class=figs><figure><a href='../images/v1/A28.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/A28.png'></a><figcaption>A28</figcaption></figure></div>
+  <div class=meta>
+    <div class=phys>2 hasáb · instabil szint 1 · margin -0.225 · dőlés <b>left</b><br>piros kocka: left · bábu 180° +8.7°</div>
+    <div class='sim g-ok'>A28: <b>ok</b></div>
+    <table class=ans><tr><th>típus</th><th>válasz</th><th>kérdés</th></tr><tr><td>S</td><td><b>right</b></td><td class=dim>A-S</td></tr><tr><td>P</td><td><b>left</b></td><td class=dim>A-P</td></tr><tr><td>P-o</td><td><b>red</b></td><td class=dim>A-P-o</td></tr><tr><td>PC-cube</td><td><b>left</b></td><td class=dim>A-PC-cube</td></tr><tr><td>PC-figure</td><td><b>toward</b></td><td class=dim>A-PC-figure</td></tr><tr><td>K</td><td><b>right</b></td><td class=dim>A-K</td></tr></table>
+    <textarea class=note placeholder="megjegyzés"></textarea>
+  </div></div>
+</section>
+<section class=card data-group="A29" data-section="A" data-grade="ok">
+  <header><h2>A29</h2><span class=tag>hard</span>
+    <label class=mark><input type=checkbox class=replace> csere</label></header>
+  <div class=body><div class=figs><figure><a href='../images/v1/A29.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/A29.png'></a><figcaption>A29</figcaption></figure></div>
+  <div class=meta>
+    <div class=phys>3 hasáb · instabil szint 1 · margin -0.360 · dőlés <b>left</b><br>piros kocka: left · bábu 180° -2.6°</div>
+    <div class='sim g-ok'>A29: <b>ok</b></div>
+    <table class=ans><tr><th>típus</th><th>válasz</th><th>kérdés</th></tr><tr><td>S</td><td><b>right</b></td><td class=dim>A-S</td></tr><tr><td>P</td><td><b>left</b></td><td class=dim>A-P</td></tr><tr><td>P-o</td><td><b>red</b></td><td class=dim>A-P-o</td></tr><tr><td>PC-cube</td><td><b>left</b></td><td class=dim>A-PC-cube</td></tr><tr><td>PC-figure</td><td><b>toward</b></td><td class=dim>A-PC-figure</td></tr></table>
+    <textarea class=note placeholder="megjegyzés"></textarea>
+  </div></div>
+</section>
+<section class=card data-group="A30" data-section="A" data-grade="ok">
+  <header><h2>A30</h2><span class=tag>easy</span>
+    <label class=mark><input type=checkbox class=replace> csere</label></header>
+  <div class=body><div class=figs><figure><a href='../images/v1/A30.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/A30.png'></a><figcaption>A30</figcaption></figure></div>
+  <div class=meta>
+    <div class=phys>2 hasáb · instabil szint 1 · margin -0.339 · dőlés <b>right</b><br>piros kocka: right · bábu 180° +12.3°</div>
+    <div class='sim g-ok'>A30: <b>ok</b></div>
+    <table class=ans><tr><th>típus</th><th>válasz</th><th>kérdés</th></tr><tr><td>S</td><td><b>left</b></td><td class=dim>A-S</td></tr><tr><td>P</td><td><b>right</b></td><td class=dim>A-P</td></tr><tr><td>P-o</td><td><b>red</b></td><td class=dim>A-P-o</td></tr><tr><td>PC-cube</td><td><b>right</b></td><td class=dim>A-PC-cube</td></tr><tr><td>PC-figure</td><td><b>toward</b></td><td class=dim>A-PC-figure</td></tr></table>
+    <textarea class=note placeholder="megjegyzés"></textarea>
+  </div></div>
+</section>
+<section class=card data-group="A31" data-section="A" data-grade="ok">
+  <header><h2>A31</h2><span class=tag>easy</span>
+    <label class=mark><input type=checkbox class=replace> csere</label></header>
+  <div class=body><div class=figs><figure><a href='../images/v1/A31.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/A31.png'></a><figcaption>A31</figcaption></figure></div>
+  <div class=meta>
+    <div class=phys>2 hasáb · instabil szint 1 · margin -0.323 · dőlés <b>left</b><br>piros kocka: right · bábu 180° -14.7°</div>
+    <div class='sim g-ok'>A31: <b>ok</b></div>
+    <table class=ans><tr><th>típus</th><th>válasz</th><th>kérdés</th></tr><tr><td>S</td><td><b>left</b></td><td class=dim>A-S</td></tr><tr><td>P</td><td><b>left</b></td><td class=dim>A-P</td></tr><tr><td>P-o</td><td><b>blue</b></td><td class=dim>A-P-o</td></tr><tr><td>PC-cube</td><td><b>right</b></td><td class=dim>A-PC-cube</td></tr><tr><td>PC-figure</td><td><b>toward</b></td><td class=dim>A-PC-figure</td></tr><tr><td>K</td><td><b>right</b></td><td class=dim>A-K</td></tr></table>
+    <textarea class=note placeholder="megjegyzés"></textarea>
+  </div></div>
+</section>
+<section class=card data-group="A32" data-section="A" data-grade="ok">
+  <header><h2>A32</h2><span class=tag>hard</span>
+    <label class=mark><input type=checkbox class=replace> csere</label></header>
+  <div class=body><div class=figs><figure><a href='../images/v1/A32.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/A32.png'></a><figcaption>A32</figcaption></figure></div>
+  <div class=meta>
+    <div class=phys>3 hasáb · instabil szint 2 · margin -0.163 · dőlés <b>right</b><br>piros kocka: right · bábu 180° +0.6°</div>
+    <div class='sim g-ok'>A32: <b>ok</b></div>
+    <table class=ans><tr><th>típus</th><th>válasz</th><th>kérdés</th></tr><tr><td>S</td><td><b>left</b></td><td class=dim>A-S</td></tr><tr><td>P</td><td><b>right</b></td><td class=dim>A-P</td></tr><tr><td>P-o</td><td><b>red</b></td><td class=dim>A-P-o</td></tr><tr><td>PC-cube</td><td><b>right</b></td><td class=dim>A-PC-cube</td></tr><tr><td>PC-figure</td><td><b>toward</b></td><td class=dim>A-PC-figure</td></tr></table>
+    <textarea class=note placeholder="megjegyzés"></textarea>
+  </div></div>
+</section>
+<section class=card data-group="A33" data-section="A" data-grade="ok">
+  <header><h2>A33</h2><span class=tag>easy</span>
+    <label class=mark><input type=checkbox class=replace> csere</label></header>
+  <div class=body><div class=figs><figure><a href='../images/v1/A33.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/A33.png'></a><figcaption>A33</figcaption></figure></div>
+  <div class=meta>
+    <div class=phys>2 hasáb · instabil szint 1 · margin -0.224 · dőlés <b>right</b><br>piros kocka: left · bábu 180° +12.8°</div>
+    <div class='sim g-ok'>A33: <b>ok</b></div>
+    <table class=ans><tr><th>típus</th><th>válasz</th><th>kérdés</th></tr><tr><td>S</td><td><b>right</b></td><td class=dim>A-S</td></tr><tr><td>P</td><td><b>right</b></td><td class=dim>A-P</td></tr><tr><td>P-o</td><td><b>blue</b></td><td class=dim>A-P-o</td></tr><tr><td>PC-cube</td><td><b>left</b></td><td class=dim>A-PC-cube</td></tr><tr><td>PC-figure</td><td><b>toward</b></td><td class=dim>A-PC-figure</td></tr></table>
+    <textarea class=note placeholder="megjegyzés"></textarea>
+  </div></div>
+</section>
+<section class=card data-group="A34" data-section="A" data-grade="jelzés">
+  <header><h2>A34</h2><span class=tag>hard</span>
+    <label class=mark><input type=checkbox class=replace> csere</label></header>
+  <div class=body><div class=figs><figure><a href='../images/v1/A34.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/A34.png'></a><figcaption>A34</figcaption></figure></div>
+  <div class=meta>
+    <div class=phys>4 hasáb · instabil szint 1 · margin -0.251 · dőlés <b>left</b><br>piros kocka: right · bábu 180° -5.7°</div>
+    <div class='sim g-jelzés'>A34: <b>jelzés</b> – egy oldalkocka elmozdult</div>
+    <table class=ans><tr><th>típus</th><th>válasz</th><th>kérdés</th></tr><tr><td>S</td><td><b>left</b></td><td class=dim>A-S</td></tr><tr><td>P</td><td><b>left</b></td><td class=dim>A-P</td></tr><tr><td>P-o</td><td><b>blue</b></td><td class=dim>A-P-o</td></tr><tr><td>PC-cube</td><td><b>right</b></td><td class=dim>A-PC-cube</td></tr><tr><td>PC-figure</td><td><b>toward</b></td><td class=dim>A-PC-figure</td></tr></table>
+    <textarea class=note placeholder="megjegyzés"></textarea>
+  </div></div>
+</section>
+<section class=card data-group="A35" data-section="A" data-grade="ok">
+  <header><h2>A35</h2><span class=tag>hard</span>
+    <label class=mark><input type=checkbox class=replace> csere</label></header>
+  <div class=body><div class=figs><figure><a href='../images/v1/A35.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/A35.png'></a><figcaption>A35</figcaption></figure></div>
+  <div class=meta>
+    <div class=phys>3 hasáb · instabil szint 2 · margin -0.237 · dőlés <b>right</b><br>piros kocka: left · bábu 180° -8.0°</div>
+    <div class='sim g-ok'>A35: <b>ok</b></div>
+    <table class=ans><tr><th>típus</th><th>válasz</th><th>kérdés</th></tr><tr><td>S</td><td><b>right</b></td><td class=dim>A-S</td></tr><tr><td>P</td><td><b>right</b></td><td class=dim>A-P</td></tr><tr><td>P-o</td><td><b>blue</b></td><td class=dim>A-P-o</td></tr><tr><td>PC-cube</td><td><b>left</b></td><td class=dim>A-PC-cube</td></tr><tr><td>PC-figure</td><td><b>toward</b></td><td class=dim>A-PC-figure</td></tr></table>
+    <textarea class=note placeholder="megjegyzés"></textarea>
+  </div></div>
+</section>
+<section class=card data-group="A36" data-section="A" data-grade="jelzés">
+  <header><h2>A36</h2><span class=tag>hard</span>
+    <label class=mark><input type=checkbox class=replace> csere</label></header>
+  <div class=body><div class=figs><figure><a href='../images/v1/A36.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/A36.png'></a><figcaption>A36</figcaption></figure></div>
+  <div class=meta>
+    <div class=phys>4 hasáb · instabil szint 1 · margin -0.271 · dőlés <b>left</b><br>piros kocka: right · bábu 180° +10.4°</div>
+    <div class='sim g-jelzés'>A36: <b>jelzés</b> – egy oldalkocka elmozdult</div>
+    <table class=ans><tr><th>típus</th><th>válasz</th><th>kérdés</th></tr><tr><td>S</td><td><b>left</b></td><td class=dim>A-S</td></tr><tr><td>P</td><td><b>left</b></td><td class=dim>A-P</td></tr><tr><td>P-o</td><td><b>blue</b></td><td class=dim>A-P-o</td></tr><tr><td>PC-cube</td><td><b>right</b></td><td class=dim>A-PC-cube</td></tr><tr><td>PC-figure</td><td><b>toward</b></td><td class=dim>A-PC-figure</td></tr><tr><td>K</td><td><b>right</b></td><td class=dim>A-K</td></tr></table>
+    <textarea class=note placeholder="megjegyzés"></textarea>
+  </div></div>
+</section>
+<section class=card data-group="A37" data-section="A" data-grade="ok">
+  <header><h2>A37</h2><span class=tag>easy</span>
+    <label class=mark><input type=checkbox class=replace> csere</label></header>
+  <div class=body><div class=figs><figure><a href='../images/v1/A37.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/A37.png'></a><figcaption>A37</figcaption></figure></div>
+  <div class=meta>
+    <div class=phys>2 hasáb · instabil szint 1 · margin -0.161 · dőlés <b>right</b><br>piros kocka: left · bábu 180° -4.6°</div>
+    <div class='sim g-ok'>A37: <b>ok</b></div>
+    <table class=ans><tr><th>típus</th><th>válasz</th><th>kérdés</th></tr><tr><td>S</td><td><b>right</b></td><td class=dim>A-S</td></tr><tr><td>P</td><td><b>right</b></td><td class=dim>A-P</td></tr><tr><td>P-o</td><td><b>blue</b></td><td class=dim>A-P-o</td></tr><tr><td>PC-cube</td><td><b>left</b></td><td class=dim>A-PC-cube</td></tr><tr><td>PC-figure</td><td><b>toward</b></td><td class=dim>A-PC-figure</td></tr><tr><td>K</td><td><b>left</b></td><td class=dim>A-K</td></tr></table>
+    <textarea class=note placeholder="megjegyzés"></textarea>
+  </div></div>
+</section>
+<section class=card data-group="A38" data-section="A" data-grade="ok">
+  <header><h2>A38</h2><span class=tag>easy</span>
+    <label class=mark><input type=checkbox class=replace> csere</label></header>
+  <div class=body><div class=figs><figure><a href='../images/v1/A38.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/A38.png'></a><figcaption>A38</figcaption></figure></div>
+  <div class=meta>
+    <div class=phys>2 hasáb · instabil szint 1 · margin -0.346 · dőlés <b>left</b><br>piros kocka: left · bábu 0° -14.1°</div>
+    <div class='sim g-ok'>A38: <b>ok</b></div>
+    <table class=ans><tr><th>típus</th><th>válasz</th><th>kérdés</th></tr><tr><td>S</td><td><b>left</b></td><td class=dim>A-S</td></tr><tr><td>P</td><td><b>left</b></td><td class=dim>A-P</td></tr><tr><td>P-o</td><td><b>red</b></td><td class=dim>A-P-o</td></tr><tr><td>PC-cube</td><td><b>left</b></td><td class=dim>A-PC-cube</td></tr><tr><td>PC-figure</td><td><b>away</b></td><td class=dim>A-PC-figure</td></tr><tr><td>K</td><td><b>left</b></td><td class=dim>A-K</td></tr></table>
+    <textarea class=note placeholder="megjegyzés"></textarea>
+  </div></div>
+</section>
+<section class=card data-group="A39" data-section="A" data-grade="ok">
+  <header><h2>A39</h2><span class=tag>easy</span>
+    <label class=mark><input type=checkbox class=replace> csere</label></header>
+  <div class=body><div class=figs><figure><a href='../images/v1/A39.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/A39.png'></a><figcaption>A39</figcaption></figure></div>
+  <div class=meta>
+    <div class=phys>2 hasáb · instabil szint 1 · margin -0.191 · dőlés <b>left</b><br>piros kocka: right · bábu 180° +5.6°</div>
+    <div class='sim g-ok'>A39: <b>ok</b></div>
+    <table class=ans><tr><th>típus</th><th>válasz</th><th>kérdés</th></tr><tr><td>S</td><td><b>left</b></td><td class=dim>A-S</td></tr><tr><td>P</td><td><b>left</b></td><td class=dim>A-P</td></tr><tr><td>P-o</td><td><b>blue</b></td><td class=dim>A-P-o</td></tr><tr><td>PC-cube</td><td><b>right</b></td><td class=dim>A-PC-cube</td></tr><tr><td>PC-figure</td><td><b>toward</b></td><td class=dim>A-PC-figure</td></tr><tr><td>K</td><td><b>right</b></td><td class=dim>A-K</td></tr></table>
+    <textarea class=note placeholder="megjegyzés"></textarea>
+  </div></div>
+</section>
+<section class=card data-group="A40" data-section="A" data-grade="jelzés">
+  <header><h2>A40</h2><span class=tag>hard</span>
+    <label class=mark><input type=checkbox class=replace> csere</label></header>
+  <div class=body><div class=figs><figure><a href='../images/v1/A40.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/A40.png'></a><figcaption>A40</figcaption></figure></div>
+  <div class=meta>
+    <div class=phys>3 hasáb · instabil szint 1 · margin -0.287 · dőlés <b>left</b><br>piros kocka: right · bábu 0° +7.0°</div>
+    <div class='sim g-jelzés'>A40: <b>jelzés</b> – egy oldalkocka elmozdult</div>
+    <table class=ans><tr><th>típus</th><th>válasz</th><th>kérdés</th></tr><tr><td>S</td><td><b>right</b></td><td class=dim>A-S</td></tr><tr><td>P</td><td><b>left</b></td><td class=dim>A-P</td></tr><tr><td>P-o</td><td><b>blue</b></td><td class=dim>A-P-o</td></tr><tr><td>PC-cube</td><td><b>right</b></td><td class=dim>A-PC-cube</td></tr><tr><td>PC-figure</td><td><b>away</b></td><td class=dim>A-PC-figure</td></tr><tr><td>K</td><td><b>left</b></td><td class=dim>A-K</td></tr></table>
+    <textarea class=note placeholder="megjegyzés"></textarea>
+  </div></div>
+</section>
+<section class=card data-group="B01" data-section="B" data-grade="ok">
+  <header><h2>B01</h2><span class=tag>easy</span>
+    <label class=mark><input type=checkbox class=replace> csere</label></header>
+  <div class=body><div class=figs><figure><a href='../images/v1/B01-P.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/B01-P.png'></a><figcaption>B01-P</figcaption></figure><figure><a href='../images/v1/B01-K.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/B01-K.png'></a><figcaption>B01-K</figcaption></figure><figure><a href='../images/v1/B01-S.png' target=_blank><img loading=lazy width=1552 height=576 src='../images/v1/B01-S.png'></a><figcaption>B01-S</figcaption></figure><figure><a href='../images/v1/B01-PC-2.png' target=_blank><img loading=lazy width=1552 height=576 src='../images/v1/B01-PC-2.png'></a><figcaption>B01-PC-2</figcaption></figure></div>
+  <div class=meta>
+    <div class=phys>6 kocka · forgatás cw<br>elforgatva: <b>stable</b> (margin +0.250) · eredeti: stable (margin +0.167)</div>
+    <div class='sim g-ok'>B01/rotated: <b>ok</b></div><div class='sim g-ok'>B01/original: <b>ok</b></div>
+    <table class=ans><tr><th>típus</th><th>válasz</th><th>kérdés</th></tr><tr><td>S</td><td><b>1</b></td><td class=dim>B-S-cw</td></tr><tr><td>P</td><td><b>stays</b></td><td class=dim>B-P</td></tr><tr><td>PC-2</td><td><b>2</b></td><td class=dim>B-PC-2</td></tr><tr><td>K</td><td><b>stays</b></td><td class=dim>B-K-cw</td></tr></table>
+    <textarea class=note placeholder="megjegyzés"></textarea>
+  </div></div>
+</section>
+<section class=card data-group="B02" data-section="B" data-grade="ok">
+  <header><h2>B02</h2><span class=tag>hard</span>
+    <label class=mark><input type=checkbox class=replace> csere</label></header>
+  <div class=body><div class=figs><figure><a href='../images/v1/B02-P.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/B02-P.png'></a><figcaption>B02-P</figcaption></figure><figure><a href='../images/v1/B02-K.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/B02-K.png'></a><figcaption>B02-K</figcaption></figure><figure><a href='../images/v1/B02-S.png' target=_blank><img loading=lazy width=1552 height=576 src='../images/v1/B02-S.png'></a><figcaption>B02-S</figcaption></figure><figure><a href='../images/v1/B02-PC-2.png' target=_blank><img loading=lazy width=1552 height=576 src='../images/v1/B02-PC-2.png'></a><figcaption>B02-PC-2</figcaption></figure></div>
+  <div class=meta>
+    <div class=phys>7 kocka · forgatás ccw<br>elforgatva: <b>falls left</b> (margin -0.214) · eredeti: stable (margin +0.357)</div>
+    <div class='sim g-ok'>B02/rotated: <b>ok</b></div><div class='sim g-ok'>B02/original: <b>ok</b></div>
+    <table class=ans><tr><th>típus</th><th>válasz</th><th>kérdés</th></tr><tr><td>S</td><td><b>2</b></td><td class=dim>B-S-ccw</td></tr><tr><td>P</td><td><b>falls</b></td><td class=dim>B-P</td></tr><tr><td>PC-2</td><td><b>2</b></td><td class=dim>B-PC-2</td></tr><tr><td>K</td><td><b>falls</b></td><td class=dim>B-K-ccw</td></tr></table>
+    <textarea class=note placeholder="megjegyzés"></textarea>
+  </div></div>
+</section>
+<section class=card data-group="B03" data-section="B" data-grade="ok">
+  <header><h2>B03</h2><span class=tag>hard</span>
+    <label class=mark><input type=checkbox class=replace> csere</label></header>
+  <div class=body><div class=figs><figure><a href='../images/v1/B03-P.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/B03-P.png'></a><figcaption>B03-P</figcaption></figure><figure><a href='../images/v1/B03-K.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/B03-K.png'></a><figcaption>B03-K</figcaption></figure><figure><a href='../images/v1/B03-S.png' target=_blank><img loading=lazy width=1552 height=576 src='../images/v1/B03-S.png'></a><figcaption>B03-S</figcaption></figure><figure><a href='../images/v1/B03-PC-2.png' target=_blank><img loading=lazy width=1552 height=576 src='../images/v1/B03-PC-2.png'></a><figcaption>B03-PC-2</figcaption></figure></div>
+  <div class=meta>
+    <div class=phys>8 kocka · forgatás ccw<br>elforgatva: <b>stable</b> (margin +0.208) · eredeti: stable (margin +0.250)</div>
+    <div class='sim g-ok'>B03/rotated: <b>ok</b></div><div class='sim g-ok'>B03/original: <b>ok</b></div>
+    <table class=ans><tr><th>típus</th><th>válasz</th><th>kérdés</th></tr><tr><td>S</td><td><b>2</b></td><td class=dim>B-S-ccw</td></tr><tr><td>P</td><td><b>stays</b></td><td class=dim>B-P</td></tr><tr><td>PC-2</td><td><b>1</b></td><td class=dim>B-PC-2</td></tr><tr><td>K</td><td><b>stays</b></td><td class=dim>B-K-ccw</td></tr></table>
+    <textarea class=note placeholder="megjegyzés"></textarea>
+  </div></div>
+</section>
+<section class=card data-group="B04" data-section="B" data-grade="ok">
+  <header><h2>B04</h2><span class=tag>easy</span>
+    <label class=mark><input type=checkbox class=replace> csere</label></header>
+  <div class=body><div class=figs><figure><a href='../images/v1/B04-P.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/B04-P.png'></a><figcaption>B04-P</figcaption></figure><figure><a href='../images/v1/B04-K.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/B04-K.png'></a><figcaption>B04-K</figcaption></figure><figure><a href='../images/v1/B04-S.png' target=_blank><img loading=lazy width=1552 height=576 src='../images/v1/B04-S.png'></a><figcaption>B04-S</figcaption></figure><figure><a href='../images/v1/B04-PC-2.png' target=_blank><img loading=lazy width=1552 height=576 src='../images/v1/B04-PC-2.png'></a><figcaption>B04-PC-2</figcaption></figure></div>
+  <div class=meta>
+    <div class=phys>6 kocka · forgatás cw<br>elforgatva: <b>falls right</b> (margin -0.167) · eredeti: stable (margin +0.500)</div>
+    <div class='sim g-ok'>B04/rotated: <b>ok</b></div><div class='sim g-ok'>B04/original: <b>ok</b></div>
+    <table class=ans><tr><th>típus</th><th>válasz</th><th>kérdés</th></tr><tr><td>S</td><td><b>2</b></td><td class=dim>B-S-cw</td></tr><tr><td>P</td><td><b>falls</b></td><td class=dim>B-P</td></tr><tr><td>PC-2</td><td><b>1</b></td><td class=dim>B-PC-2</td></tr><tr><td>K</td><td><b>falls</b></td><td class=dim>B-K-cw</td></tr></table>
+    <textarea class=note placeholder="megjegyzés"></textarea>
+  </div></div>
+</section>
+<section class=card data-group="B05" data-section="B" data-grade="ok">
+  <header><h2>B05</h2><span class=tag>hard</span>
+    <label class=mark><input type=checkbox class=replace> csere</label></header>
+  <div class=body><div class=figs><figure><a href='../images/v1/B05-P.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/B05-P.png'></a><figcaption>B05-P</figcaption></figure><figure><a href='../images/v1/B05-K.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/B05-K.png'></a><figcaption>B05-K</figcaption></figure><figure><a href='../images/v1/B05-S.png' target=_blank><img loading=lazy width=1552 height=576 src='../images/v1/B05-S.png'></a><figcaption>B05-S</figcaption></figure><figure><a href='../images/v1/B05-PC-2.png' target=_blank><img loading=lazy width=1552 height=576 src='../images/v1/B05-PC-2.png'></a><figcaption>B05-PC-2</figcaption></figure></div>
+  <div class=meta>
+    <div class=phys>10 kocka · forgatás ccw<br>elforgatva: <b>falls right</b> (margin -0.400) · eredeti: stable (margin +0.333)</div>
+    <div class='sim g-ok'>B05/rotated: <b>ok</b></div><div class='sim g-ok'>B05/original: <b>ok</b></div>
+    <table class=ans><tr><th>típus</th><th>válasz</th><th>kérdés</th></tr><tr><td>S</td><td><b>1</b></td><td class=dim>B-S-ccw</td></tr><tr><td>P</td><td><b>falls</b></td><td class=dim>B-P</td></tr><tr><td>PC-2</td><td><b>2</b></td><td class=dim>B-PC-2</td></tr><tr><td>K</td><td><b>falls</b></td><td class=dim>B-K-ccw</td></tr></table>
+    <textarea class=note placeholder="megjegyzés"></textarea>
+  </div></div>
+</section>
+<section class=card data-group="B06" data-section="B" data-grade="ok">
+  <header><h2>B06</h2><span class=tag>easy</span>
+    <label class=mark><input type=checkbox class=replace> csere</label></header>
+  <div class=body><div class=figs><figure><a href='../images/v1/B06-P.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/B06-P.png'></a><figcaption>B06-P</figcaption></figure><figure><a href='../images/v1/B06-S.png' target=_blank><img loading=lazy width=1552 height=576 src='../images/v1/B06-S.png'></a><figcaption>B06-S</figcaption></figure><figure><a href='../images/v1/B06-PC-2.png' target=_blank><img loading=lazy width=1552 height=576 src='../images/v1/B06-PC-2.png'></a><figcaption>B06-PC-2</figcaption></figure></div>
+  <div class=meta>
+    <div class=phys>6 kocka · forgatás ccw<br>elforgatva: <b>falls left</b> (margin -0.333) · eredeti: stable (margin +0.333)</div>
+    <div class='sim g-ok'>B06/rotated: <b>ok</b></div><div class='sim g-ok'>B06/original: <b>ok</b></div>
+    <table class=ans><tr><th>típus</th><th>válasz</th><th>kérdés</th></tr><tr><td>S</td><td><b>2</b></td><td class=dim>B-S-ccw</td></tr><tr><td>P</td><td><b>falls</b></td><td class=dim>B-P</td></tr><tr><td>PC-2</td><td><b>2</b></td><td class=dim>B-PC-2</td></tr></table>
+    <textarea class=note placeholder="megjegyzés"></textarea>
+  </div></div>
+</section>
+<section class=card data-group="B07" data-section="B" data-grade="ok">
+  <header><h2>B07</h2><span class=tag>easy</span>
+    <label class=mark><input type=checkbox class=replace> csere</label></header>
+  <div class=body><div class=figs><figure><a href='../images/v1/B07-P.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/B07-P.png'></a><figcaption>B07-P</figcaption></figure><figure><a href='../images/v1/B07-S.png' target=_blank><img loading=lazy width=1552 height=576 src='../images/v1/B07-S.png'></a><figcaption>B07-S</figcaption></figure><figure><a href='../images/v1/B07-PC-2.png' target=_blank><img loading=lazy width=1552 height=576 src='../images/v1/B07-PC-2.png'></a><figcaption>B07-PC-2</figcaption></figure></div>
+  <div class=meta>
+    <div class=phys>6 kocka · forgatás cw<br>elforgatva: <b>falls left</b> (margin -0.167) · eredeti: stable (margin +0.333)</div>
+    <div class='sim g-ok'>B07/rotated: <b>ok</b></div><div class='sim g-ok'>B07/original: <b>ok</b></div>
+    <table class=ans><tr><th>típus</th><th>válasz</th><th>kérdés</th></tr><tr><td>S</td><td><b>2</b></td><td class=dim>B-S-cw</td></tr><tr><td>P</td><td><b>falls</b></td><td class=dim>B-P</td></tr><tr><td>PC-2</td><td><b>2</b></td><td class=dim>B-PC-2</td></tr></table>
+    <textarea class=note placeholder="megjegyzés"></textarea>
+  </div></div>
+</section>
+<section class=card data-group="B08" data-section="B" data-grade="ok">
+  <header><h2>B08</h2><span class=tag>easy</span>
+    <label class=mark><input type=checkbox class=replace> csere</label></header>
+  <div class=body><div class=figs><figure><a href='../images/v1/B08-P.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/B08-P.png'></a><figcaption>B08-P</figcaption></figure><figure><a href='../images/v1/B08-K.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/B08-K.png'></a><figcaption>B08-K</figcaption></figure><figure><a href='../images/v1/B08-S.png' target=_blank><img loading=lazy width=1552 height=576 src='../images/v1/B08-S.png'></a><figcaption>B08-S</figcaption></figure><figure><a href='../images/v1/B08-PC-2.png' target=_blank><img loading=lazy width=1552 height=576 src='../images/v1/B08-PC-2.png'></a><figcaption>B08-PC-2</figcaption></figure></div>
+  <div class=meta>
+    <div class=phys>6 kocka · forgatás cw<br>elforgatva: <b>falls right</b> (margin -0.167) · eredeti: stable (margin +0.444)</div>
+    <div class='sim g-ok'>B08/rotated: <b>ok</b></div><div class='sim g-ok'>B08/original: <b>ok</b></div>
+    <table class=ans><tr><th>típus</th><th>válasz</th><th>kérdés</th></tr><tr><td>S</td><td><b>1</b></td><td class=dim>B-S-cw</td></tr><tr><td>P</td><td><b>falls</b></td><td class=dim>B-P</td></tr><tr><td>PC-2</td><td><b>1</b></td><td class=dim>B-PC-2</td></tr><tr><td>K</td><td><b>falls</b></td><td class=dim>B-K-cw</td></tr></table>
+    <textarea class=note placeholder="megjegyzés"></textarea>
+  </div></div>
+</section>
+<section class=card data-group="B09" data-section="B" data-grade="ok">
+  <header><h2>B09</h2><span class=tag>hard</span>
+    <label class=mark><input type=checkbox class=replace> csere</label></header>
+  <div class=body><div class=figs><figure><a href='../images/v1/B09-P.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/B09-P.png'></a><figcaption>B09-P</figcaption></figure><figure><a href='../images/v1/B09-S.png' target=_blank><img loading=lazy width=1552 height=576 src='../images/v1/B09-S.png'></a><figcaption>B09-S</figcaption></figure><figure><a href='../images/v1/B09-PC-2.png' target=_blank><img loading=lazy width=1552 height=576 src='../images/v1/B09-PC-2.png'></a><figcaption>B09-PC-2</figcaption></figure></div>
+  <div class=meta>
+    <div class=phys>10 kocka · forgatás ccw<br>elforgatva: <b>stable</b> (margin +0.300) · eredeti: stable (margin +0.500)</div>
+    <div class='sim g-ok'>B09/rotated: <b>ok</b></div><div class='sim g-ok'>B09/original: <b>ok</b></div>
+    <table class=ans><tr><th>típus</th><th>válasz</th><th>kérdés</th></tr><tr><td>S</td><td><b>1</b></td><td class=dim>B-S-ccw</td></tr><tr><td>P</td><td><b>stays</b></td><td class=dim>B-P</td></tr><tr><td>PC-2</td><td><b>1</b></td><td class=dim>B-PC-2</td></tr></table>
+    <textarea class=note placeholder="megjegyzés"></textarea>
+  </div></div>
+</section>
+<section class=card data-group="B10" data-section="B" data-grade="ok">
+  <header><h2>B10</h2><span class=tag>hard</span>
+    <label class=mark><input type=checkbox class=replace> csere</label></header>
+  <div class=body><div class=figs><figure><a href='../images/v1/B10-P.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/B10-P.png'></a><figcaption>B10-P</figcaption></figure><figure><a href='../images/v1/B10-S.png' target=_blank><img loading=lazy width=1552 height=576 src='../images/v1/B10-S.png'></a><figcaption>B10-S</figcaption></figure><figure><a href='../images/v1/B10-PC-2.png' target=_blank><img loading=lazy width=1552 height=576 src='../images/v1/B10-PC-2.png'></a><figcaption>B10-PC-2</figcaption></figure></div>
+  <div class=meta>
+    <div class=phys>7 kocka · forgatás cw<br>elforgatva: <b>falls right</b> (margin -0.214) · eredeti: stable (margin +0.482)</div>
+    <div class='sim g-ok'>B10/rotated: <b>ok</b></div><div class='sim g-ok'>B10/original: <b>ok</b></div>
+    <table class=ans><tr><th>típus</th><th>válasz</th><th>kérdés</th></tr><tr><td>S</td><td><b>2</b></td><td class=dim>B-S-cw</td></tr><tr><td>P</td><td><b>falls</b></td><td class=dim>B-P</td></tr><tr><td>PC-2</td><td><b>2</b></td><td class=dim>B-PC-2</td></tr></table>
+    <textarea class=note placeholder="megjegyzés"></textarea>
+  </div></div>
+</section>
+<section class=card data-group="B11" data-section="B" data-grade="ok">
+  <header><h2>B11</h2><span class=tag>hard</span>
+    <label class=mark><input type=checkbox class=replace> csere</label></header>
+  <div class=body><div class=figs><figure><a href='../images/v1/B11-P.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/B11-P.png'></a><figcaption>B11-P</figcaption></figure><figure><a href='../images/v1/B11-S.png' target=_blank><img loading=lazy width=1552 height=576 src='../images/v1/B11-S.png'></a><figcaption>B11-S</figcaption></figure><figure><a href='../images/v1/B11-PC-2.png' target=_blank><img loading=lazy width=1552 height=576 src='../images/v1/B11-PC-2.png'></a><figcaption>B11-PC-2</figcaption></figure></div>
+  <div class=meta>
+    <div class=phys>9 kocka · forgatás cw<br>elforgatva: <b>falls left</b> (margin -0.278) · eredeti: stable (margin +0.472)</div>
+    <div class='sim g-ok'>B11/rotated: <b>ok</b></div><div class='sim g-ok'>B11/original: <b>ok</b></div>
+    <table class=ans><tr><th>típus</th><th>válasz</th><th>kérdés</th></tr><tr><td>S</td><td><b>1</b></td><td class=dim>B-S-cw</td></tr><tr><td>P</td><td><b>falls</b></td><td class=dim>B-P</td></tr><tr><td>PC-2</td><td><b>1</b></td><td class=dim>B-PC-2</td></tr></table>
+    <textarea class=note placeholder="megjegyzés"></textarea>
+  </div></div>
+</section>
+<section class=card data-group="B12" data-section="B" data-grade="ok">
+  <header><h2>B12</h2><span class=tag>easy</span>
+    <label class=mark><input type=checkbox class=replace> csere</label></header>
+  <div class=body><div class=figs><figure><a href='../images/v1/B12-P.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/B12-P.png'></a><figcaption>B12-P</figcaption></figure><figure><a href='../images/v1/B12-S.png' target=_blank><img loading=lazy width=1552 height=576 src='../images/v1/B12-S.png'></a><figcaption>B12-S</figcaption></figure><figure><a href='../images/v1/B12-PC-2.png' target=_blank><img loading=lazy width=1552 height=576 src='../images/v1/B12-PC-2.png'></a><figcaption>B12-PC-2</figcaption></figure></div>
+  <div class=meta>
+    <div class=phys>6 kocka · forgatás cw<br>elforgatva: <b>stable</b> (margin +0.333) · eredeti: stable (margin +0.417)</div>
+    <div class='sim g-ok'>B12/rotated: <b>ok</b></div><div class='sim g-ok'>B12/original: <b>ok</b></div>
+    <table class=ans><tr><th>típus</th><th>válasz</th><th>kérdés</th></tr><tr><td>S</td><td><b>2</b></td><td class=dim>B-S-cw</td></tr><tr><td>P</td><td><b>stays</b></td><td class=dim>B-P</td></tr><tr><td>PC-2</td><td><b>1</b></td><td class=dim>B-PC-2</td></tr></table>
+    <textarea class=note placeholder="megjegyzés"></textarea>
+  </div></div>
+</section>
+<section class=card data-group="B13" data-section="B" data-grade="ok">
+  <header><h2>B13</h2><span class=tag>hard</span>
+    <label class=mark><input type=checkbox class=replace> csere</label></header>
+  <div class=body><div class=figs><figure><a href='../images/v1/B13-P.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/B13-P.png'></a><figcaption>B13-P</figcaption></figure><figure><a href='../images/v1/B13-S.png' target=_blank><img loading=lazy width=1552 height=576 src='../images/v1/B13-S.png'></a><figcaption>B13-S</figcaption></figure><figure><a href='../images/v1/B13-PC-2.png' target=_blank><img loading=lazy width=1552 height=576 src='../images/v1/B13-PC-2.png'></a><figcaption>B13-PC-2</figcaption></figure></div>
+  <div class=meta>
+    <div class=phys>10 kocka · forgatás ccw<br>elforgatva: <b>falls left</b> (margin -0.300) · eredeti: stable (margin +0.300)</div>
+    <div class='sim g-ok'>B13/rotated: <b>ok</b></div><div class='sim g-ok'>B13/original: <b>ok</b></div>
+    <table class=ans><tr><th>típus</th><th>válasz</th><th>kérdés</th></tr><tr><td>S</td><td><b>1</b></td><td class=dim>B-S-ccw</td></tr><tr><td>P</td><td><b>falls</b></td><td class=dim>B-P</td></tr><tr><td>PC-2</td><td><b>1</b></td><td class=dim>B-PC-2</td></tr></table>
+    <textarea class=note placeholder="megjegyzés"></textarea>
+  </div></div>
+</section>
+<section class=card data-group="B14" data-section="B" data-grade="ok">
+  <header><h2>B14</h2><span class=tag>hard</span>
+    <label class=mark><input type=checkbox class=replace> csere</label></header>
+  <div class=body><div class=figs><figure><a href='../images/v1/B14-P.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/B14-P.png'></a><figcaption>B14-P</figcaption></figure><figure><a href='../images/v1/B14-K.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/B14-K.png'></a><figcaption>B14-K</figcaption></figure><figure><a href='../images/v1/B14-S.png' target=_blank><img loading=lazy width=1552 height=576 src='../images/v1/B14-S.png'></a><figcaption>B14-S</figcaption></figure><figure><a href='../images/v1/B14-PC-2.png' target=_blank><img loading=lazy width=1552 height=576 src='../images/v1/B14-PC-2.png'></a><figcaption>B14-PC-2</figcaption></figure></div>
+  <div class=meta>
+    <div class=phys>8 kocka · forgatás cw<br>elforgatva: <b>falls right</b> (margin -0.250) · eredeti: stable (margin +0.438)</div>
+    <div class='sim g-ok'>B14/rotated: <b>ok</b></div><div class='sim g-ok'>B14/original: <b>ok</b></div>
+    <table class=ans><tr><th>típus</th><th>válasz</th><th>kérdés</th></tr><tr><td>S</td><td><b>2</b></td><td class=dim>B-S-cw</td></tr><tr><td>P</td><td><b>falls</b></td><td class=dim>B-P</td></tr><tr><td>PC-2</td><td><b>2</b></td><td class=dim>B-PC-2</td></tr><tr><td>K</td><td><b>falls</b></td><td class=dim>B-K-cw</td></tr></table>
+    <textarea class=note placeholder="megjegyzés"></textarea>
+  </div></div>
+</section>
+<section class=card data-group="B15" data-section="B" data-grade="ok">
+  <header><h2>B15</h2><span class=tag>easy</span>
+    <label class=mark><input type=checkbox class=replace> csere</label></header>
+  <div class=body><div class=figs><figure><a href='../images/v1/B15-P.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/B15-P.png'></a><figcaption>B15-P</figcaption></figure><figure><a href='../images/v1/B15-K.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/B15-K.png'></a><figcaption>B15-K</figcaption></figure><figure><a href='../images/v1/B15-S.png' target=_blank><img loading=lazy width=1552 height=576 src='../images/v1/B15-S.png'></a><figcaption>B15-S</figcaption></figure><figure><a href='../images/v1/B15-PC-2.png' target=_blank><img loading=lazy width=1552 height=576 src='../images/v1/B15-PC-2.png'></a><figcaption>B15-PC-2</figcaption></figure></div>
+  <div class=meta>
+    <div class=phys>6 kocka · forgatás ccw<br>elforgatva: <b>falls left</b> (margin -0.167) · eredeti: stable (margin +0.444)</div>
+    <div class='sim g-ok'>B15/rotated: <b>ok</b></div><div class='sim g-ok'>B15/original: <b>ok</b></div>
+    <table class=ans><tr><th>típus</th><th>válasz</th><th>kérdés</th></tr><tr><td>S</td><td><b>1</b></td><td class=dim>B-S-ccw</td></tr><tr><td>P</td><td><b>falls</b></td><td class=dim>B-P</td></tr><tr><td>PC-2</td><td><b>2</b></td><td class=dim>B-PC-2</td></tr><tr><td>K</td><td><b>falls</b></td><td class=dim>B-K-ccw</td></tr></table>
+    <textarea class=note placeholder="megjegyzés"></textarea>
+  </div></div>
+</section>
+<section class=card data-group="B16" data-section="B" data-grade="ok">
+  <header><h2>B16</h2><span class=tag>easy</span>
+    <label class=mark><input type=checkbox class=replace> csere</label></header>
+  <div class=body><div class=figs><figure><a href='../images/v1/B16-P.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/B16-P.png'></a><figcaption>B16-P</figcaption></figure><figure><a href='../images/v1/B16-K.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/B16-K.png'></a><figcaption>B16-K</figcaption></figure><figure><a href='../images/v1/B16-S.png' target=_blank><img loading=lazy width=1552 height=576 src='../images/v1/B16-S.png'></a><figcaption>B16-S</figcaption></figure><figure><a href='../images/v1/B16-PC-2.png' target=_blank><img loading=lazy width=1552 height=576 src='../images/v1/B16-PC-2.png'></a><figcaption>B16-PC-2</figcaption></figure></div>
+  <div class=meta>
+    <div class=phys>6 kocka · forgatás ccw<br>elforgatva: <b>stable</b> (margin +0.167) · eredeti: stable (margin +0.417)</div>
+    <div class='sim g-ok'>B16/rotated: <b>ok</b></div><div class='sim g-ok'>B16/original: <b>ok</b></div>
+    <table class=ans><tr><th>típus</th><th>válasz</th><th>kérdés</th></tr><tr><td>S</td><td><b>1</b></td><td class=dim>B-S-ccw</td></tr><tr><td>P</td><td><b>stays</b></td><td class=dim>B-P</td></tr><tr><td>PC-2</td><td><b>1</b></td><td class=dim>B-PC-2</td></tr><tr><td>K</td><td><b>stays</b></td><td class=dim>B-K-ccw</td></tr></table>
+    <textarea class=note placeholder="megjegyzés"></textarea>
+  </div></div>
+</section>
+<section class=card data-group="B17" data-section="B" data-grade="ok">
+  <header><h2>B17</h2><span class=tag>hard</span>
+    <label class=mark><input type=checkbox class=replace> csere</label></header>
+  <div class=body><div class=figs><figure><a href='../images/v1/B17-P.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/B17-P.png'></a><figcaption>B17-P</figcaption></figure><figure><a href='../images/v1/B17-S.png' target=_blank><img loading=lazy width=1552 height=576 src='../images/v1/B17-S.png'></a><figcaption>B17-S</figcaption></figure><figure><a href='../images/v1/B17-PC-2.png' target=_blank><img loading=lazy width=1552 height=576 src='../images/v1/B17-PC-2.png'></a><figcaption>B17-PC-2</figcaption></figure></div>
+  <div class=meta>
+    <div class=phys>7 kocka · forgatás cw<br>elforgatva: <b>stable</b> (margin +0.179) · eredeti: stable (margin +0.310)</div>
+    <div class='sim g-ok'>B17/rotated: <b>ok</b></div><div class='sim g-ok'>B17/original: <b>ok</b></div>
+    <table class=ans><tr><th>típus</th><th>válasz</th><th>kérdés</th></tr><tr><td>S</td><td><b>2</b></td><td class=dim>B-S-cw</td></tr><tr><td>P</td><td><b>stays</b></td><td class=dim>B-P</td></tr><tr><td>PC-2</td><td><b>1</b></td><td class=dim>B-PC-2</td></tr></table>
+    <textarea class=note placeholder="megjegyzés"></textarea>
+  </div></div>
+</section>
+<section class=card data-group="B18" data-section="B" data-grade="ok">
+  <header><h2>B18</h2><span class=tag>easy</span>
+    <label class=mark><input type=checkbox class=replace> csere</label></header>
+  <div class=body><div class=figs><figure><a href='../images/v1/B18-P.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/B18-P.png'></a><figcaption>B18-P</figcaption></figure><figure><a href='../images/v1/B18-S.png' target=_blank><img loading=lazy width=1552 height=576 src='../images/v1/B18-S.png'></a><figcaption>B18-S</figcaption></figure><figure><a href='../images/v1/B18-PC-2.png' target=_blank><img loading=lazy width=1552 height=576 src='../images/v1/B18-PC-2.png'></a><figcaption>B18-PC-2</figcaption></figure></div>
+  <div class=meta>
+    <div class=phys>6 kocka · forgatás ccw<br>elforgatva: <b>stable</b> (margin +0.333) · eredeti: stable (margin +0.433)</div>
+    <div class='sim g-ok'>B18/rotated: <b>ok</b></div><div class='sim g-ok'>B18/original: <b>ok</b></div>
+    <table class=ans><tr><th>típus</th><th>válasz</th><th>kérdés</th></tr><tr><td>S</td><td><b>2</b></td><td class=dim>B-S-ccw</td></tr><tr><td>P</td><td><b>stays</b></td><td class=dim>B-P</td></tr><tr><td>PC-2</td><td><b>2</b></td><td class=dim>B-PC-2</td></tr></table>
+    <textarea class=note placeholder="megjegyzés"></textarea>
+  </div></div>
+</section>
+<section class=card data-group="B19" data-section="B" data-grade="ok">
+  <header><h2>B19</h2><span class=tag>hard</span>
+    <label class=mark><input type=checkbox class=replace> csere</label></header>
+  <div class=body><div class=figs><figure><a href='../images/v1/B19-P.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/B19-P.png'></a><figcaption>B19-P</figcaption></figure><figure><a href='../images/v1/B19-K.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/B19-K.png'></a><figcaption>B19-K</figcaption></figure><figure><a href='../images/v1/B19-S.png' target=_blank><img loading=lazy width=1552 height=576 src='../images/v1/B19-S.png'></a><figcaption>B19-S</figcaption></figure><figure><a href='../images/v1/B19-PC-2.png' target=_blank><img loading=lazy width=1552 height=576 src='../images/v1/B19-PC-2.png'></a><figcaption>B19-PC-2</figcaption></figure></div>
+  <div class=meta>
+    <div class=phys>10 kocka · forgatás cw<br>elforgatva: <b>falls left</b> (margin -0.400) · eredeti: stable (margin +0.433)</div>
+    <div class='sim g-ok'>B19/rotated: <b>ok</b></div><div class='sim g-ok'>B19/original: <b>ok</b></div>
+    <table class=ans><tr><th>típus</th><th>válasz</th><th>kérdés</th></tr><tr><td>S</td><td><b>1</b></td><td class=dim>B-S-cw</td></tr><tr><td>P</td><td><b>falls</b></td><td class=dim>B-P</td></tr><tr><td>PC-2</td><td><b>1</b></td><td class=dim>B-PC-2</td></tr><tr><td>K</td><td><b>falls</b></td><td class=dim>B-K-cw</td></tr></table>
+    <textarea class=note placeholder="megjegyzés"></textarea>
+  </div></div>
+</section>
+<section class=card data-group="B20" data-section="B" data-grade="ok">
+  <header><h2>B20</h2><span class=tag>easy</span>
+    <label class=mark><input type=checkbox class=replace> csere</label></header>
+  <div class=body><div class=figs><figure><a href='../images/v1/B20-P.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/B20-P.png'></a><figcaption>B20-P</figcaption></figure><figure><a href='../images/v1/B20-S.png' target=_blank><img loading=lazy width=1552 height=576 src='../images/v1/B20-S.png'></a><figcaption>B20-S</figcaption></figure><figure><a href='../images/v1/B20-PC-2.png' target=_blank><img loading=lazy width=1552 height=576 src='../images/v1/B20-PC-2.png'></a><figcaption>B20-PC-2</figcaption></figure></div>
+  <div class=meta>
+    <div class=phys>6 kocka · forgatás cw<br>elforgatva: <b>stable</b> (margin +0.375) · eredeti: stable (margin +0.333)</div>
+    <div class='sim g-ok'>B20/rotated: <b>ok</b></div><div class='sim g-ok'>B20/original: <b>ok</b></div>
+    <table class=ans><tr><th>típus</th><th>válasz</th><th>kérdés</th></tr><tr><td>S</td><td><b>1</b></td><td class=dim>B-S-cw</td></tr><tr><td>P</td><td><b>stays</b></td><td class=dim>B-P</td></tr><tr><td>PC-2</td><td><b>1</b></td><td class=dim>B-PC-2</td></tr></table>
+    <textarea class=note placeholder="megjegyzés"></textarea>
+  </div></div>
+</section>
+<section class=card data-group="B21" data-section="B" data-grade="ok">
+  <header><h2>B21</h2><span class=tag>easy</span>
+    <label class=mark><input type=checkbox class=replace> csere</label></header>
+  <div class=body><div class=figs><figure><a href='../images/v1/B21-P.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/B21-P.png'></a><figcaption>B21-P</figcaption></figure><figure><a href='../images/v1/B21-K.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/B21-K.png'></a><figcaption>B21-K</figcaption></figure><figure><a href='../images/v1/B21-S.png' target=_blank><img loading=lazy width=1552 height=576 src='../images/v1/B21-S.png'></a><figcaption>B21-S</figcaption></figure><figure><a href='../images/v1/B21-PC-2.png' target=_blank><img loading=lazy width=1552 height=576 src='../images/v1/B21-PC-2.png'></a><figcaption>B21-PC-2</figcaption></figure></div>
+  <div class=meta>
+    <div class=phys>6 kocka · forgatás cw<br>elforgatva: <b>stable</b> (margin +0.167) · eredeti: stable (margin +0.417)</div>
+    <div class='sim g-ok'>B21/rotated: <b>ok</b></div><div class='sim g-ok'>B21/original: <b>ok</b></div>
+    <table class=ans><tr><th>típus</th><th>válasz</th><th>kérdés</th></tr><tr><td>S</td><td><b>2</b></td><td class=dim>B-S-cw</td></tr><tr><td>P</td><td><b>stays</b></td><td class=dim>B-P</td></tr><tr><td>PC-2</td><td><b>2</b></td><td class=dim>B-PC-2</td></tr><tr><td>K</td><td><b>stays</b></td><td class=dim>B-K-cw</td></tr></table>
+    <textarea class=note placeholder="megjegyzés"></textarea>
+  </div></div>
+</section>
+<section class=card data-group="B22" data-section="B" data-grade="ok">
+  <header><h2>B22</h2><span class=tag>hard</span>
+    <label class=mark><input type=checkbox class=replace> csere</label></header>
+  <div class=body><div class=figs><figure><a href='../images/v1/B22-P.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/B22-P.png'></a><figcaption>B22-P</figcaption></figure><figure><a href='../images/v1/B22-K.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/B22-K.png'></a><figcaption>B22-K</figcaption></figure><figure><a href='../images/v1/B22-S.png' target=_blank><img loading=lazy width=1552 height=576 src='../images/v1/B22-S.png'></a><figcaption>B22-S</figcaption></figure><figure><a href='../images/v1/B22-PC-2.png' target=_blank><img loading=lazy width=1552 height=576 src='../images/v1/B22-PC-2.png'></a><figcaption>B22-PC-2</figcaption></figure></div>
+  <div class=meta>
+    <div class=phys>10 kocka · forgatás cw<br>elforgatva: <b>stable</b> (margin +0.250) · eredeti: stable (margin +0.333)</div>
+    <div class='sim g-ok'>B22/rotated: <b>ok</b></div><div class='sim g-ok'>B22/original: <b>ok</b></div>
+    <table class=ans><tr><th>típus</th><th>válasz</th><th>kérdés</th></tr><tr><td>S</td><td><b>1</b></td><td class=dim>B-S-cw</td></tr><tr><td>P</td><td><b>stays</b></td><td class=dim>B-P</td></tr><tr><td>PC-2</td><td><b>2</b></td><td class=dim>B-PC-2</td></tr><tr><td>K</td><td><b>stays</b></td><td class=dim>B-K-cw</td></tr></table>
+    <textarea class=note placeholder="megjegyzés"></textarea>
+  </div></div>
+</section>
+<section class=card data-group="B23" data-section="B" data-grade="ok">
+  <header><h2>B23</h2><span class=tag>easy</span>
+    <label class=mark><input type=checkbox class=replace> csere</label></header>
+  <div class=body><div class=figs><figure><a href='../images/v1/B23-P.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/B23-P.png'></a><figcaption>B23-P</figcaption></figure><figure><a href='../images/v1/B23-S.png' target=_blank><img loading=lazy width=1552 height=576 src='../images/v1/B23-S.png'></a><figcaption>B23-S</figcaption></figure><figure><a href='../images/v1/B23-PC-2.png' target=_blank><img loading=lazy width=1552 height=576 src='../images/v1/B23-PC-2.png'></a><figcaption>B23-PC-2</figcaption></figure></div>
+  <div class=meta>
+    <div class=phys>6 kocka · forgatás ccw<br>elforgatva: <b>falls left</b> (margin -0.167) · eredeti: stable (margin +0.500)</div>
+    <div class='sim g-ok'>B23/rotated: <b>ok</b></div><div class='sim g-ok'>B23/original: <b>ok</b></div>
+    <table class=ans><tr><th>típus</th><th>válasz</th><th>kérdés</th></tr><tr><td>S</td><td><b>1</b></td><td class=dim>B-S-ccw</td></tr><tr><td>P</td><td><b>falls</b></td><td class=dim>B-P</td></tr><tr><td>PC-2</td><td><b>1</b></td><td class=dim>B-PC-2</td></tr></table>
+    <textarea class=note placeholder="megjegyzés"></textarea>
+  </div></div>
+</section>
+<section class=card data-group="B24" data-section="B" data-grade="ok">
+  <header><h2>B24</h2><span class=tag>hard</span>
+    <label class=mark><input type=checkbox class=replace> csere</label></header>
+  <div class=body><div class=figs><figure><a href='../images/v1/B24-P.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/B24-P.png'></a><figcaption>B24-P</figcaption></figure><figure><a href='../images/v1/B24-S.png' target=_blank><img loading=lazy width=1552 height=576 src='../images/v1/B24-S.png'></a><figcaption>B24-S</figcaption></figure><figure><a href='../images/v1/B24-PC-2.png' target=_blank><img loading=lazy width=1552 height=576 src='../images/v1/B24-PC-2.png'></a><figcaption>B24-PC-2</figcaption></figure></div>
+  <div class=meta>
+    <div class=phys>9 kocka · forgatás ccw<br>elforgatva: <b>stable</b> (margin +0.250) · eredeti: stable (margin +0.426)</div>
+    <div class='sim g-ok'>B24/rotated: <b>ok</b></div><div class='sim g-ok'>B24/original: <b>ok</b></div>
+    <table class=ans><tr><th>típus</th><th>válasz</th><th>kérdés</th></tr><tr><td>S</td><td><b>2</b></td><td class=dim>B-S-ccw</td></tr><tr><td>P</td><td><b>stays</b></td><td class=dim>B-P</td></tr><tr><td>PC-2</td><td><b>2</b></td><td class=dim>B-PC-2</td></tr></table>
+    <textarea class=note placeholder="megjegyzés"></textarea>
+  </div></div>
+</section>
+<section class=card data-group="B25" data-section="B" data-grade="ok">
+  <header><h2>B25</h2><span class=tag>hard</span>
+    <label class=mark><input type=checkbox class=replace> csere</label></header>
+  <div class=body><div class=figs><figure><a href='../images/v1/B25-P.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/B25-P.png'></a><figcaption>B25-P</figcaption></figure><figure><a href='../images/v1/B25-S.png' target=_blank><img loading=lazy width=1552 height=576 src='../images/v1/B25-S.png'></a><figcaption>B25-S</figcaption></figure><figure><a href='../images/v1/B25-PC-2.png' target=_blank><img loading=lazy width=1552 height=576 src='../images/v1/B25-PC-2.png'></a><figcaption>B25-PC-2</figcaption></figure></div>
+  <div class=meta>
+    <div class=phys>8 kocka · forgatás cw<br>elforgatva: <b>falls right</b> (margin -0.375) · eredeti: stable (margin +0.469)</div>
+    <div class='sim g-ok'>B25/rotated: <b>ok</b></div><div class='sim g-ok'>B25/original: <b>ok</b></div>
+    <table class=ans><tr><th>típus</th><th>válasz</th><th>kérdés</th></tr><tr><td>S</td><td><b>2</b></td><td class=dim>B-S-cw</td></tr><tr><td>P</td><td><b>falls</b></td><td class=dim>B-P</td></tr><tr><td>PC-2</td><td><b>2</b></td><td class=dim>B-PC-2</td></tr></table>
+    <textarea class=note placeholder="megjegyzés"></textarea>
+  </div></div>
+</section>
+<section class=card data-group="B26" data-section="B" data-grade="ok">
+  <header><h2>B26</h2><span class=tag>easy</span>
+    <label class=mark><input type=checkbox class=replace> csere</label></header>
+  <div class=body><div class=figs><figure><a href='../images/v1/B26-P.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/B26-P.png'></a><figcaption>B26-P</figcaption></figure><figure><a href='../images/v1/B26-S.png' target=_blank><img loading=lazy width=1552 height=576 src='../images/v1/B26-S.png'></a><figcaption>B26-S</figcaption></figure><figure><a href='../images/v1/B26-PC-2.png' target=_blank><img loading=lazy width=1552 height=576 src='../images/v1/B26-PC-2.png'></a><figcaption>B26-PC-2</figcaption></figure></div>
+  <div class=meta>
+    <div class=phys>6 kocka · forgatás ccw<br>elforgatva: <b>stable</b> (margin +0.333) · eredeti: stable (margin +0.250)</div>
+    <div class='sim g-ok'>B26/rotated: <b>ok</b></div><div class='sim g-ok'>B26/original: <b>ok</b></div>
+    <table class=ans><tr><th>típus</th><th>válasz</th><th>kérdés</th></tr><tr><td>S</td><td><b>2</b></td><td class=dim>B-S-ccw</td></tr><tr><td>P</td><td><b>stays</b></td><td class=dim>B-P</td></tr><tr><td>PC-2</td><td><b>1</b></td><td class=dim>B-PC-2</td></tr></table>
+    <textarea class=note placeholder="megjegyzés"></textarea>
+  </div></div>
+</section>
+<section class=card data-group="B27" data-section="B" data-grade="ok">
+  <header><h2>B27</h2><span class=tag>easy</span>
+    <label class=mark><input type=checkbox class=replace> csere</label></header>
+  <div class=body><div class=figs><figure><a href='../images/v1/B27-P.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/B27-P.png'></a><figcaption>B27-P</figcaption></figure><figure><a href='../images/v1/B27-S.png' target=_blank><img loading=lazy width=1552 height=576 src='../images/v1/B27-S.png'></a><figcaption>B27-S</figcaption></figure><figure><a href='../images/v1/B27-PC-2.png' target=_blank><img loading=lazy width=1552 height=576 src='../images/v1/B27-PC-2.png'></a><figcaption>B27-PC-2</figcaption></figure></div>
+  <div class=meta>
+    <div class=phys>6 kocka · forgatás cw<br>elforgatva: <b>falls right</b> (margin -0.333) · eredeti: stable (margin +0.444)</div>
+    <div class='sim g-ok'>B27/rotated: <b>ok</b></div><div class='sim g-ok'>B27/original: <b>ok</b></div>
+    <table class=ans><tr><th>típus</th><th>válasz</th><th>kérdés</th></tr><tr><td>S</td><td><b>2</b></td><td class=dim>B-S-cw</td></tr><tr><td>P</td><td><b>falls</b></td><td class=dim>B-P</td></tr><tr><td>PC-2</td><td><b>2</b></td><td class=dim>B-PC-2</td></tr></table>
+    <textarea class=note placeholder="megjegyzés"></textarea>
+  </div></div>
+</section>
+<section class=card data-group="B28" data-section="B" data-grade="ok">
+  <header><h2>B28</h2><span class=tag>hard</span>
+    <label class=mark><input type=checkbox class=replace> csere</label></header>
+  <div class=body><div class=figs><figure><a href='../images/v1/B28-P.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/B28-P.png'></a><figcaption>B28-P</figcaption></figure><figure><a href='../images/v1/B28-S.png' target=_blank><img loading=lazy width=1552 height=576 src='../images/v1/B28-S.png'></a><figcaption>B28-S</figcaption></figure><figure><a href='../images/v1/B28-PC-2.png' target=_blank><img loading=lazy width=1552 height=576 src='../images/v1/B28-PC-2.png'></a><figcaption>B28-PC-2</figcaption></figure></div>
+  <div class=meta>
+    <div class=phys>9 kocka · forgatás ccw<br>elforgatva: <b>falls right</b> (margin -0.278) · eredeti: stable (margin +0.194)</div>
+    <div class='sim g-ok'>B28/rotated: <b>ok</b></div><div class='sim g-ok'>B28/original: <b>ok</b></div>
+    <table class=ans><tr><th>típus</th><th>válasz</th><th>kérdés</th></tr><tr><td>S</td><td><b>2</b></td><td class=dim>B-S-ccw</td></tr><tr><td>P</td><td><b>falls</b></td><td class=dim>B-P</td></tr><tr><td>PC-2</td><td><b>1</b></td><td class=dim>B-PC-2</td></tr></table>
+    <textarea class=note placeholder="megjegyzés"></textarea>
+  </div></div>
+</section>
+<section class=card data-group="B29" data-section="B" data-grade="ok">
+  <header><h2>B29</h2><span class=tag>hard</span>
+    <label class=mark><input type=checkbox class=replace> csere</label></header>
+  <div class=body><div class=figs><figure><a href='../images/v1/B29-P.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/B29-P.png'></a><figcaption>B29-P</figcaption></figure><figure><a href='../images/v1/B29-S.png' target=_blank><img loading=lazy width=1552 height=576 src='../images/v1/B29-S.png'></a><figcaption>B29-S</figcaption></figure><figure><a href='../images/v1/B29-PC-2.png' target=_blank><img loading=lazy width=1552 height=576 src='../images/v1/B29-PC-2.png'></a><figcaption>B29-PC-2</figcaption></figure></div>
+  <div class=meta>
+    <div class=phys>8 kocka · forgatás cw<br>elforgatva: <b>stable</b> (margin +0.375) · eredeti: stable (margin +0.500)</div>
+    <div class='sim g-ok'>B29/rotated: <b>ok</b></div><div class='sim g-ok'>B29/original: <b>ok</b></div>
+    <table class=ans><tr><th>típus</th><th>válasz</th><th>kérdés</th></tr><tr><td>S</td><td><b>1</b></td><td class=dim>B-S-cw</td></tr><tr><td>P</td><td><b>stays</b></td><td class=dim>B-P</td></tr><tr><td>PC-2</td><td><b>2</b></td><td class=dim>B-PC-2</td></tr></table>
+    <textarea class=note placeholder="megjegyzés"></textarea>
+  </div></div>
+</section>
+<section class=card data-group="B30" data-section="B" data-grade="ok">
+  <header><h2>B30</h2><span class=tag>easy</span>
+    <label class=mark><input type=checkbox class=replace> csere</label></header>
+  <div class=body><div class=figs><figure><a href='../images/v1/B30-P.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/B30-P.png'></a><figcaption>B30-P</figcaption></figure><figure><a href='../images/v1/B30-K.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/B30-K.png'></a><figcaption>B30-K</figcaption></figure><figure><a href='../images/v1/B30-S.png' target=_blank><img loading=lazy width=1552 height=576 src='../images/v1/B30-S.png'></a><figcaption>B30-S</figcaption></figure><figure><a href='../images/v1/B30-PC-2.png' target=_blank><img loading=lazy width=1552 height=576 src='../images/v1/B30-PC-2.png'></a><figcaption>B30-PC-2</figcaption></figure></div>
+  <div class=meta>
+    <div class=phys>6 kocka · forgatás cw<br>elforgatva: <b>falls left</b> (margin -0.333) · eredeti: stable (margin +0.333)</div>
+    <div class='sim g-ok'>B30/rotated: <b>ok</b></div><div class='sim g-ok'>B30/original: <b>ok</b></div>
+    <table class=ans><tr><th>típus</th><th>válasz</th><th>kérdés</th></tr><tr><td>S</td><td><b>1</b></td><td class=dim>B-S-cw</td></tr><tr><td>P</td><td><b>falls</b></td><td class=dim>B-P</td></tr><tr><td>PC-2</td><td><b>1</b></td><td class=dim>B-PC-2</td></tr><tr><td>K</td><td><b>falls</b></td><td class=dim>B-K-cw</td></tr></table>
+    <textarea class=note placeholder="megjegyzés"></textarea>
+  </div></div>
+</section>
+<section class=card data-group="B31" data-section="B" data-grade="ok">
+  <header><h2>B31</h2><span class=tag>hard</span>
+    <label class=mark><input type=checkbox class=replace> csere</label></header>
+  <div class=body><div class=figs><figure><a href='../images/v1/B31-P.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/B31-P.png'></a><figcaption>B31-P</figcaption></figure><figure><a href='../images/v1/B31-K.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/B31-K.png'></a><figcaption>B31-K</figcaption></figure><figure><a href='../images/v1/B31-S.png' target=_blank><img loading=lazy width=1552 height=576 src='../images/v1/B31-S.png'></a><figcaption>B31-S</figcaption></figure><figure><a href='../images/v1/B31-PC-2.png' target=_blank><img loading=lazy width=1552 height=576 src='../images/v1/B31-PC-2.png'></a><figcaption>B31-PC-2</figcaption></figure></div>
+  <div class=meta>
+    <div class=phys>7 kocka · forgatás cw<br>elforgatva: <b>stable</b> (margin +0.214) · eredeti: stable (margin +0.357)</div>
+    <div class='sim g-ok'>B31/rotated: <b>ok</b></div><div class='sim g-ok'>B31/original: <b>ok</b></div>
+    <table class=ans><tr><th>típus</th><th>válasz</th><th>kérdés</th></tr><tr><td>S</td><td><b>1</b></td><td class=dim>B-S-cw</td></tr><tr><td>P</td><td><b>stays</b></td><td class=dim>B-P</td></tr><tr><td>PC-2</td><td><b>1</b></td><td class=dim>B-PC-2</td></tr><tr><td>K</td><td><b>stays</b></td><td class=dim>B-K-cw</td></tr></table>
+    <textarea class=note placeholder="megjegyzés"></textarea>
+  </div></div>
+</section>
+<section class=card data-group="B32" data-section="B" data-grade="ok">
+  <header><h2>B32</h2><span class=tag>hard</span>
+    <label class=mark><input type=checkbox class=replace> csere</label></header>
+  <div class=body><div class=figs><figure><a href='../images/v1/B32-P.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/B32-P.png'></a><figcaption>B32-P</figcaption></figure><figure><a href='../images/v1/B32-S.png' target=_blank><img loading=lazy width=1552 height=576 src='../images/v1/B32-S.png'></a><figcaption>B32-S</figcaption></figure><figure><a href='../images/v1/B32-PC-2.png' target=_blank><img loading=lazy width=1552 height=576 src='../images/v1/B32-PC-2.png'></a><figcaption>B32-PC-2</figcaption></figure></div>
+  <div class=meta>
+    <div class=phys>7 kocka · forgatás ccw<br>elforgatva: <b>stable</b> (margin +0.357) · eredeti: stable (margin +0.375)</div>
+    <div class='sim g-ok'>B32/rotated: <b>ok</b></div><div class='sim g-ok'>B32/original: <b>ok</b></div>
+    <table class=ans><tr><th>típus</th><th>válasz</th><th>kérdés</th></tr><tr><td>S</td><td><b>1</b></td><td class=dim>B-S-ccw</td></tr><tr><td>P</td><td><b>stays</b></td><td class=dim>B-P</td></tr><tr><td>PC-2</td><td><b>2</b></td><td class=dim>B-PC-2</td></tr></table>
+    <textarea class=note placeholder="megjegyzés"></textarea>
+  </div></div>
+</section>
+<section class=card data-group="B33" data-section="B" data-grade="ok">
+  <header><h2>B33</h2><span class=tag>easy</span>
+    <label class=mark><input type=checkbox class=replace> csere</label></header>
+  <div class=body><div class=figs><figure><a href='../images/v1/B33-P.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/B33-P.png'></a><figcaption>B33-P</figcaption></figure><figure><a href='../images/v1/B33-K.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/B33-K.png'></a><figcaption>B33-K</figcaption></figure><figure><a href='../images/v1/B33-S.png' target=_blank><img loading=lazy width=1552 height=576 src='../images/v1/B33-S.png'></a><figcaption>B33-S</figcaption></figure><figure><a href='../images/v1/B33-PC-2.png' target=_blank><img loading=lazy width=1552 height=576 src='../images/v1/B33-PC-2.png'></a><figcaption>B33-PC-2</figcaption></figure></div>
+  <div class=meta>
+    <div class=phys>6 kocka · forgatás ccw<br>elforgatva: <b>falls right</b> (margin -0.333) · eredeti: stable (margin +0.417)</div>
+    <div class='sim g-ok'>B33/rotated: <b>ok</b></div><div class='sim g-ok'>B33/original: <b>ok</b></div>
+    <table class=ans><tr><th>típus</th><th>válasz</th><th>kérdés</th></tr><tr><td>S</td><td><b>2</b></td><td class=dim>B-S-ccw</td></tr><tr><td>P</td><td><b>falls</b></td><td class=dim>B-P</td></tr><tr><td>PC-2</td><td><b>1</b></td><td class=dim>B-PC-2</td></tr><tr><td>K</td><td><b>falls</b></td><td class=dim>B-K-ccw</td></tr></table>
+    <textarea class=note placeholder="megjegyzés"></textarea>
+  </div></div>
+</section>
+<section class=card data-group="B34" data-section="B" data-grade="ok">
+  <header><h2>B34</h2><span class=tag>hard</span>
+    <label class=mark><input type=checkbox class=replace> csere</label></header>
+  <div class=body><div class=figs><figure><a href='../images/v1/B34-P.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/B34-P.png'></a><figcaption>B34-P</figcaption></figure><figure><a href='../images/v1/B34-K.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/B34-K.png'></a><figcaption>B34-K</figcaption></figure><figure><a href='../images/v1/B34-S.png' target=_blank><img loading=lazy width=1552 height=576 src='../images/v1/B34-S.png'></a><figcaption>B34-S</figcaption></figure><figure><a href='../images/v1/B34-PC-2.png' target=_blank><img loading=lazy width=1552 height=576 src='../images/v1/B34-PC-2.png'></a><figcaption>B34-PC-2</figcaption></figure></div>
+  <div class=meta>
+    <div class=phys>9 kocka · forgatás ccw<br>elforgatva: <b>stable</b> (margin +0.306) · eredeti: stable (margin +0.431)</div>
+    <div class='sim g-ok'>B34/rotated: <b>ok</b></div><div class='sim g-ok'>B34/original: <b>ok</b></div>
+    <table class=ans><tr><th>típus</th><th>válasz</th><th>kérdés</th></tr><tr><td>S</td><td><b>2</b></td><td class=dim>B-S-ccw</td></tr><tr><td>P</td><td><b>stays</b></td><td class=dim>B-P</td></tr><tr><td>PC-2</td><td><b>2</b></td><td class=dim>B-PC-2</td></tr><tr><td>K</td><td><b>stays</b></td><td class=dim>B-K-ccw</td></tr></table>
+    <textarea class=note placeholder="megjegyzés"></textarea>
+  </div></div>
+</section>
+<section class=card data-group="B35" data-section="B" data-grade="ok">
+  <header><h2>B35</h2><span class=tag>easy</span>
+    <label class=mark><input type=checkbox class=replace> csere</label></header>
+  <div class=body><div class=figs><figure><a href='../images/v1/B35-P.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/B35-P.png'></a><figcaption>B35-P</figcaption></figure><figure><a href='../images/v1/B35-K.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/B35-K.png'></a><figcaption>B35-K</figcaption></figure><figure><a href='../images/v1/B35-S.png' target=_blank><img loading=lazy width=1552 height=576 src='../images/v1/B35-S.png'></a><figcaption>B35-S</figcaption></figure><figure><a href='../images/v1/B35-PC-2.png' target=_blank><img loading=lazy width=1552 height=576 src='../images/v1/B35-PC-2.png'></a><figcaption>B35-PC-2</figcaption></figure></div>
+  <div class=meta>
+    <div class=phys>6 kocka · forgatás ccw<br>elforgatva: <b>stable</b> (margin +0.333) · eredeti: stable (margin +0.444)</div>
+    <div class='sim g-ok'>B35/rotated: <b>ok</b></div><div class='sim g-ok'>B35/original: <b>ok</b></div>
+    <table class=ans><tr><th>típus</th><th>válasz</th><th>kérdés</th></tr><tr><td>S</td><td><b>2</b></td><td class=dim>B-S-ccw</td></tr><tr><td>P</td><td><b>stays</b></td><td class=dim>B-P</td></tr><tr><td>PC-2</td><td><b>2</b></td><td class=dim>B-PC-2</td></tr><tr><td>K</td><td><b>stays</b></td><td class=dim>B-K-ccw</td></tr></table>
+    <textarea class=note placeholder="megjegyzés"></textarea>
+  </div></div>
+</section>
+<section class=card data-group="B36" data-section="B" data-grade="ok">
+  <header><h2>B36</h2><span class=tag>easy</span>
+    <label class=mark><input type=checkbox class=replace> csere</label></header>
+  <div class=body><div class=figs><figure><a href='../images/v1/B36-P.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/B36-P.png'></a><figcaption>B36-P</figcaption></figure><figure><a href='../images/v1/B36-S.png' target=_blank><img loading=lazy width=1552 height=576 src='../images/v1/B36-S.png'></a><figcaption>B36-S</figcaption></figure><figure><a href='../images/v1/B36-PC-2.png' target=_blank><img loading=lazy width=1552 height=576 src='../images/v1/B36-PC-2.png'></a><figcaption>B36-PC-2</figcaption></figure></div>
+  <div class=meta>
+    <div class=phys>6 kocka · forgatás cw<br>elforgatva: <b>stable</b> (margin +0.167) · eredeti: stable (margin +0.417)</div>
+    <div class='sim g-ok'>B36/rotated: <b>ok</b></div><div class='sim g-ok'>B36/original: <b>ok</b></div>
+    <table class=ans><tr><th>típus</th><th>válasz</th><th>kérdés</th></tr><tr><td>S</td><td><b>1</b></td><td class=dim>B-S-cw</td></tr><tr><td>P</td><td><b>stays</b></td><td class=dim>B-P</td></tr><tr><td>PC-2</td><td><b>2</b></td><td class=dim>B-PC-2</td></tr></table>
+    <textarea class=note placeholder="megjegyzés"></textarea>
+  </div></div>
+</section>
+<section class=card data-group="B37" data-section="B" data-grade="ok">
+  <header><h2>B37</h2><span class=tag>easy</span>
+    <label class=mark><input type=checkbox class=replace> csere</label></header>
+  <div class=body><div class=figs><figure><a href='../images/v1/B37-P.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/B37-P.png'></a><figcaption>B37-P</figcaption></figure><figure><a href='../images/v1/B37-S.png' target=_blank><img loading=lazy width=1552 height=576 src='../images/v1/B37-S.png'></a><figcaption>B37-S</figcaption></figure><figure><a href='../images/v1/B37-PC-2.png' target=_blank><img loading=lazy width=1552 height=576 src='../images/v1/B37-PC-2.png'></a><figcaption>B37-PC-2</figcaption></figure></div>
+  <div class=meta>
+    <div class=phys>6 kocka · forgatás ccw<br>elforgatva: <b>falls right</b> (margin -0.167) · eredeti: stable (margin +0.167)</div>
+    <div class='sim g-ok'>B37/rotated: <b>ok</b></div><div class='sim g-ok'>B37/original: <b>ok</b></div>
+    <table class=ans><tr><th>típus</th><th>válasz</th><th>kérdés</th></tr><tr><td>S</td><td><b>1</b></td><td class=dim>B-S-ccw</td></tr><tr><td>P</td><td><b>falls</b></td><td class=dim>B-P</td></tr><tr><td>PC-2</td><td><b>2</b></td><td class=dim>B-PC-2</td></tr></table>
+    <textarea class=note placeholder="megjegyzés"></textarea>
+  </div></div>
+</section>
+<section class=card data-group="B38" data-section="B" data-grade="ok">
+  <header><h2>B38</h2><span class=tag>hard</span>
+    <label class=mark><input type=checkbox class=replace> csere</label></header>
+  <div class=body><div class=figs><figure><a href='../images/v1/B38-P.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/B38-P.png'></a><figcaption>B38-P</figcaption></figure><figure><a href='../images/v1/B38-K.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/B38-K.png'></a><figcaption>B38-K</figcaption></figure><figure><a href='../images/v1/B38-S.png' target=_blank><img loading=lazy width=1552 height=576 src='../images/v1/B38-S.png'></a><figcaption>B38-S</figcaption></figure><figure><a href='../images/v1/B38-PC-2.png' target=_blank><img loading=lazy width=1552 height=576 src='../images/v1/B38-PC-2.png'></a><figcaption>B38-PC-2</figcaption></figure></div>
+  <div class=meta>
+    <div class=phys>9 kocka · forgatás cw<br>elforgatva: <b>stable</b> (margin +0.250) · eredeti: stable (margin +0.352)</div>
+    <div class='sim g-ok'>B38/rotated: <b>ok</b></div><div class='sim g-ok'>B38/original: <b>ok</b></div>
+    <table class=ans><tr><th>típus</th><th>válasz</th><th>kérdés</th></tr><tr><td>S</td><td><b>2</b></td><td class=dim>B-S-cw</td></tr><tr><td>P</td><td><b>stays</b></td><td class=dim>B-P</td></tr><tr><td>PC-2</td><td><b>1</b></td><td class=dim>B-PC-2</td></tr><tr><td>K</td><td><b>stays</b></td><td class=dim>B-K-cw</td></tr></table>
+    <textarea class=note placeholder="megjegyzés"></textarea>
+  </div></div>
+</section>
+<section class=card data-group="B39" data-section="B" data-grade="ok">
+  <header><h2>B39</h2><span class=tag>easy</span>
+    <label class=mark><input type=checkbox class=replace> csere</label></header>
+  <div class=body><div class=figs><figure><a href='../images/v1/B39-P.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/B39-P.png'></a><figcaption>B39-P</figcaption></figure><figure><a href='../images/v1/B39-K.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/B39-K.png'></a><figcaption>B39-K</figcaption></figure><figure><a href='../images/v1/B39-S.png' target=_blank><img loading=lazy width=1552 height=576 src='../images/v1/B39-S.png'></a><figcaption>B39-S</figcaption></figure><figure><a href='../images/v1/B39-PC-2.png' target=_blank><img loading=lazy width=1552 height=576 src='../images/v1/B39-PC-2.png'></a><figcaption>B39-PC-2</figcaption></figure></div>
+  <div class=meta>
+    <div class=phys>6 kocka · forgatás ccw<br>elforgatva: <b>stable</b> (margin +0.250) · eredeti: stable (margin +0.333)</div>
+    <div class='sim g-ok'>B39/rotated: <b>ok</b></div><div class='sim g-ok'>B39/original: <b>ok</b></div>
+    <table class=ans><tr><th>típus</th><th>válasz</th><th>kérdés</th></tr><tr><td>S</td><td><b>1</b></td><td class=dim>B-S-ccw</td></tr><tr><td>P</td><td><b>stays</b></td><td class=dim>B-P</td></tr><tr><td>PC-2</td><td><b>1</b></td><td class=dim>B-PC-2</td></tr><tr><td>K</td><td><b>stays</b></td><td class=dim>B-K-ccw</td></tr></table>
+    <textarea class=note placeholder="megjegyzés"></textarea>
+  </div></div>
+</section>
+<section class=card data-group="B40" data-section="B" data-grade="ok">
+  <header><h2>B40</h2><span class=tag>hard</span>
+    <label class=mark><input type=checkbox class=replace> csere</label></header>
+  <div class=body><div class=figs><figure><a href='../images/v1/B40-P.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/B40-P.png'></a><figcaption>B40-P</figcaption></figure><figure><a href='../images/v1/B40-K.png' target=_blank><img loading=lazy width=1024 height=768 src='../images/v1/B40-K.png'></a><figcaption>B40-K</figcaption></figure><figure><a href='../images/v1/B40-S.png' target=_blank><img loading=lazy width=1552 height=576 src='../images/v1/B40-S.png'></a><figcaption>B40-S</figcaption></figure><figure><a href='../images/v1/B40-PC-2.png' target=_blank><img loading=lazy width=1552 height=576 src='../images/v1/B40-PC-2.png'></a><figcaption>B40-PC-2</figcaption></figure></div>
+  <div class=meta>
+    <div class=phys>8 kocka · forgatás ccw<br>elforgatva: <b>falls right</b> (margin -0.250) · eredeti: stable (margin +0.188)</div>
+    <div class='sim g-ok'>B40/rotated: <b>ok</b></div><div class='sim g-ok'>B40/original: <b>ok</b></div>
+    <table class=ans><tr><th>típus</th><th>válasz</th><th>kérdés</th></tr><tr><td>S</td><td><b>1</b></td><td class=dim>B-S-ccw</td></tr><tr><td>P</td><td><b>falls</b></td><td class=dim>B-P</td></tr><tr><td>PC-2</td><td><b>1</b></td><td class=dim>B-PC-2</td></tr><tr><td>K</td><td><b>falls</b></td><td class=dim>B-K-ccw</td></tr></table>
+    <textarea class=note placeholder="megjegyzés"></textarea>
+  </div></div>
+</section>
+<section class=card data-group="PC1-01" data-section="PC1" data-grade="ok">
+  <header><h2>PC1-01</h2><span class=tag>–</span>
+    <label class=mark><input type=checkbox class=replace> csere</label></header>
+  <div class=body><div class=figs><figure><a href='../images/v1/PC1-01-PC-1.png' target=_blank><img loading=lazy width=1552 height=576 src='../images/v1/PC1-01-PC-1.png'></a><figcaption>PC1-01-PC-1</figcaption></figure></div>
+  <div class=meta>
+    <div class=phys>Original = 3×3-as négyzet; disztraktor: 9 kocka, tömör 2×2 nélkül</div>
+    <div class='sim dim'>nincs szimuláció</div>
+    <table class=ans><tr><th>típus</th><th>válasz</th><th>kérdés</th></tr><tr><td>PC-1</td><td><b>1</b></td><td class=dim>B-PC-1-ccw</td></tr></table>
+    <textarea class=note placeholder="megjegyzés"></textarea>
+  </div></div>
+</section>
+<section class=card data-group="PC1-02" data-section="PC1" data-grade="ok">
+  <header><h2>PC1-02</h2><span class=tag>–</span>
+    <label class=mark><input type=checkbox class=replace> csere</label></header>
+  <div class=body><div class=figs><figure><a href='../images/v1/PC1-02-PC-1.png' target=_blank><img loading=lazy width=1552 height=576 src='../images/v1/PC1-02-PC-1.png'></a><figcaption>PC1-02-PC-1</figcaption></figure></div>
+  <div class=meta>
+    <div class=phys>Original = 3×3-as négyzet; disztraktor: 9 kocka, tömör 2×2 nélkül</div>
+    <div class='sim dim'>nincs szimuláció</div>
+    <table class=ans><tr><th>típus</th><th>válasz</th><th>kérdés</th></tr><tr><td>PC-1</td><td><b>2</b></td><td class=dim>B-PC-1-ccw</td></tr></table>
+    <textarea class=note placeholder="megjegyzés"></textarea>
+  </div></div>
+</section>
+<section class=card data-group="PC1-03" data-section="PC1" data-grade="ok">
+  <header><h2>PC1-03</h2><span class=tag>–</span>
+    <label class=mark><input type=checkbox class=replace> csere</label></header>
+  <div class=body><div class=figs><figure><a href='../images/v1/PC1-03-PC-1.png' target=_blank><img loading=lazy width=1552 height=576 src='../images/v1/PC1-03-PC-1.png'></a><figcaption>PC1-03-PC-1</figcaption></figure></div>
+  <div class=meta>
+    <div class=phys>Original = 3×3-as négyzet; disztraktor: 9 kocka, tömör 2×2 nélkül</div>
+    <div class='sim dim'>nincs szimuláció</div>
+    <table class=ans><tr><th>típus</th><th>válasz</th><th>kérdés</th></tr><tr><td>PC-1</td><td><b>1</b></td><td class=dim>B-PC-1-cw</td></tr></table>
+    <textarea class=note placeholder="megjegyzés"></textarea>
+  </div></div>
+</section>
+<section class=card data-group="PC1-04" data-section="PC1" data-grade="ok">
+  <header><h2>PC1-04</h2><span class=tag>–</span>
+    <label class=mark><input type=checkbox class=replace> csere</label></header>
+  <div class=body><div class=figs><figure><a href='../images/v1/PC1-04-PC-1.png' target=_blank><img loading=lazy width=1552 height=576 src='../images/v1/PC1-04-PC-1.png'></a><figcaption>PC1-04-PC-1</figcaption></figure></div>
+  <div class=meta>
+    <div class=phys>Original = 3×3-as négyzet; disztraktor: 9 kocka, tömör 2×2 nélkül</div>
+    <div class='sim dim'>nincs szimuláció</div>
+    <table class=ans><tr><th>típus</th><th>válasz</th><th>kérdés</th></tr><tr><td>PC-1</td><td><b>2</b></td><td class=dim>B-PC-1-cw</td></tr></table>
+    <textarea class=note placeholder="megjegyzés"></textarea>
+  </div></div>
+</section>
+<section class=card data-group="PC1-05" data-section="PC1" data-grade="ok">
+  <header><h2>PC1-05</h2><span class=tag>–</span>
+    <label class=mark><input type=checkbox class=replace> csere</label></header>
+  <div class=body><div class=figs><figure><a href='../images/v1/PC1-05-PC-1.png' target=_blank><img loading=lazy width=1552 height=576 src='../images/v1/PC1-05-PC-1.png'></a><figcaption>PC1-05-PC-1</figcaption></figure></div>
+  <div class=meta>
+    <div class=phys>Original = 3×3-as négyzet; disztraktor: 9 kocka, tömör 2×2 nélkül</div>
+    <div class='sim dim'>nincs szimuláció</div>
+    <table class=ans><tr><th>típus</th><th>válasz</th><th>kérdés</th></tr><tr><td>PC-1</td><td><b>2</b></td><td class=dim>B-PC-1-ccw</td></tr></table>
+    <textarea class=note placeholder="megjegyzés"></textarea>
+  </div></div>
+</section>
+<section class=card data-group="PC1-06" data-section="PC1" data-grade="ok">
+  <header><h2>PC1-06</h2><span class=tag>–</span>
+    <label class=mark><input type=checkbox class=replace> csere</label></header>
+  <div class=body><div class=figs><figure><a href='../images/v1/PC1-06-PC-1.png' target=_blank><img loading=lazy width=1552 height=576 src='../images/v1/PC1-06-PC-1.png'></a><figcaption>PC1-06-PC-1</figcaption></figure></div>
+  <div class=meta>
+    <div class=phys>Original = 3×3-as négyzet; disztraktor: 9 kocka, tömör 2×2 nélkül</div>
+    <div class='sim dim'>nincs szimuláció</div>
+    <table class=ans><tr><th>típus</th><th>válasz</th><th>kérdés</th></tr><tr><td>PC-1</td><td><b>1</b></td><td class=dim>B-PC-1-cw</td></tr></table>
+    <textarea class=note placeholder="megjegyzés"></textarea>
+  </div></div>
+</section>
+<section class=card data-group="PC1-07" data-section="PC1" data-grade="ok">
+  <header><h2>PC1-07</h2><span class=tag>–</span>
+    <label class=mark><input type=checkbox class=replace> csere</label></header>
+  <div class=body><div class=figs><figure><a href='../images/v1/PC1-07-PC-1.png' target=_blank><img loading=lazy width=1552 height=576 src='../images/v1/PC1-07-PC-1.png'></a><figcaption>PC1-07-PC-1</figcaption></figure></div>
+  <div class=meta>
+    <div class=phys>Original = 3×3-as négyzet; disztraktor: 9 kocka, tömör 2×2 nélkül</div>
+    <div class='sim dim'>nincs szimuláció</div>
+    <table class=ans><tr><th>típus</th><th>válasz</th><th>kérdés</th></tr><tr><td>PC-1</td><td><b>2</b></td><td class=dim>B-PC-1-cw</td></tr></table>
+    <textarea class=note placeholder="megjegyzés"></textarea>
+  </div></div>
+</section>
+<section class=card data-group="PC1-08" data-section="PC1" data-grade="ok">
+  <header><h2>PC1-08</h2><span class=tag>–</span>
+    <label class=mark><input type=checkbox class=replace> csere</label></header>
+  <div class=body><div class=figs><figure><a href='../images/v1/PC1-08-PC-1.png' target=_blank><img loading=lazy width=1552 height=576 src='../images/v1/PC1-08-PC-1.png'></a><figcaption>PC1-08-PC-1</figcaption></figure></div>
+  <div class=meta>
+    <div class=phys>Original = 3×3-as négyzet; disztraktor: 9 kocka, tömör 2×2 nélkül</div>
+    <div class='sim dim'>nincs szimuláció</div>
+    <table class=ans><tr><th>típus</th><th>válasz</th><th>kérdés</th></tr><tr><td>PC-1</td><td><b>1</b></td><td class=dim>B-PC-1-ccw</td></tr></table>
+    <textarea class=note placeholder="megjegyzés"></textarea>
+  </div></div>
+</section>
+<section class=card data-group="PC1-09" data-section="PC1" data-grade="ok">
+  <header><h2>PC1-09</h2><span class=tag>–</span>
+    <label class=mark><input type=checkbox class=replace> csere</label></header>
+  <div class=body><div class=figs><figure><a href='../images/v1/PC1-09-PC-1.png' target=_blank><img loading=lazy width=1552 height=576 src='../images/v1/PC1-09-PC-1.png'></a><figcaption>PC1-09-PC-1</figcaption></figure></div>
+  <div class=meta>
+    <div class=phys>Original = 3×3-as négyzet; disztraktor: 9 kocka, tömör 2×2 nélkül</div>
+    <div class='sim dim'>nincs szimuláció</div>
+    <table class=ans><tr><th>típus</th><th>válasz</th><th>kérdés</th></tr><tr><td>PC-1</td><td><b>2</b></td><td class=dim>B-PC-1-ccw</td></tr></table>
+    <textarea class=note placeholder="megjegyzés"></textarea>
+  </div></div>
+</section>
+<section class=card data-group="PC1-10" data-section="PC1" data-grade="ok">
+  <header><h2>PC1-10</h2><span class=tag>–</span>
+    <label class=mark><input type=checkbox class=replace> csere</label></header>
+  <div class=body><div class=figs><figure><a href='../images/v1/PC1-10-PC-1.png' target=_blank><img loading=lazy width=1552 height=576 src='../images/v1/PC1-10-PC-1.png'></a><figcaption>PC1-10-PC-1</figcaption></figure></div>
+  <div class=meta>
+    <div class=phys>Original = 3×3-as négyzet; disztraktor: 9 kocka, tömör 2×2 nélkül</div>
+    <div class='sim dim'>nincs szimuláció</div>
+    <table class=ans><tr><th>típus</th><th>válasz</th><th>kérdés</th></tr><tr><td>PC-1</td><td><b>1</b></td><td class=dim>B-PC-1-cw</td></tr></table>
+    <textarea class=note placeholder="megjegyzés"></textarea>
+  </div></div>
+</section>
+<script>
+const KEY = "pilot01-review-v2-v1";
+let state = {};
+try { state = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch (e) {}
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) {} };
+const cards = [...document.querySelectorAll(".card")];
+const refresh = () => {
+  cards.forEach(c => c.classList.toggle("marked", !!(state[c.dataset.group] || {}).replace));
+  document.getElementById("marked").textContent = Object.values(state).filter(s => s.replace).length;
+};
+cards.forEach(c => {
+  const g = c.dataset.group, box = c.querySelector(".replace"), note = c.querySelector(".note");
+  const s = state[g] || {};
+  box.checked = !!s.replace; note.value = s.note || "";
+  const upd = () => {
+    state[g] = { replace: box.checked, note: note.value };
+    if (!box.checked && !note.value) delete state[g];
+    save(); refresh();
+  };
+  box.addEventListener("change", upd); note.addEventListener("input", upd);
+});
+document.getElementById("filters").addEventListener("click", e => {
+  const f = e.target.dataset.f; if (!f) return;
+  document.querySelectorAll("#filters button").forEach(b => b.classList.toggle("on", b === e.target));
+  cards.forEach(c => {
+    const show = f === "all" || c.dataset.section === f || (f === "flag" && c.dataset.grade !== "ok")
+                 || (f === "marked" && c.classList.contains("marked"));
+    c.style.display = show ? "" : "none";
+  });
+});
+document.getElementById("export").addEventListener("click", () => {
+  const blob = new Blob([JSON.stringify(state, null, 2)], { type: "application/json" });
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob); a.download = KEY + ".json"; a.click();
+});
+refresh();
+</script>
+</body></html>

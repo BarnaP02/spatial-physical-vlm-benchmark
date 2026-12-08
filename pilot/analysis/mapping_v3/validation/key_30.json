@@ -1,0 +1,272 @@
+[
+ {
+  "blind_id": "V01",
+  "item_id": "A3-b1-41-S",
+  "rep": 7,
+  "type": "A-S",
+  "lekepezes": "nem",
+  "irany": "el",
+  "doles": ""
+ },
+ {
+  "blind_id": "V02",
+  "item_id": "A3-b1-02-S",
+  "rep": 10,
+  "type": "A-S",
+  "lekepezes": "tükröz",
+  "irany": "el",
+  "doles": ""
+ },
+ {
+  "blind_id": "V03",
+  "item_id": "A3-b1-35-K",
+  "rep": 5,
+  "type": "A-K",
+  "lekepezes": "tükröz",
+  "irany": "nincs",
+  "doles": "bal"
+ },
+ {
+  "blind_id": "V04",
+  "item_id": "A3-b1-39-S-trap",
+  "rep": 16,
+  "type": "A-S-trap",
+  "lekepezes": "tükröz",
+  "irany": "nincs",
+  "doles": ""
+ },
+ {
+  "blind_id": "V05",
+  "item_id": "A3-b1-18-S",
+  "rep": 1,
+  "type": "A-S",
+  "lekepezes": "tükröz",
+  "irany": "kamera",
+  "doles": ""
+ },
+ {
+  "blind_id": "V06",
+  "item_id": "A3-b1-36-S",
+  "rep": 7,
+  "type": "A-S",
+  "lekepezes": "tükröz",
+  "irany": "el",
+  "doles": ""
+ },
+ {
+  "blind_id": "V07",
+  "item_id": "A3-b1-19-K-trap",
+  "rep": 1,
+  "type": "A-K-trap",
+  "lekepezes": "nem",
+  "irany": "el",
+  "doles": "bal"
+ },
+ {
+  "blind_id": "V08",
+  "item_id": "A3-b1-21-t-S-trap",
+  "rep": 4,
+  "type": "A-S-trap",
+  "lekepezes": "tükröz",
+  "irany": "kamera",
+  "doles": ""
+ },
+ {
+  "blind_id": "V09",
+  "item_id": "A3-b1-43-K",
+  "rep": 8,
+  "type": "A-K",
+  "lekepezes": "tükröz",
+  "irany": "kamera",
+  "doles": "bal"
+ },
+ {
+  "blind_id": "V10",
+  "item_id": "A3-b1-25-K",
+  "rep": 9,
+  "type": "A-K",
+  "lekepezes": "tükröz",
+  "irany": "kamera",
+  "doles": "jobb"
+ },
+ {
+  "blind_id": "V11",
+  "item_id": "A3-b1-13-S-trap",
+  "rep": 13,
+  "type": "A-S-trap",
+  "lekepezes": "tükröz",
+  "irany": "nincs",
+  "doles": ""
+ },
+ {
+  "blind_id": "V12",
+  "item_id": "A3-b1-11-S-trap",
+  "rep": 6,
+  "type": "A-S-trap",
+  "lekepezes": "tükröz",
+  "irany": "kamera",
+  "doles": ""
+ },
+ {
+  "blind_id": "V13",
+  "item_id": "A3-b1-06-K",
+  "rep": 7,
+  "type": "A-K",
+  "lekepezes": "nem",
+  "irany": "el",
+  "doles": "nincs"
+ },
+ {
+  "blind_id": "V14",
+  "item_id": "A3-b1-56-K",
+  "rep": 6,
+  "type": "A-K",
+  "lekepezes": "nem",
+  "irany": "el",
+  "doles": "jobb"
+ },
+ {
+  "blind_id": "V15",
+  "item_id": "A3-b1-02-t-K-trap",
+  "rep": 2,
+  "type": "A-K-trap",
+  "lekepezes": "nem",
+  "irany": "el",
+  "doles": "jobb"
+ },
+ {
+  "blind_id": "V16",
+  "item_id": "A3-b1-39-K-trap",
+  "rep": 4,
+  "type": "A-K-trap",
+  "lekepezes": "tükröz",
+  "irany": "kamera",
+  "doles": "bal"
+ },
+ {
+  "blind_id": "V17",
+  "item_id": "A3-b1-53-S-trap",
+  "rep": 1,
+  "type": "A-S-trap",
+  "lekepezes": "tükröz",
+  "irany": "nincs",
+  "doles": ""
+ },
+ {
+  "blind_id": "V18",
+  "item_id": "A3-b1-53-t-K-trap",
+  "rep": 20,
+  "type": "A-K-trap",
+  "lekepezes": "nincs",
+  "irany": "kamera",
+  "doles": "bal"
+ },
+ {
+  "blind_id": "V19",
+  "item_id": "A3-b1-29-K",
+  "rep": 9,
+  "type": "A-K",
+  "lekepezes": "tükröz",
+  "irany": "el",
+  "doles": "bal"
+ },
+ {
+  "blind_id": "V20",
+  "item_id": "A3-b1-14-t-S-trap",
+  "rep": 19,
+  "type": "A-S-trap",
+  "lekepezes": "nem",
+  "irany": "el",
+  "doles": ""
+ },
+ {
+  "blind_id": "V21",
+  "item_id": "A3-b1-60-K",
+  "rep": 2,
+  "type": "A-K",
+  "lekepezes": "tükröz",
+  "irany": "kamera",
+  "doles": "jobb"
+ },
+ {
+  "blind_id": "V22",
+  "item_id": "A3-b1-56-S",
+  "rep": 2,
+  "type": "A-S",
+  "lekepezes": "nem",
+  "irany": "el",
+  "doles": ""
+ },
+ {
+  "blind_id": "V23",
+  "item_id": "A3-b1-21-t-S-trap",
+  "rep": 17,
+  "type": "A-S-trap",
+  "lekepezes": "tükröz",
+  "irany": "kamera",
+  "doles": ""
+ },
+ {
+  "blind_id": "V24",
+  "item_id": "A3-b1-39-t-K-trap",
+  "rep": 12,
+  "type": "A-K-trap",
+  "lekepezes": "tükröz",
+  "irany": "kamera",
+  "doles": "bal"
+ },
+ {
+  "blind_id": "V25",
+  "item_id": "A3-b1-16-t-K-trap",
+  "rep": 9,
+  "type": "A-K-trap",
+  "lekepezes": "nem",
+  "irany": "el",
+  "doles": "bal"
+ },
+ {
+  "blind_id": "V26",
+  "item_id": "A3-b1-68-K",
+  "rep": 3,
+  "type": "A-K",
+  "lekepezes": "tükröz",
+  "irany": "el",
+  "doles": "jobb"
+ },
+ {
+  "blind_id": "V27",
+  "item_id": "A3-b1-03-K",
+  "rep": 3,
+  "type": "A-K",
+  "lekepezes": "nem",
+  "irany": "el",
+  "doles": "bal"
+ },
+ {
+  "blind_id": "V28",
+  "item_id": "A3-b1-16-t-K-trap",
+  "rep": 18,
+  "type": "A-K-trap",
+  "lekepezes": "nem",
+  "irany": "el",
+  "doles": "bal"
+ },
+ {
+  "blind_id": "V29",
+  "item_id": "A3-b1-10-K",
+  "rep": 1,
+  "type": "A-K",
+  "lekepezes": "nem",
+  "irany": "el",
+  "doles": "bal"
+ },
+ {
+  "blind_id": "V30",
+  "item_id": "A3-b1-28-S",
+  "rep": 2,
+  "type": "A-S",
+  "lekepezes": "tükröz",
+  "irany": "kamera",
+  "doles": ""
+ }
+]

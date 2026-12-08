@@ -1,0 +1,10 @@
+{"position": 1, "item_id": "A01-S", "variant": "main", "type": "A-S", "cell": "A-S 180°"}
+{"position": 2, "item_id": "A08-S", "variant": "main", "type": "A-S", "cell": "A-S 0°"}
+{"position": 3, "item_id": "A01-P", "variant": "main", "type": "A-P", "cell": "A-P easy"}
+{"position": 4, "item_id": "A03-P", "variant": "main", "type": "A-P", "cell": "A-P hard"}
+{"position": 5, "item_id": "A01-K", "variant": "main", "type": "A-K", "cell": "A-K"}
+{"position": 6, "item_id": "B01-S", "variant": "main", "type": "B-S", "cell": "B-S easy"}
+{"position": 7, "item_id": "B02-S", "variant": "main", "type": "B-S", "cell": "B-S hard"}
+{"position": 8, "item_id": "B01-P", "variant": "main", "type": "B-P", "cell": "B-P easy"}
+{"position": 9, "item_id": "B02-P", "variant": "main", "type": "B-P", "cell": "B-P hard"}
+{"position": 10, "item_id": "B01-K", "variant": "main", "type": "B-K", "cell": "B-K"}

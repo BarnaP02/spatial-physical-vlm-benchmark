@@ -1,0 +1,15 @@
+{
+  "phase": "main_r2",
+  "boot_n": 10000,
+  "boot_seed": 1,
+  "prereg_sha256": "da6d24f115697dd3ed6fa33e9f391942ccf5544bf143d10af9f152d99aa8fcd1",
+  "score_py_sha256": "b79bcc46e13c71fe7057bf19364a275c511e81f16e1c93dd73296937fecb2d8b",
+  "items_sha256": "38cde6abfb418bfd23fea4a24591cce45b8a166665d9c74792e9276173a19129",
+  "questions_sha256": "750b2edacb2c57c6bef69c34f0b54b5633c8db0f6750923d4e34c13eff662be2",
+  "raw": {
+    "muse-glimmer:30b low": {
+      "jsonl": "56b5c0f9e78ea47eccce060dd433f4dceb1ea2773c5c805671756de733ccc778",
+      "meta": "ea96c4c07cb5b062fe51abaa98335403d95f0c265e601639aa1efa0f44f7504e"
+    }
+  }
+}
