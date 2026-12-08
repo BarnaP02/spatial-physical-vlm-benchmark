@@ -14,7 +14,7 @@ The project builds a controlled benchmark that tests whether a vision–language
 | `pilot/items/`, `pilot/images/` | item banks and rendered scenes (`v1`: pilot and B direction, `v3`: final A direction) | 4 |
 | `pilot/runs/` | raw model outputs (JSONL, including the full thinking text), run metadata, environment records, VRAM logs | 3–5 |
 | `pilot/analysis/` | scored tables, compositional analysis, error codes, difference tests, figures | 5–6 |
-| `pilot/checks/overview_v3.html` | browsable overview of all final scenes, physics data and correct answers | 4 |
+| `pilot/checks/overview_v3.html` | browsable overview of all final scenes, physics data and correct answers ([open online](https://barnap02.github.io/spatial-physical-vlm-benchmark/pilot/checks/overview_v3.html)) | 4 |
 | `pilot/cloud/` | scripts used to run the experiment on a rented cloud GPU (the API key is read from the `LAMBDA_API_KEY` environment variable; rental metadata is not included) | 4.6 |
 
 ### Note on the literature screening
